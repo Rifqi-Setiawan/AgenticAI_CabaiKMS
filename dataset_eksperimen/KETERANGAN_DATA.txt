@@ -349,6 +349,10 @@ Perbandingan model visi D26 (14 Nov 2026): set foto L_ yang sama dijalankan deng
   data_evaluasi/hasil_eksperimen/model_visi_2026-11-14/ (LAPORAN_D26.md). Recall KNOWN Gemini 0,51-0,56 vs kandidat 0,08-0,26;
   kandidat konservatif (Claude, GPT, Grok) 0 tautan salah; Qwen3.8 Flash REVIEW_MISMATCH 17/40 (Gemini 7/40).
 
+Pembanding pemetaan atribut D27 (14-15 Nov 2026): atribut workbook yang sama dijalankan di Valentine (ICDE 2021) dan
+  Magneto (PVLDB 2025). Hasil di data_evaluasi/hasil_eksperimen/banding_skema_2026-11-14/ (LAPORAN_D27.md).
+  F1 uji baru: CABAI-KMS 1,000; Magneto LLM 0,916-0,957; Valentine terbaik 0,661; Magneto tanpa LLM 0,423-0,481.
+
 Yang masuk ke basis data KMS (PostgreSQL): penulisan dokumen pengetahuan saat ini hanya untuk tata letak
 "Resume Data" (R01). Workbook lain berhenti di spreadsheet kanonik (hasil_kanonik.xlsx).
 

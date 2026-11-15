@@ -1,0 +1,571 @@
+metode,dataset,atribut,gold_status,gold_key,top1,skor,pred_dengan_ambang_dev
+MagnetoZS (mpnet),S01,Bentuk pertumbuhan tanaman,ONE_TO_ONE,habitus,bentuk_buah,0.7842,
+MagnetoZS (mpnet),S01,Tinggi keseluruhan tanaman,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.9366,tinggi_tanaman
+MagnetoZS (mpnet),S01,Siklus hidup tanaman,ONE_TO_ONE,umur,bentuk_ujung_daun,0.772,
+MagnetoZS (mpnet),S01,Kesesuaian lingkungan tumbuh,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.8923,adaptasi_ekologi
+MagnetoZS (mpnet),S01,Permukaan batang,ONE_TO_ONE,batang,batang,0.8607,batang
+MagnetoZS (mpnet),S01,Tekstur permukaan daun,ONE_TO_ONE,tekstur_daun,tekstur_daun,0.8803,tekstur_daun
+MagnetoZS (mpnet),S01,Warna dominan daun,ONE_TO_ONE,warna_daun,kedudukan_daun,0.8003,
+MagnetoZS (mpnet),S01,Ukuran panjang helai daun,ONE_TO_ONE,panjang_daun,panjang_buah_muda,0.9061,panjang_buah_muda
+MagnetoZS (mpnet),S01,Lebar helai daun,ONE_TO_ONE,lebar_daun,lebar_daun,0.8785,lebar_daun
+MagnetoZS (mpnet),S01,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,bentuk_bunga,0.8221,bentuk_bunga
+MagnetoZS (mpnet),S01,Jumlah helai mahkota,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,0.9093,jumlah_mahkota_bunga
+MagnetoZS (mpnet),S01,Arah bunga pada tanaman,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.8276,posisi_bunga
+MagnetoZS (mpnet),S01,Panjang buah belum masak,ONE_TO_ONE,panjang_buah_muda,panjang_buah_masak,0.9307,panjang_buah_masak
+MagnetoZS (mpnet),S01,Keliling buah belum masak,ONE_TO_ONE,keliling_buah_muda,keliling_buah_muda,0.9121,keliling_buah_muda
+MagnetoZS (mpnet),S01,Warna buah ketika matang,ONE_TO_ONE,warna_buah_masak,warna_buah_muda,0.7745,
+MagnetoZS (mpnet),S01,Posisi buah matang,ONE_TO_ONE,posisi_buah_masak,posisi_buah_masak,0.8808,posisi_buah_masak
+MagnetoZS (mpnet),S01,Bentuk ujung buah,ONE_TO_ONE,bentuk_ujung_buah,bentuk_ujung_buah,1.0,bentuk_ujung_buah
+MagnetoZS (mpnet),S01,Warna kulit biji,ONE_TO_ONE,warna_biji,bentuk_kelopak_bunga,0.7609,
+MagnetoZS (mpnet),S01,Jumlah biji pada buah matang,ONE_TO_ONE,jumlah_biji_buah_masak,panjang_kelopak_buah_masak,0.8662,panjang_kelopak_buah_masak
+MagnetoZS (mpnet),S01,Lokasi pengambilan sampel,ONE_TO_ONE,lokasi,kedudukan_kelopak_bunga,0.8627,kedudukan_kelopak_bunga
+MagnetoZS (mpnet),S01,Kandungan klorofil (SPAD),NO_MATCH,,jumlah_biji_buah_masak,0.7358,
+MagnetoZS (mpnet),S02,Sample code,NO_MATCH,,jumlah_biji_buah_masak,0.606,
+MagnetoZS (mpnet),S02,Variety,NO_MATCH,,tekstur_daun,0.7893,
+MagnetoZS (mpnet),S02,Overall plant growth form,ONE_TO_ONE,habitus,warna_mahkota,0.5998,
+MagnetoZS (mpnet),S02,Vertical size at maturity,ONE_TO_ONE,tinggi_tanaman,lebar_mahkota_bunga,0.7504,
+MagnetoZS (mpnet),S02,Productive plant lifespan,ONE_TO_ONE,umur,umur,0.6923,
+MagnetoZS (mpnet),S02,Suitable growing environment,ONE_TO_ONE,adaptasi_ekologi,bentuk_pangkal_daun,0.5598,
+MagnetoZS (mpnet),S02,Hair coverage on the stem,ONE_TO_ONE,batang,warna_kepala_sari,0.5267,
+MagnetoZS (mpnet),S02,Leaf surface feel,ONE_TO_ONE,tekstur_daun,bentuk_ujung_daun,0.5702,
+MagnetoZS (mpnet),S02,Dominant foliage shade,ONE_TO_ONE,warna_daun,warna_pangkal_tangkai_daun_bag_bawah,0.7443,
+MagnetoZS (mpnet),S02,Leaf blade longitudinal size,ONE_TO_ONE,panjang_daun,keliling_buah_masak,0.7126,
+MagnetoZS (mpnet),S02,Leaf blade crosswise span,ONE_TO_ONE,lebar_daun,panjang_benangsari,0.7261,
+MagnetoZS (mpnet),S02,Leaf-tip profile,ONE_TO_ONE,bentuk_ujung_daun,tepi_daun,0.6841,
+MagnetoZS (mpnet),S02,Leaf arrangement along the stem,ONE_TO_ONE,kedudukan_daun,warna_daun,0.6228,
+MagnetoZS (mpnet),S02,Petal pigmentation,ONE_TO_ONE,warna_mahkota,warna_tangkai_sari,0.777,
+MagnetoZS (mpnet),S02,Petals found on each bloom,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,0.6566,
+MagnetoZS (mpnet),S02,Flower orientation on the plant,ONE_TO_ONE,posisi_bunga,posisi_buah_muda,0.5712,
+MagnetoZS (mpnet),S02,Longitudinal size of the unripe pod,ONE_TO_ONE,panjang_buah_muda,keliling_kelopak_buah_muda,0.6975,
+MagnetoZS (mpnet),S02,Girth of the unripe pod,ONE_TO_ONE,keliling_buah_muda,keliling_kelopak_buah_masak,0.7297,
+MagnetoZS (mpnet),S02,Pigmentation of ripe pods,ONE_TO_ONE,warna_buah_masak,warna_biji,0.7171,
+MagnetoZS (mpnet),S02,Orientation of ripe pods,ONE_TO_ONE,posisi_buah_masak,bentuk_kelopak_bunga,0.6498,
+MagnetoZS (mpnet),S02,Fruit-tip profile,ONE_TO_ONE,bentuk_ujung_buah,habitus,0.678,
+MagnetoZS (mpnet),S02,Seed coat shade,ONE_TO_ONE,warna_biji,warna_tangkai_putik,0.706,
+MagnetoZS (mpnet),S02,Seed load in each ripe pod,ONE_TO_ONE,jumlah_biji_buah_masak,panjang_kelopak_bunga,0.5255,
+MagnetoZS (mpnet),S02,Specimen collection site,ONE_TO_ONE,lokasi,bentuk_bunga,0.676,
+MagnetoZS (mpnet),S02,Chlorophyll reading (SPAD),NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.6675,
+MagnetoZS (mpnet),S02,Soil acidity reading,NO_MATCH,,warna_kelopak_bunga,0.586,
+MagnetoZS (mpnet),S03,Varietas,NO_MATCH,,gambar_daun,0.6757,
+MagnetoZS (mpnet),S03,Kode Sampel,NO_MATCH,,bentuk_ujung_daun,0.7211,
+MagnetoZS (mpnet),S03,Vegetatif / Bentuk tumbuh,ONE_TO_ONE,habitus,bentuk_ujung_buah,0.7716,
+MagnetoZS (mpnet),S03,Vegetatif / Ukuran tinggi,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.8269,tinggi_tanaman
+MagnetoZS (mpnet),S03,Vegetatif / Lama hidup,ONE_TO_ONE,umur,gambar_batang,0.7393,
+MagnetoZS (mpnet),S03,Vegetatif / Permukaan batang,ONE_TO_ONE,batang,batang,0.8117,batang
+MagnetoZS (mpnet),S03,Daun / Tekstur,ONE_TO_ONE,tekstur_daun,tekstur_daun,0.8375,tekstur_daun
+MagnetoZS (mpnet),S03,Daun / Warna,ONE_TO_ONE,warna_daun,kedudukan_daun,0.7718,
+MagnetoZS (mpnet),S03,Daun / Panjang,ONE_TO_ONE,panjang_daun,panjang_daun,0.8619,panjang_daun
+MagnetoZS (mpnet),S03,Daun / Lebar,ONE_TO_ONE,lebar_daun,lebar_daun,0.8805,lebar_daun
+MagnetoZS (mpnet),S03,Bunga / Warna mahkota,ONE_TO_ONE,warna_mahkota,gambar_bunga,0.8142,gambar_bunga
+MagnetoZS (mpnet),S03,Bunga / Jumlah mahkota,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,0.9199,jumlah_mahkota_bunga
+MagnetoZS (mpnet),S03,Bunga / Posisi,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.8413,posisi_bunga
+MagnetoZS (mpnet),S03,Buah Muda / Panjang,ONE_TO_ONE,panjang_buah_muda,panjang_buah_muda,0.8962,panjang_buah_muda
+MagnetoZS (mpnet),S03,Buah Muda / Keliling,ONE_TO_ONE,keliling_buah_muda,keliling_buah_muda,0.898,keliling_buah_muda
+MagnetoZS (mpnet),S03,Buah Muda / Panjang tangkai,ONE_TO_ONE,panjang_tangkai_buah_muda,panjang_tangkai_daun,0.8864,panjang_tangkai_daun
+MagnetoZS (mpnet),S03,Buah Muda / Panjang kelopak,ONE_TO_ONE,panjang_kelopak_buah_muda,panjang_kelopak_buah_muda,0.8699,panjang_kelopak_buah_muda
+MagnetoZS (mpnet),S03,Buah Muda / Keliling kelopak,ONE_TO_ONE,keliling_kelopak_buah_muda,keliling_kelopak_buah_muda,0.8416,keliling_kelopak_buah_muda
+MagnetoZS (mpnet),S03,Buah Muda / Bentuk kelopak,ONE_TO_ONE,bentuk_kelopak_buah_muda,bentuk_kelopak_bunga,0.8111,
+MagnetoZS (mpnet),S03,Buah Muda / Posisi,ONE_TO_ONE,posisi_buah_muda,bentuk_bunga,0.8058,
+MagnetoZS (mpnet),S03,Buah Masak / Panjang,ONE_TO_ONE,panjang_buah_masak,panjang_mahkota,0.8633,panjang_mahkota
+MagnetoZS (mpnet),S03,Buah Masak / Keliling,ONE_TO_ONE,keliling_buah_masak,panjang_buah_masak,0.862,panjang_buah_masak
+MagnetoZS (mpnet),S03,Buah Masak / Panjang tangkai,ONE_TO_ONE,panjang_tangkai_buah_masak,panjang_tangkai_buah_masak,0.8968,panjang_tangkai_buah_masak
+MagnetoZS (mpnet),S03,Buah Masak / Panjang kelopak,ONE_TO_ONE,panjang_kelopak_buah_masak,panjang_kelopak_bunga,0.8552,panjang_kelopak_bunga
+MagnetoZS (mpnet),S03,Buah Masak / Keliling kelopak,ONE_TO_ONE,keliling_kelopak_buah_masak,panjang_kelopak_buah_masak,0.8616,panjang_kelopak_buah_masak
+MagnetoZS (mpnet),S03,Buah Masak / Warna,ONE_TO_ONE,warna_buah_masak,kedudukan_kelopak_bunga,0.8052,
+MagnetoZS (mpnet),S03,Buah Masak / Posisi,ONE_TO_ONE,posisi_buah_masak,posisi_buah_masak,0.8495,posisi_buah_masak
+MagnetoZS (mpnet),S03,Biji / Warna,ONE_TO_ONE,warna_biji,gambar_buah,0.7447,
+MagnetoZS (mpnet),S03,Biji / Jumlah,ONE_TO_ONE,jumlah_biji_buah_masak,jumlah_biji_buah_masak,0.859,jumlah_biji_buah_masak
+MagnetoZS (mpnet),S03,Lokasi,ONE_TO_ONE,lokasi,lokasi,1.0,lokasi
+MagnetoZS (mpnet),R02,Varietas Cabai,NO_MATCH,,gambar_buah,0.6454,
+MagnetoZS (mpnet),R02,Leaf shape,ONE_TO_ONE,bentuk_daun,bentuk_ujung_daun,0.6716,
+MagnetoZS (mpnet),R02,Fruit diameter,NO_MATCH,,panjang_tangkai_daun,0.7553,
+MagnetoZS (mpnet),R02,Fruit shape,ONE_TO_ONE,bentuk_buah,panjang_gagang_bunga,0.7278,
+MagnetoZS (mpnet),R02,Stem diameter,NO_MATCH,,keliling_buah_masak,0.7509,
+MagnetoZS (mpnet),R02,Pericarp thickness,NO_MATCH,,keliling_kelopak_buah_masak,0.7731,
+MagnetoZS (mpnet),R02,Mature fruit weight,NO_MATCH,,lebar_mahkota_bunga,0.6452,
+MagnetoZS (mpnet),R02,Corolla colour,ONE_TO_ONE,warna_mahkota,warna_tangkai_putik,0.7964,
+MagnetoZS (mpnet),R02,Mature fruit colour,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.8284,warna_buah_masak
+MagnetoZS (mpnet),R02,Plant height,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.7831,
+MagnetoZS (mpnet),R02,Immature fruit colour,ONE_TO_ONE,warna_buah_muda,warna_mahkota,0.7974,
+MagnetoZS (mpnet),R02,Mature fruit length,ONE_TO_ONE,panjang_buah_masak,luas_daun,0.7577,
+MagnetoZS (mpnet),R02,Plant growth habit,ONE_TO_ONE,habitus,habitus,0.7413,
+MagnetoZS (mpnet),R02,Panjang daun,ONE_TO_ONE,panjang_daun,panjang_daun,1.0,panjang_daun
+MagnetoZS (mpnet),R02,Lebar daun,ONE_TO_ONE,lebar_daun,lebar_daun,1.0,lebar_daun
+MagnetoZS (mpnet),R02,Bentuk pangkal daun,ONE_TO_ONE,bentuk_pangkal_daun,bentuk_pangkal_daun,1.0,bentuk_pangkal_daun
+MagnetoZS (mpnet),R02,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,1.0,warna_daun
+MagnetoZS (mpnet),R02,Profil potongan melintang daun,NO_MATCH,,posisi_bunga,0.7613,
+MagnetoZS (mpnet),R02,Warna batang,NO_MATCH,,warna_buah_muda,0.872,warna_buah_muda
+MagnetoZS (mpnet),R02,Bentuk penampang batang,NO_MATCH,,bentuk_daun,0.8895,bentuk_daun
+MagnetoZS (mpnet),R02,Panjang dikotomus,NO_MATCH,,panjang_benangsari,0.8773,panjang_benangsari
+MagnetoZS (mpnet),R02,Panjang ruas batang,NO_MATCH,,panjang_kelopak_bunga,0.888,panjang_kelopak_bunga
+MagnetoZS (mpnet),R02,Bentuk bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,1.0,bentuk_bunga
+MagnetoZS (mpnet),R02,Warna bunga,ONE_TO_ONE,warna_mahkota,bentuk_kelopak_bunga,0.8382,bentuk_kelopak_bunga
+MagnetoZS (mpnet),R02,Warna kelopak bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,1.0,warna_kelopak_bunga
+MagnetoZS (mpnet),R02,Warna kepala putik,NO_MATCH,,warna_pangkal_tangkai_daun_bag_bawah,0.8235,warna_pangkal_tangkai_daun_bag_bawah
+MagnetoZS (mpnet),R02,Warna kotak sari,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.912,warna_kepala_sari
+MagnetoZS (mpnet),R02,Umur mulai berbunga,NO_MATCH,,panjang_kelopak_buah_muda,0.7659,
+MagnetoZS (mpnet),R02,Umur mulai panen,NO_MATCH,,panjang_kelopak_buah_masak,0.7621,
+MagnetoZS (mpnet),R02,Rasa buah,NO_MATCH,,tepi_daun,0.8199,tepi_daun
+MagnetoZS (mpnet),R02,Bentuk biji,NO_MATCH,,bentuk_ujung_buah,0.922,bentuk_ujung_buah
+MagnetoZS (mpnet),R02,Warna biji,ONE_TO_ONE,warna_biji,warna_biji,1.0,warna_biji
+MagnetoZS (mpnet),R02,Berat 1.000 biji,NO_MATCH,,keliling_buah_muda,0.8027,
+MagnetoZS (mpnet),R02,Jumlah buah per tanaman,NO_MATCH,,jumlah_biji_buah_masak,0.9078,jumlah_biji_buah_masak
+MagnetoZS (mpnet),R02,Berat buah per tanaman,NO_MATCH,,panjang_buah_muda,0.7582,
+MagnetoZS (mpnet),R02,Daya simpan buah,NO_MATCH,,panjang_tangkai_buah_masak,0.7431,
+MagnetoZS (mpnet),R02,Ketahanan terhadap hama,NO_MATCH,,kedudukan_kelopak_bunga,0.9038,kedudukan_kelopak_bunga
+MagnetoZS (mpnet),R02,Ketahanan terhadap penyakit,NO_MATCH,,batang,0.6754,
+MagnetoZS (mpnet),R02,Hasil buah per hektar,NO_MATCH,,jumlah_mahkota_bunga,0.7014,
+MagnetoZS (mpnet),R02,Populasi per hektar,NO_MATCH,,panjang_buah_masak,0.7545,
+MagnetoZS (mpnet),R02,Kebutuhan benih per hektar,NO_MATCH,,keliling_kelopak_buah_muda,0.756,
+MagnetoZS (mpnet),R02,Penciri utama,NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.7058,
+MagnetoZS (mpnet),R02,Keunggulan varietas,NO_MATCH,,jumlah_gagang_bunga_ruas,0.5972,
+MagnetoZS (mpnet),R02,Wilayah adaptasi,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.8453,adaptasi_ekologi
+MagnetoZS (mpnet),R02,Asal,NO_MATCH,,kedudukan_daun,0.8213,kedudukan_daun
+MagnetoZS (mpnet),R02,Silsilah,NO_MATCH,,panjang_mahkota,0.7688,
+MagnetoZS (mpnet),R02,Golongan varietas,NO_MATCH,,tekstur_daun,0.7871,
+MagnetoZS (mpnet),R02,Pemohon,NO_MATCH,,posisi_buah_masak,0.7986,
+MagnetoZS (mpnet),R02,Pemulia,NO_MATCH,,posisi_buah_muda,0.8113,
+MagnetoZS (mpnet),R02,Peneliti,NO_MATCH,,bentuk_buah,0.8277,bentuk_buah
+MagnetoZS (mpnet),N07,Varietas Cabai,NO_MATCH,,lokasi,0.74,
+MagnetoZS (mpnet),N07,Asal,NO_MATCH,,gambar_daun,0.6886,
+MagnetoZS (mpnet),N07,Silsilah,NO_MATCH,,panjang_mahkota,0.7064,
+MagnetoZS (mpnet),N07,Golongan varietas,NO_MATCH,,gambar_bunga,0.7272,
+MagnetoZS (mpnet),N07,Tinggi tanaman,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,1.0,tinggi_tanaman
+MagnetoZS (mpnet),N07,Bentuk penampang batang,NO_MATCH,,batang,0.9103,batang
+MagnetoZS (mpnet),N07,Bentuk habitus tanaman,ONE_TO_ONE,habitus,habitus,0.8354,habitus
+MagnetoZS (mpnet),N07,Diameter batang,NO_MATCH,,panjang_gagang_bunga,0.8274,panjang_gagang_bunga
+MagnetoZS (mpnet),N07,Warna batang,NO_MATCH,,jumlah_gagang_bunga_ruas,0.8063,
+MagnetoZS (mpnet),N07,Intensitas pewarnaan antosianin pada buku,NO_MATCH,,panjang_kelopak_bunga,0.8089,
+MagnetoZS (mpnet),N07,Bentuk daun,ONE_TO_ONE,bentuk_daun,bentuk_daun,1.0,bentuk_daun
+MagnetoZS (mpnet),N07,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,1.0,warna_daun
+MagnetoZS (mpnet),N07,Bentuk bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,1.0,bentuk_bunga
+MagnetoZS (mpnet),N07,Warna bunga kelopak,ONE_TO_ONE,warna_kelopak_bunga,warna_gagang_bunga,0.8003,
+MagnetoZS (mpnet),N07,Mahkota,ONE_TO_ONE,warna_mahkota,warna_tangkai_putik,0.7782,
+MagnetoZS (mpnet),N07,kepala putik,NO_MATCH,,kedudukan_daun,0.8863,kedudukan_daun
+MagnetoZS (mpnet),N07,Umur mulai berbunga,NO_MATCH,,panjang_kelopak_buah_muda,0.8134,panjang_kelopak_buah_muda
+MagnetoZS (mpnet),N07,Umur mulai panen,NO_MATCH,,panjang_kelopak_buah_masak,0.8075,
+MagnetoZS (mpnet),N07,Bentuk buah,ONE_TO_ONE,bentuk_buah,bentuk_buah,1.0,bentuk_buah
+MagnetoZS (mpnet),N07,Warna buah muda,ONE_TO_ONE,warna_buah_muda,warna_buah_muda,0.8202,warna_buah_muda
+MagnetoZS (mpnet),N07,Warna buah tua,ONE_TO_ONE,warna_buah_masak,panjang_tangkai_buah_masak,0.6901,
+MagnetoZS (mpnet),N07,Tebal kulit buah,NO_MATCH,,keliling_kelopak_buah_masak,0.8408,keliling_kelopak_buah_masak
+MagnetoZS (mpnet),N07,Rasa buah,NO_MATCH,,tepi_daun,0.8199,tepi_daun
+MagnetoZS (mpnet),N07,Bentuk biji,NO_MATCH,,bentuk_ujung_buah,0.897,bentuk_ujung_buah
+MagnetoZS (mpnet),N07,Warna biji,ONE_TO_ONE,warna_biji,warna_biji,1.0,warna_biji
+MagnetoZS (mpnet),N07,Berat 1000 biji,NO_MATCH,,lebar_mahkota_bunga,0.7883,
+MagnetoZS (mpnet),N07,Berat per buah,NO_MATCH,,keliling_buah_masak,0.7005,
+MagnetoZS (mpnet),N07,Jumlah buah per tanaman,NO_MATCH,,jumlah_biji_buah_masak,0.9019,jumlah_biji_buah_masak
+MagnetoZS (mpnet),N07,Berat buah per tanaman,NO_MATCH,,panjang_benangsari,0.816,panjang_benangsari
+MagnetoZS (mpnet),N07,Ketahanan terhadap penyakit,NO_MATCH,,kedudukan_kelopak_bunga,0.9472,kedudukan_kelopak_bunga
+MagnetoZS (mpnet),N07,Daya simpan buah pada suhu 24-27°C,NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.7098,
+MagnetoZS (mpnet),N07,Hasil buah per hektar,NO_MATCH,,panjang_kelopak_buah_masak,0.5454,
+MagnetoZS (mpnet),N07,Populasi per hektar,NO_MATCH,,adaptasi_ekologi,0.586,
+MagnetoZS (mpnet),N07,Kebutuhan benih per hektar,NO_MATCH,,keliling_kelopak_buah_muda,0.7412,
+MagnetoZS (mpnet),N07,Penciri utama,NO_MATCH,,panjang_buah_muda,0.7236,
+MagnetoZS (mpnet),N07,Keunggulan varietas,NO_MATCH,,panjang_buah_masak,0.7264,
+MagnetoZS (mpnet),N07,Wilayah adaptasi,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.6124,
+MagnetoZS (mpnet),N07,Warna kelopak bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,1.0,warna_kelopak_bunga
+MagnetoZS (mpnet),N07,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.7723,
+MagnetoZS (mpnet),N07,Warna kepala putik,NO_MATCH,,warna_pangkal_tangkai_daun_bag_bawah,0.7986,
+MagnetoZS (mpnet),N07,Daya simpan buah pada suhu 25-31°C,NO_MATCH,,kedudukan_kelopak_bunga,0.5433,
+MagnetoZS (mpnet),N07,Pemohon,NO_MATCH,,posisi_buah_masak,0.6067,
+MagnetoZS (mpnet),N07,Pemulia,NO_MATCH,,bentuk_kelopak_buah_muda,0.767,
+MagnetoZS (mpnet),N07,Peneliti,NO_MATCH,,posisi_buah_muda,0.8064,
+MagnetoZS (mpnet),N07,Tinggi dikotomus,NO_MATCH,,panjang_tangkai_daun,0.7628,
+MagnetoZS (mpnet),N07,Lebar tajuk,NO_MATCH,,luas_daun,0.7752,
+MagnetoZS (mpnet),N07,Tipe tumbuh tanaman,ONE_TO_ONE,habitus,posisi_buah_masak,0.9007,posisi_buah_masak
+MagnetoZS (mpnet),N07,Bentuk batang,NO_MATCH,,bentuk_kelopak_bunga,0.8813,bentuk_kelopak_bunga
+MagnetoZS (mpnet),N07,Pemendekan ruas-internode,NO_MATCH,,tekstur_daun,0.845,tekstur_daun
+MagnetoZS (mpnet),N07,Panjang daun,ONE_TO_ONE,panjang_daun,panjang_daun,1.0,panjang_daun
+MagnetoZS (mpnet),N07,Lebar daun,ONE_TO_ONE,lebar_daun,lebar_daun,1.0,lebar_daun
+MagnetoZS (mpnet),N07,Umur berbunga,NO_MATCH,,gambar_batang,0.7472,
+MagnetoZS (mpnet),N07,Posisi bunga,ONE_TO_ONE,posisi_bunga,posisi_bunga,1.0,posisi_bunga
+MagnetoZS (mpnet),N07,Warna kotak sari,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.745,
+MagnetoZS (mpnet),N07,Posisi stigma terhadap anther,NO_MATCH,,bentuk_pangkal_daun,0.78,
+MagnetoZS (mpnet),N07,Umur panen,NO_MATCH,,panjang_putik,0.7459,
+MagnetoZS (mpnet),N07,Diameter buah,NO_MATCH,,panjang_tangkai_buah_muda,0.7727,
+MagnetoZS (mpnet),N07,Tebal daging buah,NO_MATCH,,keliling_buah_muda,0.7761,
+MagnetoZS (mpnet),N07,Ujung buah,ONE_TO_ONE,bentuk_ujung_buah,bentuk_ujung_daun,0.9053,bentuk_ujung_daun
+MagnetoZS (mpnet),N07,Warna buah intermediate,NO_MATCH,,warna_buah_masak,0.7936,
+MagnetoZS (mpnet),N07,Bobot per buah,NO_MATCH,,jumlah_mahkota_bunga,0.7967,
+MagnetoZS (mpnet),N07,Bobot buah pertanaman,NO_MATCH,,gambar_buah,0.7743,
+MagnetoZS (mpnet),N07,Umur daya simpan,NO_MATCH,,umur,0.7477,
+MagnetoZS (mpnet),N07,Produktivitas (Potensi hasil),NO_MATCH,,panjang_kelopak_bunga,0.4961,
+MagnetoZS (mpnet),N07,Populasi Tanaman per hektar,NO_MATCH,,adaptasi_ekologi,0.8571,adaptasi_ekologi
+MagnetoZS (mpnet),N08,Genotype name,NO_MATCH,,warna_daun,0.7111,
+MagnetoZS (mpnet),N08,Species,NO_MATCH,,habitus,0.77,
+MagnetoZS (mpnet),N08,Crown diameter,NO_MATCH,,keliling_buah_masak,0.6983,
+MagnetoZS (mpnet),N08,Leaf shape,ONE_TO_ONE,bentuk_daun,panjang_putik,0.6558,
+MagnetoZS (mpnet),N08,Fruit diameter,NO_MATCH,,panjang_mahkota,0.7317,
+MagnetoZS (mpnet),N08,Fruit shape,ONE_TO_ONE,bentuk_buah,panjang_kelopak_buah_masak,0.6818,
+MagnetoZS (mpnet),N08,Stem diameter,NO_MATCH,,luas_daun,0.7003,
+MagnetoZS (mpnet),N08,Intermediate fruit colour,NO_MATCH,,warna_tangkai_sari,0.6984,
+MagnetoZS (mpnet),N08,Pericarp thickness,NO_MATCH,,lebar_daun,0.7227,
+MagnetoZS (mpnet),N08,Fresh mass of seedless fruit tissue,NO_MATCH,,panjang_kelopak_bunga,0.7234,
+MagnetoZS (mpnet),N08,Mature fruit weight,NO_MATCH,,jumlah_biji_buah_masak,0.7027,
+MagnetoZS (mpnet),N08,Branching density,NO_MATCH,,panjang_benangsari,0.6242,
+MagnetoZS (mpnet),N08,Corolla colour,ONE_TO_ONE,warna_mahkota,warna_tangkai_putik,0.6644,
+MagnetoZS (mpnet),N08,Mature fruit colour,ONE_TO_ONE,warna_buah_masak,warna_biji,0.7273,
+MagnetoZS (mpnet),N08,Dry mass of seedless fruit tissue,NO_MATCH,,lebar_mahkota_bunga,0.6852,
+MagnetoZS (mpnet),N08,Plant height,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.6694,
+MagnetoZS (mpnet),N08,Stem length,NO_MATCH,,keliling_kelopak_buah_masak,0.6737,
+MagnetoZS (mpnet),N08,Immature fruit colour,ONE_TO_ONE,warna_buah_muda,warna_pangkal_tangkai_daun_bag_bawah,0.6705,
+MagnetoZS (mpnet),N08,Mature fruit length,ONE_TO_ONE,panjang_buah_masak,panjang_gagang_bunga,0.7047,
+MagnetoZS (mpnet),N08,Seeds per fruit,ONE_TO_ONE,jumlah_biji_buah_masak,keliling_kelopak_buah_muda,0.5606,
+MagnetoZS (mpnet),N08,Plant growth habit,ONE_TO_ONE,habitus,jumlah_mahkota_bunga,0.6744,
+MagnetoZS (mpnet),N09,Asal,NO_MATCH,,kedudukan_daun,0.8213,kedudukan_daun
+MagnetoZS (mpnet),N09,Silsilah,NO_MATCH,,panjang_mahkota,0.7688,
+MagnetoZS (mpnet),N09,Golongan varietas,NO_MATCH,,batang,0.5063,
+MagnetoZS (mpnet),N09,Tinggi tanaman,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,1.0,tinggi_tanaman
+MagnetoZS (mpnet),N09,Bentuk penampang batang,NO_MATCH,,bentuk_daun,0.8895,bentuk_daun
+MagnetoZS (mpnet),N09,Diameter batang,NO_MATCH,,panjang_tangkai_buah_masak,0.8647,panjang_tangkai_buah_masak
+MagnetoZS (mpnet),N09,Warna batang,NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.7881,
+MagnetoZS (mpnet),N09,Bentuk daun,ONE_TO_ONE,bentuk_daun,gambar_daun,0.6445,
+MagnetoZS (mpnet),N09,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,1.0,warna_daun
+MagnetoZS (mpnet),N09,Bentuk bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,1.0,bentuk_bunga
+MagnetoZS (mpnet),N09,Warna kelopak bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,1.0,warna_kelopak_bunga
+MagnetoZS (mpnet),N09,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,jumlah_gagang_bunga_ruas,0.8038,
+MagnetoZS (mpnet),N09,Warna kepala putik,NO_MATCH,,posisi_bunga,0.8111,
+MagnetoZS (mpnet),N09,Umur mulai berbunga,NO_MATCH,,gambar_batang,0.7359,
+MagnetoZS (mpnet),N09,Umur mulai panen,NO_MATCH,,panjang_buah_masak,0.728,
+MagnetoZS (mpnet),N09,Bentuk buah,ONE_TO_ONE,bentuk_buah,bentuk_buah,1.0,bentuk_buah
+MagnetoZS (mpnet),N09,Warna buah muda,ONE_TO_ONE,warna_buah_muda,warna_buah_muda,0.9161,warna_buah_muda
+MagnetoZS (mpnet),N09,Warna buah tua,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.8509,warna_buah_masak
+MagnetoZS (mpnet),N09,Tebal kulit buah,NO_MATCH,,keliling_kelopak_buah_masak,0.883,keliling_kelopak_buah_masak
+MagnetoZS (mpnet),N09,Rasa buah,NO_MATCH,,gambar_buah,0.7669,
+MagnetoZS (mpnet),N09,Bentuk biji,NO_MATCH,,bentuk_ujung_buah,0.922,bentuk_ujung_buah
+MagnetoZS (mpnet),N09,Warna biji,ONE_TO_ONE,warna_biji,warna_biji,1.0,warna_biji
+MagnetoZS (mpnet),N09,Berat 1.000 biji,NO_MATCH,,keliling_kelopak_buah_muda,0.7959,
+MagnetoZS (mpnet),N09,Berat per buah,NO_MATCH,,panjang_gagang_bunga,0.7528,
+MagnetoZS (mpnet),N09,Jumlah buah per tanaman,NO_MATCH,,jumlah_biji_buah_masak,0.9078,jumlah_biji_buah_masak
+MagnetoZS (mpnet),N09,Berat buah per tanaman,NO_MATCH,,panjang_buah_muda,0.7582,
+MagnetoZS (mpnet),N09,Ketahanan terhadap hama,NO_MATCH,,kedudukan_kelopak_bunga,0.9038,kedudukan_kelopak_bunga
+MagnetoZS (mpnet),N09,Ketahanan terhadap penyakit,NO_MATCH,,kedudukan_kelopak_bunga,0.4583,
+MagnetoZS (mpnet),N09,Daya simpan buah pada suhu 24-27 oC,NO_MATCH,,panjang_kelopak_buah_muda,0.813,panjang_kelopak_buah_muda
+MagnetoZS (mpnet),N09,Hasil buah per hektar,NO_MATCH,,jumlah_biji_buah_masak,0.4846,
+MagnetoZS (mpnet),N09,Populasi per hektar,NO_MATCH,,posisi_buah_masak,0.5036,
+MagnetoZS (mpnet),N09,Kebutuhan benih per hektar,NO_MATCH,,panjang_kelopak_buah_muda,0.4968,
+MagnetoZS (mpnet),N09,Penciri utama,NO_MATCH,,warna_buah_muda,0.4779,
+MagnetoZS (mpnet),N09,Keunggulan varietas,NO_MATCH,,adaptasi_ekologi,0.3952,
+MagnetoZS (mpnet),N09,Wilayah adaptasi,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.8453,adaptasi_ekologi
+MagnetoZS (mpnet),N09,Ukuran daun Panjang,ONE_TO_ONE,panjang_daun,panjang_kelopak_buah_masak,0.9351,panjang_kelopak_buah_masak
+MagnetoZS (mpnet),N09,Ukuran daun Lebar,ONE_TO_ONE,lebar_daun,lebar_mahkota_bunga,0.865,lebar_mahkota_bunga
+MagnetoZS (mpnet),N09,Ukuran buah Diameter,NO_MATCH,,keliling_buah_muda,0.8283,keliling_buah_muda
+MagnetoZS (mpnet),N09,Berat 1000 biji,NO_MATCH,,panjang_kelopak_bunga,0.5053,
+MagnetoZS (mpnet),N09,Daya simpan buah pada suhu (25-30 oC),NO_MATCH,,warna_pangkal_tangkai_daun_bag_bawah,0.778,
+MagnetoZS (mpnet),N09,Populasi Tanaman per ha,NO_MATCH,,adaptasi_ekologi,0.5051,
+MagnetoZS (mpnet),N09,Kebutuhan benih per ha,NO_MATCH,,panjang_kelopak_buah_muda,0.484,
+MagnetoZS (mpnet),N09,Tinggi tanaman (cm),ONE_TO_ONE,tinggi_tanaman,panjang_benangsari,0.8943,panjang_benangsari
+MagnetoZS (mpnet),N09,Habitus tanaman,ONE_TO_ONE,habitus,habitus,0.889,habitus
+MagnetoZS (mpnet),N09,Diameter batang (cm),NO_MATCH,,panjang_tangkai_buah_muda,0.808,
+MagnetoZS (mpnet),N09,Panjang daun,ONE_TO_ONE,panjang_daun,panjang_daun,1.0,panjang_daun
+MagnetoZS (mpnet),N09,Lebar daun,ONE_TO_ONE,lebar_daun,lebar_daun,1.0,lebar_daun
+MagnetoZS (mpnet),N09,Warna bunga,ONE_TO_ONE,warna_mahkota,warna_tangkai_sari,0.7787,
+MagnetoZS (mpnet),N09,Kelopak,ONE_TO_ONE,warna_kelopak_bunga,bentuk_kelopak_bunga,0.8549,bentuk_kelopak_bunga
+MagnetoZS (mpnet),N09,Mahkota,ONE_TO_ONE,warna_mahkota,tepi_daun,0.7735,
+MagnetoZS (mpnet),N09,Umur mulai berbunga (hari),NO_MATCH,,batang,0.8098,
+MagnetoZS (mpnet),N09,Umur mulai panen (hari),NO_MATCH,,umur,0.77,
+MagnetoZS (mpnet),N09,Tebal kulit buah (cm),NO_MATCH,,keliling_buah_masak,0.8385,keliling_buah_masak
+MagnetoZS (mpnet),N09,Daya simpan buah pada suhu kamar (24-27 oC),NO_MATCH,,kedudukan_kelopak_bunga,0.5165,
+MagnetoZS (mpnet),N09,Hasil buah per hektar (ton),NO_MATCH,,panjang_kelopak_buah_masak,0.4665,
+MagnetoZS (mpnet),N09,Populasi per hektar (tanaman),NO_MATCH,,tekstur_daun,0.8032,
+MagnetoZS (mpnet),N09,Kebutuhan benih per hektar (g),NO_MATCH,,panjang_kelopak_bunga,0.8247,panjang_kelopak_bunga
+MagnetoZS (mpnet),N09,Bentuk pangkal daun,ONE_TO_ONE,bentuk_pangkal_daun,bentuk_pangkal_daun,1.0,bentuk_pangkal_daun
+MagnetoZS (mpnet),N09,Kelopak Bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_gagang_bunga,0.8855,warna_gagang_bunga
+MagnetoZS (mpnet),N09,Mahkota Bunga,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.9135,warna_mahkota
+MagnetoZS (mpnet),N09,Kepala Putik,NO_MATCH,,warna_tangkai_putik,0.9023,warna_tangkai_putik
+MagnetoZS (mpnet),N09,Kotak Sari,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.9084,warna_kepala_sari
+MagnetoZS (mpnet),N09,Daya simpan buah pada suhu (25-27 oC),NO_MATCH,,bentuk_kelopak_buah_muda,0.7707,
+MagnetoZS (mpnet),N09,Pemohon,NO_MATCH,,kedudukan_kelopak_bunga,0.5203,
+MagnetoZS (mpnet),N09,Pemulia,NO_MATCH,,posisi_buah_masak,0.8547,posisi_buah_masak
+MagnetoZS (mpnet),N09,Peneliti,NO_MATCH,,posisi_buah_muda,0.7874,
+MagnetoZS (mpnet),N09,Panjang dikotomus,NO_MATCH,,panjang_tangkai_daun,0.7972,
+MagnetoZS (mpnet),N09,Panjang ruas batang,NO_MATCH,,panjang_putik,0.8404,panjang_putik
+MagnetoZS (mpnet),N09,Daya simpan buah pada suhu 25 - 27 oC,NO_MATCH,,bentuk_ujung_daun,0.793,
+MagnetoZS (mpnet),N09,Profil potongan melintang,NO_MATCH,,bentuk_pangkal_daun,0.4827,
+MagnetoZS (mpnet),N09,Diameter buah,NO_MATCH,,luas_daun,0.7705,
+MagnetoZS (mpnet),N09,Daya simpan buah pada suhu 27-31 oC,NO_MATCH,,jumlah_mahkota_bunga,0.7815,
+MagnetoZS (bge-m3),S01,Bentuk pertumbuhan tanaman,ONE_TO_ONE,habitus,kedudukan_daun,0.7663,kedudukan_daun
+MagnetoZS (bge-m3),S01,Tinggi keseluruhan tanaman,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.8989,tinggi_tanaman
+MagnetoZS (bge-m3),S01,Siklus hidup tanaman,ONE_TO_ONE,umur,umur,0.8605,umur
+MagnetoZS (bge-m3),S01,Kesesuaian lingkungan tumbuh,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.8356,adaptasi_ekologi
+MagnetoZS (bge-m3),S01,Permukaan batang,ONE_TO_ONE,batang,batang,0.8258,batang
+MagnetoZS (bge-m3),S01,Tekstur permukaan daun,ONE_TO_ONE,tekstur_daun,tekstur_daun,0.8854,tekstur_daun
+MagnetoZS (bge-m3),S01,Warna dominan daun,ONE_TO_ONE,warna_daun,tepi_daun,0.755,tepi_daun
+MagnetoZS (bge-m3),S01,Ukuran panjang helai daun,ONE_TO_ONE,panjang_daun,panjang_daun,0.8787,panjang_daun
+MagnetoZS (bge-m3),S01,Lebar helai daun,ONE_TO_ONE,lebar_daun,lebar_daun,0.8508,lebar_daun
+MagnetoZS (bge-m3),S01,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.7729,warna_mahkota
+MagnetoZS (bge-m3),S01,Jumlah helai mahkota,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,0.8434,jumlah_mahkota_bunga
+MagnetoZS (bge-m3),S01,Arah bunga pada tanaman,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.9087,posisi_bunga
+MagnetoZS (bge-m3),S01,Panjang buah belum masak,ONE_TO_ONE,panjang_buah_muda,panjang_buah_masak,0.8824,panjang_buah_masak
+MagnetoZS (bge-m3),S01,Keliling buah belum masak,ONE_TO_ONE,keliling_buah_muda,keliling_buah_masak,0.832,keliling_buah_masak
+MagnetoZS (bge-m3),S01,Warna buah ketika matang,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.7546,warna_buah_masak
+MagnetoZS (bge-m3),S01,Posisi buah matang,ONE_TO_ONE,posisi_buah_masak,posisi_buah_masak,0.9246,posisi_buah_masak
+MagnetoZS (bge-m3),S01,Bentuk ujung buah,ONE_TO_ONE,bentuk_ujung_buah,bentuk_ujung_buah,1.0,bentuk_ujung_buah
+MagnetoZS (bge-m3),S01,Warna kulit biji,ONE_TO_ONE,warna_biji,bentuk_kelopak_buah_muda,0.7409,bentuk_kelopak_buah_muda
+MagnetoZS (bge-m3),S01,Jumlah biji pada buah matang,ONE_TO_ONE,jumlah_biji_buah_masak,jumlah_biji_buah_masak,0.7479,jumlah_biji_buah_masak
+MagnetoZS (bge-m3),S01,Lokasi pengambilan sampel,ONE_TO_ONE,lokasi,lokasi,0.6889,
+MagnetoZS (bge-m3),S01,Kandungan klorofil (SPAD),NO_MATCH,,bentuk_kelopak_bunga,0.6888,
+MagnetoZS (bge-m3),S02,Sample code,NO_MATCH,,lokasi,0.6635,
+MagnetoZS (bge-m3),S02,Variety,NO_MATCH,,bentuk_kelopak_bunga,0.8109,bentuk_kelopak_bunga
+MagnetoZS (bge-m3),S02,Overall plant growth form,ONE_TO_ONE,habitus,tepi_daun,0.7826,tepi_daun
+MagnetoZS (bge-m3),S02,Vertical size at maturity,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.7877,tinggi_tanaman
+MagnetoZS (bge-m3),S02,Productive plant lifespan,ONE_TO_ONE,umur,umur,0.8717,umur
+MagnetoZS (bge-m3),S02,Suitable growing environment,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.7774,adaptasi_ekologi
+MagnetoZS (bge-m3),S02,Hair coverage on the stem,ONE_TO_ONE,batang,batang,0.7526,batang
+MagnetoZS (bge-m3),S02,Leaf surface feel,ONE_TO_ONE,tekstur_daun,tekstur_daun,0.8066,tekstur_daun
+MagnetoZS (bge-m3),S02,Dominant foliage shade,ONE_TO_ONE,warna_daun,bentuk_pangkal_daun,0.7801,bentuk_pangkal_daun
+MagnetoZS (bge-m3),S02,Leaf blade longitudinal size,ONE_TO_ONE,panjang_daun,panjang_daun,0.7988,panjang_daun
+MagnetoZS (bge-m3),S02,Leaf blade crosswise span,ONE_TO_ONE,lebar_daun,panjang_kelopak_bunga,0.7803,panjang_kelopak_bunga
+MagnetoZS (bge-m3),S02,Leaf-tip profile,ONE_TO_ONE,bentuk_ujung_daun,bentuk_ujung_daun,0.7881,bentuk_ujung_daun
+MagnetoZS (bge-m3),S02,Leaf arrangement along the stem,ONE_TO_ONE,kedudukan_daun,kedudukan_daun,0.8573,kedudukan_daun
+MagnetoZS (bge-m3),S02,Petal pigmentation,ONE_TO_ONE,warna_mahkota,bentuk_bunga,0.8142,bentuk_bunga
+MagnetoZS (bge-m3),S02,Petals found on each bloom,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,0.8067,jumlah_mahkota_bunga
+MagnetoZS (bge-m3),S02,Flower orientation on the plant,ONE_TO_ONE,posisi_bunga,kedudukan_kelopak_bunga,0.8488,kedudukan_kelopak_bunga
+MagnetoZS (bge-m3),S02,Longitudinal size of the unripe pod,ONE_TO_ONE,panjang_buah_muda,panjang_putik,0.8127,panjang_putik
+MagnetoZS (bge-m3),S02,Girth of the unripe pod,ONE_TO_ONE,keliling_buah_muda,panjang_kelopak_buah_muda,0.7506,panjang_kelopak_buah_muda
+MagnetoZS (bge-m3),S02,Pigmentation of ripe pods,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.7528,warna_buah_masak
+MagnetoZS (bge-m3),S02,Orientation of ripe pods,ONE_TO_ONE,posisi_buah_masak,posisi_buah_muda,0.8291,posisi_buah_muda
+MagnetoZS (bge-m3),S02,Fruit-tip profile,ONE_TO_ONE,bentuk_ujung_buah,bentuk_ujung_buah,0.8399,bentuk_ujung_buah
+MagnetoZS (bge-m3),S02,Seed coat shade,ONE_TO_ONE,warna_biji,bentuk_kelopak_buah_muda,0.7863,bentuk_kelopak_buah_muda
+MagnetoZS (bge-m3),S02,Seed load in each ripe pod,ONE_TO_ONE,jumlah_biji_buah_masak,jumlah_biji_buah_masak,0.7216,jumlah_biji_buah_masak
+MagnetoZS (bge-m3),S02,Specimen collection site,ONE_TO_ONE,lokasi,posisi_bunga,0.6939,
+MagnetoZS (bge-m3),S02,Chlorophyll reading (SPAD),NO_MATCH,,warna_kelopak_bunga,0.711,
+MagnetoZS (bge-m3),S02,Soil acidity reading,NO_MATCH,,posisi_buah_masak,0.7361,posisi_buah_masak
+MagnetoZS (bge-m3),S03,Varietas,NO_MATCH,,bentuk_bunga,0.7462,bentuk_bunga
+MagnetoZS (bge-m3),S03,Kode Sampel,NO_MATCH,,bentuk_kelopak_bunga,0.7088,
+MagnetoZS (bge-m3),S03,Vegetatif / Bentuk tumbuh,ONE_TO_ONE,habitus,kedudukan_daun,0.7654,kedudukan_daun
+MagnetoZS (bge-m3),S03,Vegetatif / Ukuran tinggi,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.8486,tinggi_tanaman
+MagnetoZS (bge-m3),S03,Vegetatif / Lama hidup,ONE_TO_ONE,umur,umur,0.8238,umur
+MagnetoZS (bge-m3),S03,Vegetatif / Permukaan batang,ONE_TO_ONE,batang,batang,0.8178,batang
+MagnetoZS (bge-m3),S03,Daun / Tekstur,ONE_TO_ONE,tekstur_daun,tekstur_daun,0.8178,tekstur_daun
+MagnetoZS (bge-m3),S03,Daun / Warna,ONE_TO_ONE,warna_daun,tepi_daun,0.7648,tepi_daun
+MagnetoZS (bge-m3),S03,Daun / Panjang,ONE_TO_ONE,panjang_daun,panjang_daun,0.8456,panjang_daun
+MagnetoZS (bge-m3),S03,Daun / Lebar,ONE_TO_ONE,lebar_daun,lebar_daun,0.8198,lebar_daun
+MagnetoZS (bge-m3),S03,Bunga / Warna mahkota,ONE_TO_ONE,warna_mahkota,gambar_bunga,0.7867,gambar_bunga
+MagnetoZS (bge-m3),S03,Bunga / Jumlah mahkota,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,0.8666,jumlah_mahkota_bunga
+MagnetoZS (bge-m3),S03,Bunga / Posisi,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.8919,posisi_bunga
+MagnetoZS (bge-m3),S03,Buah Muda / Panjang,ONE_TO_ONE,panjang_buah_muda,panjang_buah_muda,0.8654,panjang_buah_muda
+MagnetoZS (bge-m3),S03,Buah Muda / Keliling,ONE_TO_ONE,keliling_buah_muda,keliling_buah_muda,0.8502,keliling_buah_muda
+MagnetoZS (bge-m3),S03,Buah Muda / Panjang tangkai,ONE_TO_ONE,panjang_tangkai_buah_muda,panjang_tangkai_buah_muda,0.8591,panjang_tangkai_buah_muda
+MagnetoZS (bge-m3),S03,Buah Muda / Panjang kelopak,ONE_TO_ONE,panjang_kelopak_buah_muda,panjang_kelopak_buah_muda,0.8574,panjang_kelopak_buah_muda
+MagnetoZS (bge-m3),S03,Buah Muda / Keliling kelopak,ONE_TO_ONE,keliling_kelopak_buah_muda,keliling_kelopak_buah_muda,0.8675,keliling_kelopak_buah_muda
+MagnetoZS (bge-m3),S03,Buah Muda / Bentuk kelopak,ONE_TO_ONE,bentuk_kelopak_buah_muda,bentuk_kelopak_buah_muda,0.8686,bentuk_kelopak_buah_muda
+MagnetoZS (bge-m3),S03,Buah Muda / Posisi,ONE_TO_ONE,posisi_buah_muda,posisi_buah_muda,0.8734,posisi_buah_muda
+MagnetoZS (bge-m3),S03,Buah Masak / Panjang,ONE_TO_ONE,panjang_buah_masak,panjang_buah_masak,0.8787,panjang_buah_masak
+MagnetoZS (bge-m3),S03,Buah Masak / Keliling,ONE_TO_ONE,keliling_buah_masak,keliling_buah_masak,0.8084,keliling_buah_masak
+MagnetoZS (bge-m3),S03,Buah Masak / Panjang tangkai,ONE_TO_ONE,panjang_tangkai_buah_masak,panjang_tangkai_buah_masak,0.8891,panjang_tangkai_buah_masak
+MagnetoZS (bge-m3),S03,Buah Masak / Panjang kelopak,ONE_TO_ONE,panjang_kelopak_buah_masak,panjang_kelopak_buah_masak,0.8606,panjang_kelopak_buah_masak
+MagnetoZS (bge-m3),S03,Buah Masak / Keliling kelopak,ONE_TO_ONE,keliling_kelopak_buah_masak,keliling_kelopak_buah_masak,0.8581,keliling_kelopak_buah_masak
+MagnetoZS (bge-m3),S03,Buah Masak / Warna,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.7741,warna_buah_masak
+MagnetoZS (bge-m3),S03,Buah Masak / Posisi,ONE_TO_ONE,posisi_buah_masak,posisi_buah_masak,0.9015,posisi_buah_masak
+MagnetoZS (bge-m3),S03,Biji / Warna,ONE_TO_ONE,warna_biji,warna_biji,0.737,warna_biji
+MagnetoZS (bge-m3),S03,Biji / Jumlah,ONE_TO_ONE,jumlah_biji_buah_masak,jumlah_biji_buah_masak,0.7837,jumlah_biji_buah_masak
+MagnetoZS (bge-m3),S03,Lokasi,ONE_TO_ONE,lokasi,lokasi,1.0,lokasi
+MagnetoZS (bge-m3),R02,Varietas Cabai,NO_MATCH,,warna_gagang_bunga,0.6773,
+MagnetoZS (bge-m3),R02,Leaf shape,ONE_TO_ONE,bentuk_daun,bentuk_daun,0.8206,bentuk_daun
+MagnetoZS (bge-m3),R02,Fruit diameter,NO_MATCH,,keliling_buah_muda,0.8467,keliling_buah_muda
+MagnetoZS (bge-m3),R02,Fruit shape,ONE_TO_ONE,bentuk_buah,bentuk_buah,0.7467,bentuk_buah
+MagnetoZS (bge-m3),R02,Stem diameter,NO_MATCH,,panjang_tangkai_daun,0.8161,panjang_tangkai_daun
+MagnetoZS (bge-m3),R02,Pericarp thickness,NO_MATCH,,panjang_mahkota,0.7633,panjang_mahkota
+MagnetoZS (bge-m3),R02,Mature fruit weight,NO_MATCH,,panjang_buah_muda,0.7398,panjang_buah_muda
+MagnetoZS (bge-m3),R02,Corolla colour,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.7952,warna_mahkota
+MagnetoZS (bge-m3),R02,Mature fruit colour,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.8272,warna_buah_masak
+MagnetoZS (bge-m3),R02,Plant height,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.9246,tinggi_tanaman
+MagnetoZS (bge-m3),R02,Immature fruit colour,ONE_TO_ONE,warna_buah_muda,warna_buah_muda,0.85,warna_buah_muda
+MagnetoZS (bge-m3),R02,Mature fruit length,ONE_TO_ONE,panjang_buah_masak,panjang_buah_masak,0.8792,panjang_buah_masak
+MagnetoZS (bge-m3),R02,Plant growth habit,ONE_TO_ONE,habitus,posisi_bunga,0.8159,posisi_bunga
+MagnetoZS (bge-m3),R02,Panjang daun,ONE_TO_ONE,panjang_daun,panjang_daun,1.0,panjang_daun
+MagnetoZS (bge-m3),R02,Lebar daun,ONE_TO_ONE,lebar_daun,lebar_daun,1.0,lebar_daun
+MagnetoZS (bge-m3),R02,Bentuk pangkal daun,ONE_TO_ONE,bentuk_pangkal_daun,bentuk_pangkal_daun,1.0,bentuk_pangkal_daun
+MagnetoZS (bge-m3),R02,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,1.0,warna_daun
+MagnetoZS (bge-m3),R02,Profil potongan melintang daun,NO_MATCH,,bentuk_ujung_daun,0.8133,bentuk_ujung_daun
+MagnetoZS (bge-m3),R02,Warna batang,NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.8059,warna_pangkal_tangkai_daun_bag_atas
+MagnetoZS (bge-m3),R02,Bentuk penampang batang,NO_MATCH,,bentuk_ujung_buah,0.8574,bentuk_ujung_buah
+MagnetoZS (bge-m3),R02,Panjang dikotomus,NO_MATCH,,panjang_benangsari,0.791,panjang_benangsari
+MagnetoZS (bge-m3),R02,Panjang ruas batang,NO_MATCH,,panjang_putik,0.8295,panjang_putik
+MagnetoZS (bge-m3),R02,Bentuk bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,1.0,bentuk_bunga
+MagnetoZS (bge-m3),R02,Warna bunga,ONE_TO_ONE,warna_mahkota,warna_tangkai_putik,0.8437,warna_tangkai_putik
+MagnetoZS (bge-m3),R02,Warna kelopak bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,1.0,warna_kelopak_bunga
+MagnetoZS (bge-m3),R02,Warna kepala putik,NO_MATCH,,warna_tangkai_sari,0.8077,warna_tangkai_sari
+MagnetoZS (bge-m3),R02,Warna kotak sari,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.8622,warna_kepala_sari
+MagnetoZS (bge-m3),R02,Umur mulai berbunga,NO_MATCH,,jumlah_mahkota_bunga,0.6808,
+MagnetoZS (bge-m3),R02,Umur mulai panen,NO_MATCH,,jumlah_biji_buah_masak,0.71,
+MagnetoZS (bge-m3),R02,Rasa buah,NO_MATCH,,posisi_buah_masak,0.83,posisi_buah_masak
+MagnetoZS (bge-m3),R02,Bentuk biji,NO_MATCH,,bentuk_kelopak_bunga,0.8446,bentuk_kelopak_bunga
+MagnetoZS (bge-m3),R02,Warna biji,ONE_TO_ONE,warna_biji,warna_biji,1.0,warna_biji
+MagnetoZS (bge-m3),R02,Berat 1.000 biji,NO_MATCH,,panjang_gagang_bunga,0.7293,panjang_gagang_bunga
+MagnetoZS (bge-m3),R02,Jumlah buah per tanaman,NO_MATCH,,luas_daun,0.7138,
+MagnetoZS (bge-m3),R02,Berat buah per tanaman,NO_MATCH,,panjang_tangkai_buah_muda,0.6975,
+MagnetoZS (bge-m3),R02,Daya simpan buah,NO_MATCH,,panjang_tangkai_buah_masak,0.7137,
+MagnetoZS (bge-m3),R02,Ketahanan terhadap hama,NO_MATCH,,tekstur_daun,0.7277,tekstur_daun
+MagnetoZS (bge-m3),R02,Ketahanan terhadap penyakit,NO_MATCH,,kedudukan_kelopak_bunga,0.6487,
+MagnetoZS (bge-m3),R02,Hasil buah per hektar,NO_MATCH,,keliling_buah_masak,0.6318,
+MagnetoZS (bge-m3),R02,Populasi per hektar,NO_MATCH,,jumlah_gagang_bunga_ruas,0.631,
+MagnetoZS (bge-m3),R02,Kebutuhan benih per hektar,NO_MATCH,,lebar_mahkota_bunga,0.6498,
+MagnetoZS (bge-m3),R02,Penciri utama,NO_MATCH,,bentuk_kelopak_buah_muda,0.7078,
+MagnetoZS (bge-m3),R02,Keunggulan varietas,NO_MATCH,,posisi_buah_muda,0.5464,
+MagnetoZS (bge-m3),R02,Wilayah adaptasi,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.7027,
+MagnetoZS (bge-m3),R02,Asal,NO_MATCH,,umur,0.7007,
+MagnetoZS (bge-m3),R02,Silsilah,NO_MATCH,,panjang_kelopak_buah_muda,0.6423,
+MagnetoZS (bge-m3),R02,Golongan varietas,NO_MATCH,,batang,0.7436,batang
+MagnetoZS (bge-m3),R02,Pemohon,NO_MATCH,,tepi_daun,0.7315,tepi_daun
+MagnetoZS (bge-m3),R02,Pemulia,NO_MATCH,,habitus,0.6813,
+MagnetoZS (bge-m3),R02,Peneliti,NO_MATCH,,kedudukan_daun,0.671,
+MagnetoZS (bge-m3),N07,Varietas Cabai,NO_MATCH,,gambar_buah,0.6785,
+MagnetoZS (bge-m3),N07,Asal,NO_MATCH,,lokasi,0.6529,
+MagnetoZS (bge-m3),N07,Silsilah,NO_MATCH,,panjang_mahkota,0.6753,
+MagnetoZS (bge-m3),N07,Golongan varietas,NO_MATCH,,kedudukan_daun,0.7973,kedudukan_daun
+MagnetoZS (bge-m3),N07,Tinggi tanaman,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,1.0,tinggi_tanaman
+MagnetoZS (bge-m3),N07,Bentuk penampang batang,NO_MATCH,,bentuk_ujung_buah,0.8664,bentuk_ujung_buah
+MagnetoZS (bge-m3),N07,Bentuk habitus tanaman,ONE_TO_ONE,habitus,umur,0.8388,umur
+MagnetoZS (bge-m3),N07,Diameter batang,NO_MATCH,,panjang_gagang_bunga,0.7909,panjang_gagang_bunga
+MagnetoZS (bge-m3),N07,Warna batang,NO_MATCH,,warna_pangkal_tangkai_daun_bag_bawah,0.728,warna_pangkal_tangkai_daun_bag_bawah
+MagnetoZS (bge-m3),N07,Intensitas pewarnaan antosianin pada buku,NO_MATCH,,bentuk_pangkal_daun,0.7457,bentuk_pangkal_daun
+MagnetoZS (bge-m3),N07,Bentuk daun,ONE_TO_ONE,bentuk_daun,bentuk_daun,1.0,bentuk_daun
+MagnetoZS (bge-m3),N07,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,1.0,warna_daun
+MagnetoZS (bge-m3),N07,Bentuk bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,1.0,bentuk_bunga
+MagnetoZS (bge-m3),N07,Warna bunga kelopak,ONE_TO_ONE,warna_kelopak_bunga,warna_gagang_bunga,0.7861,warna_gagang_bunga
+MagnetoZS (bge-m3),N07,Mahkota,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.8094,warna_mahkota
+MagnetoZS (bge-m3),N07,kepala putik,NO_MATCH,,tekstur_daun,0.7549,tekstur_daun
+MagnetoZS (bge-m3),N07,Umur mulai berbunga,NO_MATCH,,panjang_kelopak_bunga,0.6858,
+MagnetoZS (bge-m3),N07,Umur mulai panen,NO_MATCH,,umur,0.4776,
+MagnetoZS (bge-m3),N07,Bentuk buah,ONE_TO_ONE,bentuk_buah,bentuk_buah,1.0,bentuk_buah
+MagnetoZS (bge-m3),N07,Warna buah muda,ONE_TO_ONE,warna_buah_muda,warna_buah_muda,0.8715,warna_buah_muda
+MagnetoZS (bge-m3),N07,Warna buah tua,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.8022,warna_buah_masak
+MagnetoZS (bge-m3),N07,Tebal kulit buah,NO_MATCH,,keliling_kelopak_buah_masak,0.7479,keliling_kelopak_buah_masak
+MagnetoZS (bge-m3),N07,Rasa buah,NO_MATCH,,bentuk_kelopak_buah_muda,0.8176,bentuk_kelopak_buah_muda
+MagnetoZS (bge-m3),N07,Bentuk biji,NO_MATCH,,bentuk_kelopak_bunga,0.8423,bentuk_kelopak_bunga
+MagnetoZS (bge-m3),N07,Warna biji,ONE_TO_ONE,warna_biji,warna_biji,1.0,warna_biji
+MagnetoZS (bge-m3),N07,Berat 1000 biji,NO_MATCH,,panjang_benangsari,0.6931,
+MagnetoZS (bge-m3),N07,Berat per buah,NO_MATCH,,keliling_kelopak_buah_muda,0.6921,
+MagnetoZS (bge-m3),N07,Jumlah buah per tanaman,NO_MATCH,,jumlah_biji_buah_masak,0.7679,jumlah_biji_buah_masak
+MagnetoZS (bge-m3),N07,Berat buah per tanaman,NO_MATCH,,panjang_kelopak_buah_muda,0.7355,panjang_kelopak_buah_muda
+MagnetoZS (bge-m3),N07,Ketahanan terhadap penyakit,NO_MATCH,,kedudukan_kelopak_bunga,0.7406,kedudukan_kelopak_bunga
+MagnetoZS (bge-m3),N07,Daya simpan buah pada suhu 24-27°C,NO_MATCH,,panjang_kelopak_buah_masak,0.6905,
+MagnetoZS (bge-m3),N07,Hasil buah per hektar,NO_MATCH,,panjang_tangkai_buah_muda,0.6551,
+MagnetoZS (bge-m3),N07,Populasi per hektar,NO_MATCH,,adaptasi_ekologi,0.4582,
+MagnetoZS (bge-m3),N07,Kebutuhan benih per hektar,NO_MATCH,,lebar_mahkota_bunga,0.6883,
+MagnetoZS (bge-m3),N07,Penciri utama,NO_MATCH,,keliling_buah_muda,0.6627,
+MagnetoZS (bge-m3),N07,Keunggulan varietas,NO_MATCH,,panjang_buah_muda,0.614,
+MagnetoZS (bge-m3),N07,Wilayah adaptasi,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.7358,adaptasi_ekologi
+MagnetoZS (bge-m3),N07,Warna kelopak bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,1.0,warna_kelopak_bunga
+MagnetoZS (bge-m3),N07,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,warna_tangkai_sari,0.7981,warna_tangkai_sari
+MagnetoZS (bge-m3),N07,Warna kepala putik,NO_MATCH,,warna_tangkai_putik,0.8114,warna_tangkai_putik
+MagnetoZS (bge-m3),N07,Daya simpan buah pada suhu 25-31°C,NO_MATCH,,panjang_tangkai_buah_masak,0.6783,
+MagnetoZS (bge-m3),N07,Pemohon,NO_MATCH,,tepi_daun,0.7614,tepi_daun
+MagnetoZS (bge-m3),N07,Pemulia,NO_MATCH,,kedudukan_daun,0.4733,
+MagnetoZS (bge-m3),N07,Peneliti,NO_MATCH,,bentuk_bunga,0.4544,
+MagnetoZS (bge-m3),N07,Tinggi dikotomus,NO_MATCH,,panjang_tangkai_daun,0.7225,panjang_tangkai_daun
+MagnetoZS (bge-m3),N07,Lebar tajuk,NO_MATCH,,luas_daun,0.752,luas_daun
+MagnetoZS (bge-m3),N07,Tipe tumbuh tanaman,ONE_TO_ONE,habitus,posisi_buah_masak,0.8488,posisi_buah_masak
+MagnetoZS (bge-m3),N07,Bentuk batang,NO_MATCH,,batang,0.8424,batang
+MagnetoZS (bge-m3),N07,Pemendekan ruas-internode,NO_MATCH,,gambar_batang,0.7259,gambar_batang
+MagnetoZS (bge-m3),N07,Panjang daun,ONE_TO_ONE,panjang_daun,panjang_daun,1.0,panjang_daun
+MagnetoZS (bge-m3),N07,Lebar daun,ONE_TO_ONE,lebar_daun,lebar_daun,1.0,lebar_daun
+MagnetoZS (bge-m3),N07,Umur berbunga,NO_MATCH,,gambar_bunga,0.7432,gambar_bunga
+MagnetoZS (bge-m3),N07,Posisi bunga,ONE_TO_ONE,posisi_bunga,posisi_bunga,1.0,posisi_bunga
+MagnetoZS (bge-m3),N07,Warna kotak sari,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.794,warna_kepala_sari
+MagnetoZS (bge-m3),N07,Posisi stigma terhadap anther,NO_MATCH,,habitus,0.7933,habitus
+MagnetoZS (bge-m3),N07,Umur panen,NO_MATCH,,gambar_daun,0.7413,gambar_daun
+MagnetoZS (bge-m3),N07,Diameter buah,NO_MATCH,,panjang_buah_masak,0.7759,panjang_buah_masak
+MagnetoZS (bge-m3),N07,Tebal daging buah,NO_MATCH,,keliling_buah_masak,0.7377,keliling_buah_masak
+MagnetoZS (bge-m3),N07,Ujung buah,ONE_TO_ONE,bentuk_ujung_buah,bentuk_ujung_daun,0.8591,bentuk_ujung_daun
+MagnetoZS (bge-m3),N07,Warna buah intermediate,NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.7576,warna_pangkal_tangkai_daun_bag_atas
+MagnetoZS (bge-m3),N07,Bobot per buah,NO_MATCH,,jumlah_mahkota_bunga,0.7162,
+MagnetoZS (bge-m3),N07,Bobot buah pertanaman,NO_MATCH,,panjang_putik,0.7322,panjang_putik
+MagnetoZS (bge-m3),N07,Umur daya simpan,NO_MATCH,,posisi_buah_muda,0.7469,posisi_buah_muda
+MagnetoZS (bge-m3),N07,Produktivitas (Potensi hasil),NO_MATCH,,adaptasi_ekologi,0.4702,
+MagnetoZS (bge-m3),N07,Populasi Tanaman per hektar,NO_MATCH,,jumlah_gagang_bunga_ruas,0.6901,
+MagnetoZS (bge-m3),N08,Genotype name,NO_MATCH,,habitus,0.7256,habitus
+MagnetoZS (bge-m3),N08,Species,NO_MATCH,,posisi_bunga,0.782,posisi_bunga
+MagnetoZS (bge-m3),N08,Crown diameter,NO_MATCH,,luas_daun,0.7238,luas_daun
+MagnetoZS (bge-m3),N08,Leaf shape,ONE_TO_ONE,bentuk_daun,bentuk_kelopak_bunga,0.8137,bentuk_kelopak_bunga
+MagnetoZS (bge-m3),N08,Fruit diameter,NO_MATCH,,keliling_buah_muda,0.7643,keliling_buah_muda
+MagnetoZS (bge-m3),N08,Fruit shape,ONE_TO_ONE,bentuk_buah,bentuk_ujung_buah,0.7889,bentuk_ujung_buah
+MagnetoZS (bge-m3),N08,Stem diameter,NO_MATCH,,panjang_mahkota,0.7363,panjang_mahkota
+MagnetoZS (bge-m3),N08,Intermediate fruit colour,NO_MATCH,,bentuk_kelopak_buah_muda,0.7626,bentuk_kelopak_buah_muda
+MagnetoZS (bge-m3),N08,Pericarp thickness,NO_MATCH,,panjang_putik,0.732,panjang_putik
+MagnetoZS (bge-m3),N08,Fresh mass of seedless fruit tissue,NO_MATCH,,panjang_kelopak_buah_muda,0.7189,
+MagnetoZS (bge-m3),N08,Mature fruit weight,NO_MATCH,,jumlah_biji_buah_masak,0.7727,jumlah_biji_buah_masak
+MagnetoZS (bge-m3),N08,Branching density,NO_MATCH,,kedudukan_daun,0.7361,kedudukan_daun
+MagnetoZS (bge-m3),N08,Corolla colour,ONE_TO_ONE,warna_mahkota,bentuk_bunga,0.7601,bentuk_bunga
+MagnetoZS (bge-m3),N08,Mature fruit colour,ONE_TO_ONE,warna_buah_masak,posisi_buah_masak,0.7408,posisi_buah_masak
+MagnetoZS (bge-m3),N08,Dry mass of seedless fruit tissue,NO_MATCH,,panjang_kelopak_buah_masak,0.703,
+MagnetoZS (bge-m3),N08,Plant height,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.8032,tinggi_tanaman
+MagnetoZS (bge-m3),N08,Stem length,NO_MATCH,,panjang_daun,0.6865,
+MagnetoZS (bge-m3),N08,Immature fruit colour,ONE_TO_ONE,warna_buah_muda,gambar_buah,0.7676,gambar_buah
+MagnetoZS (bge-m3),N08,Mature fruit length,ONE_TO_ONE,panjang_buah_masak,panjang_buah_muda,0.7351,panjang_buah_muda
+MagnetoZS (bge-m3),N08,Seeds per fruit,ONE_TO_ONE,jumlah_biji_buah_masak,warna_buah_masak,0.7192,
+MagnetoZS (bge-m3),N08,Plant growth habit,ONE_TO_ONE,habitus,jumlah_mahkota_bunga,0.8041,jumlah_mahkota_bunga
+MagnetoZS (bge-m3),N09,Asal,NO_MATCH,,batang,0.6977,
+MagnetoZS (bge-m3),N09,Silsilah,NO_MATCH,,jumlah_biji_buah_masak,0.394,
+MagnetoZS (bge-m3),N09,Golongan varietas,NO_MATCH,,kedudukan_daun,0.7659,kedudukan_daun
+MagnetoZS (bge-m3),N09,Tinggi tanaman,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,1.0,tinggi_tanaman
+MagnetoZS (bge-m3),N09,Bentuk penampang batang,NO_MATCH,,bentuk_ujung_buah,0.8574,bentuk_ujung_buah
+MagnetoZS (bge-m3),N09,Diameter batang,NO_MATCH,,panjang_mahkota,0.8223,panjang_mahkota
+MagnetoZS (bge-m3),N09,Warna batang,NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.8059,warna_pangkal_tangkai_daun_bag_atas
+MagnetoZS (bge-m3),N09,Bentuk daun,ONE_TO_ONE,bentuk_daun,bentuk_daun,1.0,bentuk_daun
+MagnetoZS (bge-m3),N09,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,1.0,warna_daun
+MagnetoZS (bge-m3),N09,Bentuk bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,1.0,bentuk_bunga
+MagnetoZS (bge-m3),N09,Warna kelopak bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,1.0,warna_kelopak_bunga
+MagnetoZS (bge-m3),N09,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,warna_tangkai_sari,0.8039,warna_tangkai_sari
+MagnetoZS (bge-m3),N09,Warna kepala putik,NO_MATCH,,warna_kepala_sari,0.8146,warna_kepala_sari
+MagnetoZS (bge-m3),N09,Umur mulai berbunga,NO_MATCH,,panjang_gagang_bunga,0.6816,
+MagnetoZS (bge-m3),N09,Umur mulai panen,NO_MATCH,,jumlah_biji_buah_masak,0.4142,
+MagnetoZS (bge-m3),N09,Bentuk buah,ONE_TO_ONE,bentuk_buah,bentuk_buah,1.0,bentuk_buah
+MagnetoZS (bge-m3),N09,Warna buah muda,ONE_TO_ONE,warna_buah_muda,warna_buah_muda,0.9153,warna_buah_muda
+MagnetoZS (bge-m3),N09,Warna buah tua,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.8356,warna_buah_masak
+MagnetoZS (bge-m3),N09,Tebal kulit buah,NO_MATCH,,keliling_kelopak_buah_masak,0.7813,keliling_kelopak_buah_masak
+MagnetoZS (bge-m3),N09,Rasa buah,NO_MATCH,,gambar_buah,0.7533,gambar_buah
+MagnetoZS (bge-m3),N09,Bentuk biji,NO_MATCH,,bentuk_kelopak_buah_muda,0.8108,bentuk_kelopak_buah_muda
+MagnetoZS (bge-m3),N09,Warna biji,ONE_TO_ONE,warna_biji,warna_biji,1.0,warna_biji
+MagnetoZS (bge-m3),N09,Berat 1.000 biji,NO_MATCH,,panjang_benangsari,0.7438,panjang_benangsari
+MagnetoZS (bge-m3),N09,Berat per buah,NO_MATCH,,panjang_buah_muda,0.7386,panjang_buah_muda
+MagnetoZS (bge-m3),N09,Jumlah buah per tanaman,NO_MATCH,,luas_daun,0.7138,
+MagnetoZS (bge-m3),N09,Berat buah per tanaman,NO_MATCH,,keliling_buah_muda,0.7069,
+MagnetoZS (bge-m3),N09,Ketahanan terhadap hama,NO_MATCH,,adaptasi_ekologi,0.7023,
+MagnetoZS (bge-m3),N09,Ketahanan terhadap penyakit,NO_MATCH,,kedudukan_kelopak_bunga,0.3804,
+MagnetoZS (bge-m3),N09,Daya simpan buah pada suhu 24-27 oC,NO_MATCH,,panjang_tangkai_buah_masak,0.6772,
+MagnetoZS (bge-m3),N09,Hasil buah per hektar,NO_MATCH,,jumlah_biji_buah_masak,0.7366,jumlah_biji_buah_masak
+MagnetoZS (bge-m3),N09,Populasi per hektar,NO_MATCH,,tinggi_tanaman,0.3867,
+MagnetoZS (bge-m3),N09,Kebutuhan benih per hektar,NO_MATCH,,warna_mahkota,0.3983,
+MagnetoZS (bge-m3),N09,Penciri utama,NO_MATCH,,warna_buah_muda,0.4515,
+MagnetoZS (bge-m3),N09,Keunggulan varietas,NO_MATCH,,tinggi_tanaman,0.3349,
+MagnetoZS (bge-m3),N09,Wilayah adaptasi,ONE_TO_ONE,adaptasi_ekologi,lokasi,0.5405,
+MagnetoZS (bge-m3),N09,Ukuran daun Panjang,ONE_TO_ONE,panjang_daun,panjang_tangkai_daun,0.8345,panjang_tangkai_daun
+MagnetoZS (bge-m3),N09,Ukuran daun Lebar,ONE_TO_ONE,lebar_daun,panjang_kelopak_buah_muda,0.7672,panjang_kelopak_buah_muda
+MagnetoZS (bge-m3),N09,Ukuran buah Diameter,NO_MATCH,,keliling_buah_masak,0.8025,keliling_buah_masak
+MagnetoZS (bge-m3),N09,Berat 1000 biji,NO_MATCH,,jumlah_mahkota_bunga,0.6749,
+MagnetoZS (bge-m3),N09,Daya simpan buah pada suhu (25-30 oC),NO_MATCH,,posisi_buah_muda,0.7401,posisi_buah_muda
+MagnetoZS (bge-m3),N09,Populasi Tanaman per ha,NO_MATCH,,jumlah_gagang_bunga_ruas,0.7041,
+MagnetoZS (bge-m3),N09,Kebutuhan benih per ha,NO_MATCH,,bentuk_kelopak_bunga,0.4241,
+MagnetoZS (bge-m3),N09,Tinggi tanaman (cm),ONE_TO_ONE,tinggi_tanaman,panjang_kelopak_bunga,0.771,panjang_kelopak_bunga
+MagnetoZS (bge-m3),N09,Habitus tanaman,ONE_TO_ONE,habitus,habitus,0.8314,habitus
+MagnetoZS (bge-m3),N09,Diameter batang (cm),NO_MATCH,,lebar_mahkota_bunga,0.8032,lebar_mahkota_bunga
+MagnetoZS (bge-m3),N09,Panjang daun,ONE_TO_ONE,panjang_daun,panjang_daun,1.0,panjang_daun
+MagnetoZS (bge-m3),N09,Lebar daun,ONE_TO_ONE,lebar_daun,lebar_daun,1.0,lebar_daun
+MagnetoZS (bge-m3),N09,Warna bunga,ONE_TO_ONE,warna_mahkota,posisi_bunga,0.7747,posisi_bunga
+MagnetoZS (bge-m3),N09,Kelopak,ONE_TO_ONE,warna_kelopak_bunga,bentuk_kelopak_bunga,0.8479,bentuk_kelopak_bunga
+MagnetoZS (bge-m3),N09,Mahkota,ONE_TO_ONE,warna_mahkota,tekstur_daun,0.7667,tekstur_daun
+MagnetoZS (bge-m3),N09,Umur mulai berbunga (hari),NO_MATCH,,umur,0.7709,umur
+MagnetoZS (bge-m3),N09,Umur mulai panen (hari),NO_MATCH,,gambar_daun,0.7077,
+MagnetoZS (bge-m3),N09,Tebal kulit buah (cm),NO_MATCH,,keliling_kelopak_buah_muda,0.7703,keliling_kelopak_buah_muda
+MagnetoZS (bge-m3),N09,Daya simpan buah pada suhu kamar (24-27 oC),NO_MATCH,,kedudukan_kelopak_bunga,0.7183,
+MagnetoZS (bge-m3),N09,Hasil buah per hektar (ton),NO_MATCH,,bentuk_kelopak_buah_muda,0.4088,
+MagnetoZS (bge-m3),N09,Populasi per hektar (tanaman),NO_MATCH,,gambar_batang,0.63,
+MagnetoZS (bge-m3),N09,Kebutuhan benih per hektar (g),NO_MATCH,,panjang_kelopak_bunga,0.4175,
+MagnetoZS (bge-m3),N09,Bentuk pangkal daun,ONE_TO_ONE,bentuk_pangkal_daun,bentuk_pangkal_daun,1.0,bentuk_pangkal_daun
+MagnetoZS (bge-m3),N09,Kelopak Bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_gagang_bunga,0.8674,warna_gagang_bunga
+MagnetoZS (bge-m3),N09,Mahkota Bunga,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.8974,warna_mahkota
+MagnetoZS (bge-m3),N09,Kepala Putik,NO_MATCH,,warna_tangkai_putik,0.8832,warna_tangkai_putik
+MagnetoZS (bge-m3),N09,Kotak Sari,ONE_TO_ONE,warna_kepala_sari,warna_pangkal_tangkai_daun_bag_bawah,0.7983,warna_pangkal_tangkai_daun_bag_bawah
+MagnetoZS (bge-m3),N09,Daya simpan buah pada suhu (25-27 oC),NO_MATCH,,posisi_buah_masak,0.4256,
+MagnetoZS (bge-m3),N09,Pemohon,NO_MATCH,,tepi_daun,0.7315,tepi_daun
+MagnetoZS (bge-m3),N09,Pemulia,NO_MATCH,,gambar_bunga,0.632,
+MagnetoZS (bge-m3),N09,Peneliti,NO_MATCH,,kedudukan_daun,0.3934,
+MagnetoZS (bge-m3),N09,Panjang dikotomus,NO_MATCH,,panjang_kelopak_buah_masak,0.772,panjang_kelopak_buah_masak
+MagnetoZS (bge-m3),N09,Panjang ruas batang,NO_MATCH,,panjang_putik,0.8295,panjang_putik
+MagnetoZS (bge-m3),N09,Daya simpan buah pada suhu 25 - 27 oC,NO_MATCH,,posisi_buah_masak,0.7412,posisi_buah_masak
+MagnetoZS (bge-m3),N09,Profil potongan melintang,NO_MATCH,,bentuk_ujung_daun,0.7882,bentuk_ujung_daun
+MagnetoZS (bge-m3),N09,Diameter buah,NO_MATCH,,panjang_buah_masak,0.799,panjang_buah_masak
+MagnetoZS (bge-m3),N09,Daya simpan buah pada suhu 27-31 oC,NO_MATCH,,panjang_tangkai_buah_muda,0.6828,

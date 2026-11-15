@@ -1,0 +1,832 @@
+[
+ {
+  "key": "habitus",
+  "label": "habitus",
+  "domain": "vegetatif",
+  "examples": [
+   "perdu",
+   "terna"
+  ],
+  "alt_labels": [
+   "Bentuk pertumbuhan tanaman"
+  ]
+ },
+ {
+  "key": "tinggi_tanaman",
+  "label": "tinggi tanaman",
+  "domain": "vegetatif",
+  "examples": [
+   "˃ 100 cm; 20 cm",
+   "60 - 89 cm",
+   "60 - 155 cm",
+   "40 - 85 cm",
+   "33 -70 cm",
+   "45 - 94 cm",
+   "43 - 44 cm",
+   "44.5- 50 cm",
+   "50 - 77 cm"
+  ],
+  "alt_labels": [
+   "plant height",
+   "mature plant height",
+   "vertical plant size",
+   "vertical height at maturity"
+  ]
+ },
+ {
+  "key": "umur",
+  "label": "umur",
+  "domain": "vegetatif",
+  "examples": [
+   "bertahunan/perennial",
+   "semusim",
+   "semi bertahunan"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "adaptasi_ekologi",
+  "label": "adaptasi ekologi",
+  "domain": "vegetatif",
+  "examples": [
+   "dataran tinggi ˃ 2000 m",
+   "dataran rendah-tinggi"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "batang",
+  "label": "batang",
+  "domain": "vegetatif",
+  "examples": [
+   "berbulu",
+   "gundul/tidak berbulu"
+  ],
+  "alt_labels": [
+   "stem hairiness",
+   "stem pubescence"
+  ]
+ },
+ {
+  "key": "tekstur_daun",
+  "label": "tekstur daun",
+  "domain": "daun",
+  "examples": [
+   "kasap",
+   "halus"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_daun",
+  "label": "warna daun",
+  "domain": "daun",
+  "examples": [
+   "green group 139 B",
+   "green group 137 A",
+   "green group  143 A",
+   "green group 137 B; gren group 137 A",
+   "green group NN137 B",
+   "yellow-green group 147 A"
+  ],
+  "alt_labels": [
+   "Warna dominan daun"
+  ]
+ },
+ {
+  "key": "panjang_daun",
+  "label": "panjang daun",
+  "domain": "daun",
+  "examples": [
+   "11 - 12 cm",
+   "8,7 - 14,5 cm",
+   "10 -14,5 cm",
+   "7 - 12,5 m",
+   "5,5 -10,5 cm",
+   "12 -15,3 cm",
+   "6,5 -10,5 cm",
+   "9,5 - 11,7 cm",
+   "10,8 -15,8 cm",
+   "12,5 - 15,5 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "lebar_daun",
+  "label": "lebar daun",
+  "domain": "daun",
+  "examples": [
+   "7,5 cm",
+   "3,2 - 5,3 cm",
+   "5,6 - 11,2 cm",
+   "2,2 - 4 cm",
+   "2,1 - 3,5 cm",
+   "7 - 7,8 cm",
+   "2,5 - 4,7 cm",
+   "4,5 - 5,5 cm",
+   "5,2 - 9 cm",
+   "6,8 - 9,2 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "luas_daun",
+  "label": "luas daun",
+  "domain": "daun",
+  "examples": [
+   "36,788 - 57,509 cm²",
+   "137,016 - 165,396 cm²",
+   "31,851 - 38,264 cm²",
+   "27,664 - 30,161 cm²",
+   "60,163 - 151,596 cm²; 66,132 - 68,944 cm²",
+   "19,506 - 30,121 cm²",
+   "22,387 - 33,728 cm²",
+   "50,424 - 76,052 cm²",
+   "55,149 - 100,992cm²"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_tangkai_daun",
+  "label": "panjang tangkai daun",
+  "domain": "daun",
+  "examples": [
+   "4 - 5 cm",
+   "2,1 -11,5 cm",
+   "2 -7 cm",
+   "2,3 - 5 cm",
+   "1,9 - 3,5 cm",
+   "4,5 - 7 cm",
+   "4,5 - 10,3 cm",
+   "4,5 - 6,3 cm",
+   "3 - 4,7 cm",
+   "2,5 - 5,6 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_pangkal_tangkai_daun_bag_atas",
+  "label": "warna pangkal tangkai daun bag atas",
+  "domain": "daun",
+  "examples": [
+   "green group 137 C",
+   "violet-blue group 89 C",
+   "green group 137 B; green group 136  C",
+   "green group 137 D",
+   "green group 136 C",
+   "green group 136  C"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_pangkal_tangkai_daun_bag_bawah",
+  "label": "warna pangkal tangkai daun bag bawah",
+  "domain": "daun",
+  "examples": [
+   "green group 138 C",
+   "violet-blue group 89 C",
+   "green group 138 B; green group  136 D",
+   "green group 138 D",
+   "green group  136 D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "bentuk_ujung_daun",
+  "label": "bentuk ujung daun",
+  "domain": "daun",
+  "examples": [
+   "luncip (acuminate)",
+   "lancip (acute)"
+  ],
+  "alt_labels": [
+   "leaf tip shape",
+   "leaf apex shape"
+  ]
+ },
+ {
+  "key": "bentuk_pangkal_daun",
+  "label": "bentuk pangkal daun",
+  "domain": "daun",
+  "examples": [
+   "lancip (acute)",
+   "attenuate"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "bentuk_daun",
+  "label": "bentuk daun",
+  "domain": "daun",
+  "examples": [
+   "membulat, membulat telur (ovate)",
+   "ovate",
+   "deltoid",
+   "oblong",
+   "bulat telur sungsang"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "tepi_daun",
+  "label": "tepi daun",
+  "domain": "daun",
+  "examples": [
+   "entire"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "kedudukan_daun",
+  "label": "kedudukan daun",
+  "domain": "daun",
+  "examples": [
+   "bersilang",
+   "bersilang berhadapan"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_mahkota",
+  "label": "warna mahkota",
+  "domain": "bunga",
+  "examples": [
+   "ungu",
+   "white group 155 A",
+   "yellow-green group 151 C",
+   "green group 142 C; green group 138 B - C",
+   "yellow green group 150 D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_mahkota",
+  "label": "panjang mahkota",
+  "domain": "bunga",
+  "examples": [
+   "2 - 2,5 cm",
+   "1,1 -1,5 cm",
+   "1 -  2,6  cm",
+   "0,9 - 3 cm",
+   "0,6 - 1,1 cm",
+   "0,8 - 1,2 cm",
+   "1 -1,4 cm",
+   "0,6 - 0,9 cm",
+   "0,6 - 0,8 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "lebar_mahkota_bunga",
+  "label": "lebar mahkota bunga",
+  "domain": "bunga",
+  "examples": [
+   "1 - 1,2 cm",
+   "0,8 -1,2 cm",
+   "0,5 - 1,5 cm",
+   "0,5 - 1,2 cm",
+   "0,3 - 0,7 cm",
+   "0,4 - 0,6 cm",
+   "0,3 - 0,5 cm",
+   "0,5 - 0,6 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "jumlah_mahkota_bunga",
+  "label": "jumlah mahkota bunga",
+  "domain": "bunga",
+  "examples": [
+   "7",
+   "5 -7",
+   "5 - 6",
+   "5 - 7",
+   "5 -'6",
+   "5",
+   "4 -'5"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "bentuk_bunga",
+  "label": "bentuk bunga",
+  "domain": "bunga",
+  "examples": [
+   "seperti bintang"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_tangkai_putik",
+  "label": "warna tangkai putik",
+  "domain": "bunga",
+  "examples": [
+   "ungu",
+   "greyed-yellow group 160 B",
+   "grey-white group 156 B",
+   "green white group 157 D; white group 155D",
+   "White group 155 D",
+   "white group NN 155 C",
+   "white group N155 D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_putik",
+  "label": "panjang putik",
+  "domain": "bunga",
+  "examples": [
+   "0,5 - 0,6 cm",
+   "0,1 - 0,4 cm",
+   "0,4 -0,6 cm",
+   "0,4 - 0,7 cm",
+   "0,2 - 0,6 cm",
+   "0,4 - 0,6 cm",
+   "0,5 - 0,7 cm",
+   "0,4 - 0,5 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_kepala_sari",
+  "label": "warna kepala sari",
+  "domain": "bunga",
+  "examples": [
+   "ungu",
+   "black group 202 B",
+   "grey ed purple group N187 A; greyed purple group N 187 C; violet-blue group N89D",
+   "greyed-purple group N186A",
+   "blue green group 116 B",
+   "greyed-yellow group 162 D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_tangkai_sari",
+  "label": "warna tangkai sari",
+  "domain": "bunga",
+  "examples": [
+   "ungu",
+   "white group 155  A",
+   "greyed-purple group 186 D; greyed yellow group 160 B; violet blue group 90 C",
+   "grey-brown group 199D",
+   "white group NN 155 B",
+   "red purple group 64 A"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_benangsari",
+  "label": "panjang benangsari",
+  "domain": "bunga",
+  "examples": [
+   "0,6 cm",
+   "0,5 cm",
+   "0,7 cm",
+   "0,6 - 0,7 cm",
+   "0,4 - 0,6 cm",
+   "0,4 cm",
+   "0,3 - 0,6 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_gagang_bunga",
+  "label": "warna gagang bunga",
+  "domain": "bunga",
+  "examples": [
+   "green group 137 B",
+   "green group 138 B",
+   "green group 141 C",
+   "green group 143 B",
+   "green group 141 C; green group 137 C",
+   "green group 131 B",
+   "green group 137 D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_gagang_bunga",
+  "label": "panjang gagang bunga",
+  "domain": "bunga",
+  "examples": [
+   "1,7 - 2,5 cm",
+   "2,5 - 2,7 cm",
+   "2 - 3,5 cm",
+   "2 - 3 cm",
+   "1 - 2,8 cm",
+   "1,4 - 2,1 cm",
+   "1,3 - 2,7 cm",
+   "1,4 - 2,3 cm",
+   "1,5 - 1,6 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "jumlah_gagang_bunga_ruas",
+  "label": "jumlah gagang bunga/ruas",
+  "domain": "bunga",
+  "examples": [
+   "1",
+   "2 - 5",
+   "1 - '2",
+   "1; sangat jarang 2'",
+   "1-2'",
+   "1 -jarang yg 2 (2 pohon)"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "posisi_bunga",
+  "label": "posisi bunga",
+  "domain": "bunga",
+  "examples": [
+   "tegak",
+   "menggantung"
+  ],
+  "alt_labels": [
+   "Arah bunga pada tanaman"
+  ]
+ },
+ {
+  "key": "bentuk_kelopak_bunga",
+  "label": "bentuk kelopak bunga",
+  "domain": "bunga",
+  "examples": [
+   "cup"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_kelopak_bunga",
+  "label": "panjang kelopak bunga",
+  "domain": "bunga",
+  "examples": [
+   "0,2 - 0,5 cm",
+   "0,3 - 0,5 cm",
+   "0,3 -  0,6 cm",
+   "0,2 - 0,4 cm",
+   "0,3 - 0,4 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_kelopak_bunga",
+  "label": "warna kelopak bunga",
+  "domain": "bunga",
+  "examples": [
+   "green group 137 B",
+   "green group 141 C",
+   "green group 143 A",
+   "green group 141 C; green group 136 B",
+   "green group 131B",
+   "green group 137 D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "kedudukan_kelopak_bunga",
+  "label": "kedudukan kelopak bunga",
+  "domain": "bunga",
+  "examples": [
+   "tetap melekat pada buah"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_buah_muda",
+  "label": "panjang buah muda",
+  "domain": "buah",
+  "examples": [
+   "5 1,",
+   "8,2 - 11 cm",
+   "3,5 - 3,8 cm",
+   "10,3 - 17 cm",
+   "11,5 - 15,1 cm",
+   "3,7  -  5,4 cm",
+   "6,9 - 9,5 cm",
+   "8 - 10,5 cm",
+   "2,4 - 3,3 cm"
+  ],
+  "alt_labels": [
+   "unripe fruit length",
+   "young fruit length",
+   "unripe pod length",
+   "lengthwise size of young fruit",
+   "longitudinal measurement of an unripe pod"
+  ]
+ },
+ {
+  "key": "keliling_buah_muda",
+  "label": "keliling buah muda",
+  "domain": "buah",
+  "examples": [
+   "4 ,1",
+   "3,2 -3,9 cm",
+   "8,7 - 8,9 cm",
+   "1,8 - 2,7 cm",
+   "2,1 - 2,5 cm",
+   "3 - 3,6 cm",
+   "3,2 - 3,4 cm",
+   "4,4  - 6,1 cm",
+   "1,6 - 2,4 cm"
+  ],
+  "alt_labels": [
+   "unripe fruit circumference",
+   "young fruit girth",
+   "unripe pod circumference",
+   "unripe pod girth",
+   "girth measurement of an unripe pod",
+   "circumference of young fruit"
+  ]
+ },
+ {
+  "key": "panjang_tangkai_buah_muda",
+  "label": "panjang tangkai buah muda",
+  "domain": "buah",
+  "examples": [
+   "1",
+   "3,3 - 4,5 cm",
+   "2,9 - 3,6 cm",
+   "2,7 - 5,8 cm",
+   "2,1 - 5,3 cm",
+   "1,8 - 2,6 cm",
+   "2 - 3,5 cm",
+   "2,1 - 3,4 cm",
+   "1,8 - 2,9 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_kelopak_buah_muda",
+  "label": "panjang kelopak buah muda",
+  "domain": "buah",
+  "examples": [
+   "0,4 -  0,7 cm",
+   "0,5 - 0,9 cm",
+   "0,5 - 0,8 cm",
+   "0,4 - 0,6  cm",
+   "0,4 - 0,8 cm",
+   "0,3 - 0,6 cm",
+   "0,4 - 0,6 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "keliling_kelopak_buah_muda",
+  "label": "keliling kelopak buah muda",
+  "domain": "buah",
+  "examples": [
+   "2",
+   "3 - 3,6 cm",
+   "2 - 2,7 cm",
+   "2 - 2,6 cm",
+   "2,3 - 3 cm",
+   "2,4 - 3,9 cm",
+   "3,1 - 4,5 cm",
+   "1,4  - 1,6 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "bentuk_kelopak_buah_muda",
+  "label": "bentuk kelopak buah muda",
+  "domain": "buah",
+  "examples": [
+   "cup",
+   "united"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "bentuk_buah",
+  "label": "bentuk buah",
+  "domain": "buah",
+  "examples": [
+   "kapsul",
+   "kapsul dengan kulit buah mulus",
+   "kapsul dengan kulit buah beralur",
+   "memanjang ramping",
+   "kapsul pendek",
+   "kapsul gemuk dengan kulit buah halus"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_buah_muda",
+  "label": "warna buah  muda",
+  "domain": "buah",
+  "examples": [
+   "hijau - hijau dengan bercak ungu",
+   "grreen group 139 A",
+   "green group 140 B",
+   "green group 143 A",
+   "green group 143 B",
+   "yellow green group 145 B; yellow green group 150C - yellow green group 151C",
+   "greyed-green group N189A",
+   "green group 137 A",
+   "green-yellow 1D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_buah_masak",
+  "label": "warna buah  masak",
+  "domain": "buah",
+  "examples": [
+   "merah",
+   "red group 40A",
+   "red group 40 A",
+   "red group 45 A",
+   "red group 44A; orange group N25A",
+   "red group 45 C",
+   "red group N45A",
+   "Orange group N25 A, orange-red group N30 A"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "posisi_buah_muda",
+  "label": "posisi buah muda",
+  "domain": "buah",
+  "examples": [
+   "menggantung",
+   "horizontal",
+   "tegak"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "posisi_buah_masak",
+  "label": "posisi buah masak",
+  "domain": "buah",
+  "examples": [
+   "menggantung",
+   "tegak"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_tangkai_buah_masak",
+  "label": "panjang tangkai buah masak",
+  "domain": "buah",
+  "examples": [
+   "1,5 - 3,3",
+   "3 - 4 cm",
+   "2 - 3,9 cm",
+   "2,5 - 5,2 cm",
+   "3 - 4,6 cm",
+   "2,2 - 2,7 cm",
+   "1,9 - 2,7 cm",
+   "2,5 - 3,4 cm",
+   "1,8 - 2,5 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_buah_masak",
+  "label": "panjang buah masak",
+  "domain": "buah",
+  "examples": [
+   "5 - 9",
+   "10,2 - 10,8 cm",
+   "5 - 6,5 cm",
+   "12,5 - 19,1 cm",
+   "12,8 -17,8 cm",
+   "3,3 - 4,4 cm",
+   "6,5 - 9 cm",
+   "6,6 - 12,3 cm",
+   "2,3 - 2,7 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "keliling_buah_masak",
+  "label": "keliling buah masak",
+  "domain": "buah",
+  "examples": [
+   "5  -",
+   "3,2 - 5,3 cm",
+   "8,7 - 13,8 cm",
+   "1,8 - 2,8 cm",
+   "2 - 3 cm",
+   "2,9 - 3,2 cm",
+   "3,2 - 3,5 cm",
+   "4 - 5,8 cm",
+   "1,6 - 2,4 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "panjang_kelopak_buah_masak",
+  "label": "panjang kelopak buah masak",
+  "domain": "buah",
+  "examples": [
+   "0,6 - 0,8 cm",
+   "0,6 - 0,9 cm",
+   "0,3 - 0,5 cm",
+   "0,5 - 0,9 cm",
+   "0,4 - 0,7 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "keliling_kelopak_buah_masak",
+  "label": "keliling kelopak buah masak",
+  "domain": "buah",
+  "examples": [
+   "2",
+   "3,8 - 4 cm",
+   "0,8 - 1,5 cm",
+   "1,9 - 3,2 cm",
+   "2 - 3 cm",
+   "2,3 - 2,4",
+   "3,4 - 3,6 cm",
+   "3,2 - 4,2 cm",
+   "1,1 - 1,6 cm"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "bentuk_ujung_buah",
+  "label": "bentuk ujung buah",
+  "domain": "buah",
+  "examples": [
+   "tumpul",
+   "membulat",
+   "meruncing"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "warna_biji",
+  "label": "warna biji",
+  "domain": "biji",
+  "examples": [
+   "yellow",
+   "yellow-orange group 23 C",
+   "yellow-orange group 23D"
+  ],
+  "alt_labels": []
+ },
+ {
+  "key": "jumlah_biji_buah_masak",
+  "label": "jumlah biji/buah masak",
+  "domain": "biji",
+  "examples": [
+   "8 - 71",
+   "43 - 96",
+   "22 -52",
+   "30 -71",
+   "19 -70",
+   "33 - 58",
+   "15 - 27",
+   "21 - 80",
+   "7 - 19"
+  ],
+  "alt_labels": [
+   "Seeds per mature fruit",
+   "Number of seeds per mature fruit",
+   "Seed count per mature fruit",
+   "Seeds per fruit"
+  ]
+ },
+ {
+  "key": "lokasi",
+  "label": "Lokasi",
+  "domain": "lokasi",
+  "examples": [],
+  "alt_labels": [
+   "sampling location",
+   "collection site"
+  ]
+ },
+ {
+  "key": "gambar_daun",
+  "label": "Gambar Daun",
+  "domain": "daun",
+  "examples": [],
+  "alt_labels": []
+ },
+ {
+  "key": "gambar_batang",
+  "label": "Gambar Batang",
+  "domain": "vegetatif",
+  "examples": [],
+  "alt_labels": []
+ },
+ {
+  "key": "gambar_buah",
+  "label": "Gambar Buah",
+  "domain": "buah",
+  "examples": [],
+  "alt_labels": []
+ },
+ {
+  "key": "gambar_bunga",
+  "label": "Gambar Bunga",
+  "domain": "bunga",
+  "examples": [],
+  "alt_labels": []
+ }
+]

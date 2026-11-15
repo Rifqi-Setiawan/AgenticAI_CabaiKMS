@@ -343,6 +343,37 @@ Harness, input, registri, deskripsi varietas, kanonik, varietas DB (`--db-dari-m
 
 Hasil: `hasil_eksperimen/model_visi_2026-11-14/` (`LAPORAN_D26.md`).
 
+### 6A.9 Pembanding pemetaan atribut eksternal (D27; `ekspor_tabel_banding.py`, `banding_valentine.py`, `banding_magneto.py`, `reproduksi_magneto_gdc.py`)
+Data kita dijalankan di sistem lain: atribut 7 workbook (semua nilai mentah dari parser sistem) dicocokkan ke 60 baris template kanonik (label + contoh nilai, tanpa alias), dinilai dengan gold terverifikasi dan metrik yang sama dengan 6.2. Pembanding memilih kandidat teratas per atribut, NULL di bawah ambang; ambang dipilih di pengembangan (S01-S03) lalu dipakai apa adanya di uji baru (R02, N07, N08, N09). Pembanding: Valentine (Koutras et al., ICDE 2021; paket valentine 1.1.1) dan Magneto (Liu et al., PVLDB 18, 2025; repo resmi VIDA-NYU/magneto-matcher, konfigurasi MagnetoGPT resmi untuk varian LLM, LLM = Gemini 3.8 Flash; makalah memakai GPT-4o-mini).
+
+| Metode | Precision | Recall | **F1** | Recall NULL |
+|---|---|---|---|---|
+| **CABAI-KMS S4 (sistem penuh)** | **1,000** | **1,000** | **1,000** | **1,000** |
+| Magneto LLM (bge-m3 + Gemini 3.8 Flash) | 0,985 | 0,930 | 0,957 | 0,993 |
+| Magneto LLM (mpnet + Gemini 3.8 Flash) | 1,000 | 0,845 | 0,916 | 1,000 |
+| Similarity Flooding (Valentine) | 0,864 | 0,535 | 0,661 | 0,971 |
+| Cupid (Valentine) | 0,857 | 0,507 | 0,637 | 1,000 |
+| COMA skema (Valentine) | 0,550 | 0,620 | 0,583 | 0,788 |
+| COMA skema + nilai (Valentine) | 0,465 | 0,648 | 0,541 | 0,701 |
+| Magneto ZS (mpnet, tanpa LLM) | 0,446 | 0,521 | 0,481 | 0,723 |
+| Magneto ZS (bge-m3, tanpa LLM) | 0,317 | 0,634 | 0,423 | 0,460 |
+| Jaccard-Levenshtein (Valentine) | 0,176 | 0,042 | 0,068 | 0,956 |
+
+- **Selisih signifikan** (bootstrap berpasangan per butir): CABAI-KMS vs Magneto LLM bge-m3 **+0,043 [+0,013; +0,083]**,
+  vs Magneto LLM mpnet **+0,084 [+0,037; +0,139]**. Metode klasik terbaik (Similarity Flooding) F1 0,661.
+- **Kesalahan Magneto LLM terbaik** ada di istilah morfologi yang mirip: 5 atribut ditolak padahal berpasangan (mis.
+  N08 `Leaf shape`, `Fruit shape`, `Corolla colour`, `Immature fruit colour`; kandidat teratas `bentuk_ujung_daun`,
+  `warna_buah_masak`) dan 1 NO_MATCH dipasangkan (`Stem length` -> `tinggi_tanaman`).
+- **Cek reproduksi** di benchmark GDC milik Magneto (Zenodo 10.5281/zenodo.14963587, Tabel 4 makalah): Recall@GT
+  0,371 (makalah 0,344 ± 0,081), MRR 0,707 (makalah 0,591 ± 0,094). Setup tidak merugikan Magneto.
+- **Catatan:** Magneto LLM dijalankan dari PC lewat gateway Octa (`gemini-3.8-flash`) karena 9router (antigravity)
+  menolak 403 pada 14-15 Nov 2026; CABAI-KMS memakai `gemini-3.8-flash-medium`. Magneto LLM 1 run. Metode pembanding
+  dirancang untuk tabel-ke-tabel dengan banyak nilai; target kita hanya label dan sedikit contoh nilai. Arah sebaliknya
+  (data GDC di CABAI-KMS) tidak dijalankan (domain klinis kanker, perlu template baru). Distribution-based (Valentine)
+  gagal teknis di solvernya.
+
+Hasil: `hasil_eksperimen/banding_skema_2026-11-14/` (`LAPORAN_D27.md`).
+
 ---
 
 ## 6. Hasil paper v11 (4 November 2026)

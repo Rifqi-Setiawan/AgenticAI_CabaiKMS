@@ -1,0 +1,3 @@
+metode,ambang_dev,detik,llm_panggilan,llm_coba_ulang,dev_precision,dev_recall,dev_f1,dev_recall_null,uji_precision,uji_recall,uji_f1,uji_recall_null,uji_oracle_precision,uji_oracle_recall,uji_oracle_f1,uji_oracle_recall_null,ambang_oracle_uji
+MagnetoLLM (mpnet + Gemini),0.88,5117.9,285,0,1.0,0.757,0.862,1.0,1.0,0.845,0.916,1.0,0.984,0.873,0.925,0.993,0.85
+MagnetoLLM (bge-m3 + Gemini),0.85,4654.5,285,0,1.0,0.957,0.978,1.0,0.985,0.93,0.957,0.993,0.985,0.93,0.957,0.993,0.85

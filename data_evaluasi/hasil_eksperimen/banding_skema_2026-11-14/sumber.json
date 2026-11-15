@@ -1,0 +1,3740 @@
+{
+ "N07": [
+  {
+   "id": "c4d75e86b03e45fb6da17a69fa04824967d51e548e111e783ed1b0dc96013dd4",
+   "display": "Varietas Cabai",
+   "values": [
+    "Biocalya Agrihorti",
+    "ENNO009",
+    "Arisa IPB"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7d4880993304484b5c998cfe2f514a743849b39bfd333c464bd0a5b3a473e2cd",
+   "display": "Asal",
+   "values": [
+    "Dalam Negeri",
+    "Dalam Negeri (CV. Enno Corporation)",
+    "Dalam Negeri (PKHT IPB)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "9943910429f3064985ac2bed184ba420274ffdb36d83d1667afb70e6b7277b91",
+   "display": "Silsilah",
+   "values": [
+    "Kencana x AVPP 0207",
+    "CR (02X05)-7-9-2-3-2-1-#",
+    "IPB. 136074-1-4-3-1-1"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2bab7133fcf54970cac32866c2a8d7540b44571ad6c2c70203eb33c5f1acca63",
+   "display": "Golongan varietas",
+   "values": [
+    "Bersari bebas",
+    "Bersari bebas",
+    "Bersari bebas"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "09009131483f95d624a16910f5b9cd97d5b414ad10721d8f23e188109ea56850",
+   "display": "Tinggi tanaman",
+   "values": [
+    "50,67-65,67 cm",
+    "83,00-100,42 cm",
+    "65.00-83.23 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "c15e620725f6898905ece691d4708e167aef601ebdb04b7c53de94c0439218a4",
+   "display": "Bentuk penampang batang",
+   "values": [
+    "Bulat",
+    "Bulat",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "1bf98dd39e7c2ef53f2374e2d4340f4b7df4bac053bd957565d1dc266918a227",
+   "display": "Bentuk habitus tanaman",
+   "values": [
+    "Semi-tegak",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  },
+  {
+   "id": "454bf1c7dfa85f6d6b8414b62476dd01b484eaa38a085bd96fd77fe7d08333e2",
+   "display": "Diameter batang",
+   "values": [
+    "1,02-1,27 cm",
+    "1,23-1,44 cm",
+    "10.96-11.32 mm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2d2d02f86996fffbfa52b8c935896abab4f8c8e54a76090406ec8016f4db31c5",
+   "display": "Warna batang",
+   "values": [
+    "Hijau zaitun sedang (MOG 146A)",
+    "Hijau (RHS 146A)",
+    "Hijau (RHS 143A) dengan semburat ungu (RHS N92A)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "ceb5a24d1d09df68d8cf3dc328a25abbd73582a5040fc8a522a24fc9ec5b306a",
+   "display": "Intensitas pewarnaan antosianin pada buku",
+   "values": [
+    "Sedang",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2e943f3eea75b7e2aadc12ec4f87fc0e26ed0b692fdb7330b508301400d891a2",
+   "display": "Bentuk daun",
+   "values": [
+    "Lanceolate",
+    "Lanset (Lanceolate)",
+    "Lanceolate"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_daun"
+  },
+  {
+   "id": "b1c7329591114745dc917fb9c186f3b1d9ca7a820bdec643898e5193fc12a5be",
+   "display": "Warna daun",
+   "values": [
+    "Hijau zaitun sedang (MOG 147A)",
+    "Hijau (RHS NN137A)",
+    "Hijau (RHS NN137A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_daun"
+  },
+  {
+   "id": "5e8048b468ee4ec3bddec3fdc4a5e53bb36d73b1ebd86dc75619e2355199643f",
+   "display": "Bentuk bunga",
+   "values": [
+    "Bintang",
+    "Seperti bintang",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_bunga"
+  },
+  {
+   "id": "9e4315c936cfa50ddf37bf9db06c742cccd29176985188324bd2d3dcf1d86786",
+   "display": "Warna bunga kelopak",
+   "values": [
+    "Hijau kekuningan kuat (SYG 144A)",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kelopak_bunga"
+  },
+  {
+   "id": "fdf415be981830c1b45283e12ff31cc1a1ec666a29b118e28180d1b9699fcf63",
+   "display": "Mahkota",
+   "values": [
+    "Putih kekuningan (YW NN155A)",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "0f6b3214488eaf9cbd988ed360e4fa41fcaf5a8700a51fff0b1bbfa534ce52f8",
+   "display": "kepala putik",
+   "values": [
+    "Kuning kuat (SY N144B)",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "cce6e6580ca85d08734bdb1ab447df553954f3067bda25f3087163e29a71c33d",
+   "display": "Umur mulai berbunga",
+   "values": [
+    "33-35 hst",
+    "37,17-40,83 hari setelah tanam",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7860c41da757f281680881f9e88cdeabbd697d19c7f07782f6cf3ed02c6362aa",
+   "display": "Umur mulai panen",
+   "values": [
+    "96-115 hst",
+    "96,83-101,00 hari setelah tanam",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "0c4be1947d0c6ca33b1eeafe4822091d6d360897dbb7b3c0d6a2f61b659abaa8",
+   "display": "Bentuk buah",
+   "values": [
+    "Memanjang",
+    "Segitiga sedang",
+    "Segitiga menyempit"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_buah"
+  },
+  {
+   "id": "040041314fede168db68c4d38d268746372fcb3d770f982862587e9a1ea9d7f9",
+   "display": "Warna buah muda",
+   "values": [
+    "Hijau zaitun sedang (MOG 137A)",
+    "Hijau muda (RHS 150B)",
+    "Hijau tua (RHS 143A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_muda"
+  },
+  {
+   "id": "3712d40dc5cc386067aef0489106af3a36760ca1ef199c552e33ce2fe9f8a814",
+   "display": "Warna buah tua",
+   "values": [
+    "Merah sedang (MR N45A)",
+    "Merah (RHS 42A)",
+    "Merah (RHS 45A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_masak"
+  },
+  {
+   "id": "304c57d079f2ee0ca6680d17a62ef838a2f61110bb2637cfab2ca0be2b6c1c02",
+   "display": "Tebal kulit buah",
+   "values": [
+    "0,78-1,11 mm",
+    "1,33-1,43 mm",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "ab2070f7b95c0b8e64f28bd5bad7b2f971b8ab30ef8b0aea3e1ca1f557e39e79",
+   "display": "Rasa buah",
+   "values": [
+    "Pedas",
+    "Pedas",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7a8c86dd23937213d201fe23291132e50cced5b1ad1ee0120df521a6567c193d",
+   "display": "Bentuk biji",
+   "values": [
+    "Bulat pipih",
+    "Bulat pipih",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "996ae398326427b9bd9eb585674c4b37abeca9428103e1dd8da518b9bd9915e7",
+   "display": "Warna biji",
+   "values": [
+    "Kuning terang (YL 10C)",
+    "Krem (RHS 162D)",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_biji"
+  },
+  {
+   "id": "6fb9de81af542b2b743728d90911b37d466f55acfd3ba81181996a00a41482bd",
+   "display": "Berat 1000 biji",
+   "values": [
+    "9,41-5,48 g",
+    "4,96-4,99 gram",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "eed30f96aaf15a1ef6490ae1d69c7fe114b11e4872e7052c246f431d5b925049",
+   "display": "Berat per buah",
+   "values": [
+    "5,60-6,85 g",
+    "3,47-4,29 gram",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "e18a04acd1c4313bfeb807b01fdd2f3c844f659199cf7a019436766ea3e9b7c8",
+   "display": "Jumlah buah per tanaman",
+   "values": [
+    "127-157",
+    "182,00-218,75 buah",
+    "53.33-86.14 buah"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "78e8550f47e6f9fd773c2379c3a4ea70fede1e95a50594f27a1beb28f49c4311",
+   "display": "Berat buah per tanaman",
+   "values": [
+    "0,65-0,92 kg",
+    "0,51-0,69 kg",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "bc55c0298cdd90d8d81bfbc24384f79220542b72510cc549444c2a3ef4baa0c9",
+   "display": "Ketahanan terhadap penyakit",
+   "values": [
+    "Tahan terhadap antraknos",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "40fb7612a612c182f3d0a5a79d4339d4d169c22b7faed1e878cf5ea630250b57",
+   "display": "Daya simpan buah pada suhu 24-27°C",
+   "values": [
+    "11-14 hsp",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "5dfc8425f63b66a908ce36fab8813e190ffdf0224a9f96e9f95388b5b23ef171",
+   "display": "Hasil buah per hektar",
+   "values": [
+    "12,08-18,25 ton/ha",
+    "9,19-11,68 ton/ha",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "778c7d5d73b5c4ccdbf2f6ce5e2ef6343365328968a90ddb298b5f141a39f7e1",
+   "display": "Populasi per hektar",
+   "values": [
+    "25.000 tanaman",
+    "26000-27000 tanaman",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "a0e7342727cd3b018b49299000a6b7ef465fb8aeff87760a3fc1d6107771f7b3",
+   "display": "Kebutuhan benih per hektar",
+   "values": [
+    "0,23-0,25 kg",
+    "143,19-149,80 gram",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2564ecb87b6ffc4adf6f832a48f2a110123168aecb40e7e6a2dd955c5bda0158",
+   "display": "Penciri utama",
+   "values": [
+    "1. Kedalaman rongga tangkai buah termasuk sedang, kelopak buah non enveloping, sinuasi perikarp pada bagian basal buah termasuk kuat 2. Bentuk ujung buah agak runcing 3. Warna buah muda hijau zaitun sedang (MOG 137A)",
+    "Bentuk pangkal buah bulat dengan warna buah tua merah (RSH 42A)",
+    "Keberadaan antosianin pada batang, Warna buah muda hijau tua (RHS 143A), kemengkilapan buah kusam"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "f48d1afb85484d54bac7286ff36f0ebd4d1b1a1e08724975c51263a2548fe51e",
+   "display": "Keunggulan varietas",
+   "values": [
+    "Tahan terhadap antraknos",
+    "Potensi hasil buah per hektar tinggi (9,19-11,68 ton/ha)",
+    "Produktivitas tinggi"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7f987fcc7c8d8743a00994e81fe4adb1d0a8a7fbb981d070d4b4e553a38b5146",
+   "display": "Wilayah adaptasi",
+   "values": [
+    "Sesuai untuk dataran menengah hingga dataran tinggi pada musim hujan",
+    "Beradaptasi dengan baik di dataran rendah di Kabupaten Jember pada musim penghujan",
+    "Sesuai di dataran rendah di musim hujan"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "adaptasi_ekologi"
+  },
+  {
+   "id": "02f181b4dbb62901f87dcd080843797f65b7f061fcd149fad653c0d4cba523ce",
+   "display": "Warna kelopak bunga",
+   "values": [
+    "",
+    "Hijau (RHS 143A)",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kelopak_bunga"
+  },
+  {
+   "id": "b0c6e7e4abb05eeb33f5bdb71b2893888272f2b34ba8755251020f8aba644a5b",
+   "display": "Warna mahkota bunga",
+   "values": [
+    "",
+    "Hijau keputihan (RHS 145C)",
+    "Putih (RHS 155A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "24d7b195c8db20eccc9cd0e21c4baaaabb2da34ed5d59579aef057081eca9bb4",
+   "display": "Warna kepala putik",
+   "values": [
+    "",
+    "Kuning kehijauan (RHS 153B)",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "31d7a38b7619113f137e8a43b9114749bc0b48c253d9c8309ab16b34c5e158e5",
+   "display": "Daya simpan buah pada suhu 25-31°C",
+   "values": [
+    "",
+    "4-6 hari setelah panen",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "aae87f64d2ba44467e537449f756bf7177616538547b930f54738d7a57761353",
+   "display": "Pemohon",
+   "values": [
+    "",
+    "CV. Enno Corporation",
+    "Pusat Kajian Hortikultura Tropika IPB"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "469dd816f4b2a1aaedec71646b4c52a68a49d93ceb10c5ff2e996a562d3658a0",
+   "display": "Pemulia",
+   "values": [
+    "",
+    "Nur Wachid",
+    "Muhamad Syukur, Sobir, Awang Maharijaya, Arya Widura Ritonga, Sulassih, Muhamad Ridha Alfarabi Istiqlal, Abdul Hakim, dan Zulfikar Damaralam Sahid"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "e6803e21d6b018e8f7fd937936e3e004144f674abcd5d4bb5d67f5b4ee55f55c",
+   "display": "Peneliti",
+   "values": [
+    "",
+    "Edi Santoso, M. Anasrul Arifin dan Aditya Ananda Putra",
+    "Yudiwanti Wahyu EK (IPB), Tobias Moniz Vicente (IPB), Deka Rosalinda Maulidya (IPB), Karlin Agustina (UIBA), Evriani Mareza (UIBA), Junaidi Hutasuhut (UIBA), Siti Hafsah (UNSYIAH), Nura (UNSYIAH), dan Yerna Safitri (UNSYIAH)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "b2fbec995099db537ff4ad1634a728c96159b14c076be7c1642b6b8f3e0936d4",
+   "display": "Tinggi dikotomus",
+   "values": [
+    "",
+    "",
+    "20.17-35.00 cm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "142de6363b85f8274755b5156627b2e3f33e452dec325cd9656adf4877babe1d",
+   "display": "Lebar tajuk",
+   "values": [
+    "",
+    "",
+    "67.30-75.70 cm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "c980e0bb4ee55fd340ebd874500bc6aba1ca1384b03ba9105cc18b3cabb18640",
+   "display": "Tipe tumbuh tanaman",
+   "values": [
+    "",
+    "",
+    "Tegak"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  },
+  {
+   "id": "0378f72101b74c0dfff5a66800faaa6c56e89833cb88f118a182c7988555adda",
+   "display": "Bentuk batang",
+   "values": [
+    "",
+    "",
+    "Silindris"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "39e9624b423774c64da4ed27d68ef8767e8a7d60b7d0f2c125ead1f8d7263274",
+   "display": "Pemendekan ruas-internode",
+   "values": [
+    "",
+    "",
+    "Tidak ada"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7f7a54475bdfdcea9745325427e050e16661ea337d05f4ab7ccf541a9778adad",
+   "display": "Panjang daun",
+   "values": [
+    "",
+    "",
+    "6.33-14.35 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_daun"
+  },
+  {
+   "id": "dbae1122b7949f7a0e1759585af2fb93137c8bafdd977841c931af7b87f7a73a",
+   "display": "Lebar daun",
+   "values": [
+    "",
+    "",
+    "2.23-3.70 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lebar_daun"
+  },
+  {
+   "id": "f4c0701513a16f6a32922c3e24ac370d03e59c5a23f74e12a1c1c84a7ebbdda9",
+   "display": "Umur berbunga",
+   "values": [
+    "",
+    "",
+    "28.33-36.00 HST"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "5156320db0d2c14820f1e7c70e26f21769eedff7ed52330da620650b2014c4c1",
+   "display": "Posisi bunga",
+   "values": [
+    "",
+    "",
+    "Pendant"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_bunga"
+  },
+  {
+   "id": "4351a68e7c3438b3f6c107bc2dfc7221c7850fb937e627df94088a77916ce59c",
+   "display": "Warna kotak sari",
+   "values": [
+    "",
+    "",
+    "Putih (RHS N77C)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kepala_sari"
+  },
+  {
+   "id": "c86da45bad9f37bdf46477b54c08c444909ecc4564f43e6edd4d2fee8864c3f7",
+   "display": "Posisi stigma terhadap anther",
+   "values": [
+    "",
+    "",
+    "Exserted"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "280f034399bba6f85b5af7ba33560f575296af974931310e731719fba8c0edaa",
+   "display": "Umur panen",
+   "values": [
+    "",
+    "",
+    "62.33-85.57 HST"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "c069eaf02868d762bca88ea3b48c65f7a30f6ccbf293e627e86edf7f0aa99d18",
+   "display": "Diameter buah",
+   "values": [
+    "",
+    "",
+    "10.70-15.69 mm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "efac2a2f65a21119e5d95d5260bbc34a428260af3ac4af0cf4bbf57fc6d081a3",
+   "display": "Tebal daging buah",
+   "values": [
+    "",
+    "",
+    "1.24-1.64 mm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7a61628760b461dacaced0cdab987423c64ce445392fab5662f7121cf5d18631",
+   "display": "Ujung buah",
+   "values": [
+    "",
+    "",
+    "Sangat lancip"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_ujung_buah"
+  },
+  {
+   "id": "76568b84bf21c530e4f5e8f26d6998c8908f2fa7530b3566811e6dfd669bdc92",
+   "display": "Warna buah intermediate",
+   "values": [
+    "",
+    "",
+    "Hijau kecoklatan (RHS 200C)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "3b2ab4c8543546636ec96bcdf2975818af8d1cbc962772105e36e68097a4f032",
+   "display": "Bobot per buah",
+   "values": [
+    "",
+    "",
+    "7.36-13.15 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "3888c2a629b30ea5a769774b4b581cad9fe3d13e50273efb7bb3db7e86a9f493",
+   "display": "Bobot buah pertanaman",
+   "values": [
+    "",
+    "",
+    "390.01-595.55 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "0a5b9e0d8a9b5d000a0a25244902777b09dd1b542ddc07382e46b8d9f68e0e8a",
+   "display": "Umur daya simpan",
+   "values": [
+    "",
+    "",
+    "6-12 hari"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "d1f2dfeb07afae7cd54f6a52f326c3b6c7748201989ca82070e69c802335c82d",
+   "display": "Produktivitas (Potensi hasil)",
+   "values": [
+    "",
+    "",
+    "7.63-11.64 Ton/Ha"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "e7ce0d8d1465c4f69daf9e485575b60f964fc8eac90178b73220a67f32fd05f6",
+   "display": "Populasi Tanaman per hektar",
+   "values": [
+    "",
+    "",
+    "25.000 tanaman"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  }
+ ],
+ "N08": [
+  {
+   "id": "f7e2902945e07143a68ccd89602a84cbb5cfbdc83dc322938f50dfefe817b4c1",
+   "display": "Genotype name",
+   "values": [
+    "Tabasco",
+    "Tabasco",
+    "Tabasco",
+    "Tabasco",
+    "Tabasco",
+    "Etna ornamental",
+    "Etna ornamental",
+    "Etna ornamental",
+    "Etna ornamental",
+    "Etna ornamental",
+    "Pirâmide ornamental",
+    "Pirâmide ornamental",
+    "Pirâmide ornamental",
+    "Pirâmide ornamental",
+    "Pirâmide ornamental"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "635d7efbea27199d55094138ab784f46f93d21d30bd8fecaf9971b985fff7943",
+   "display": "Species",
+   "values": [
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens",
+    "C. frutescens"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "cad7be56c6f3a04486df8b4fa0f440638e0c06d3aa4d52d5fad5b0e87f7953e2",
+   "display": "Crown diameter",
+   "values": [
+    "90",
+    "70",
+    "56",
+    "79",
+    "83",
+    "40",
+    "38",
+    "37",
+    "35",
+    "33",
+    "43",
+    "39",
+    "40",
+    "41",
+    "37"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "e6803512e0b45941b98170420c9321820ee9f2a1df4468c78a14afe128de6ddf",
+   "display": "Leaf shape",
+   "values": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_daun"
+  },
+  {
+   "id": "b6ff6fcbff170cb724d52d25f3be78a0516abb9c72da5daf983e526a6e5f0a01",
+   "display": "Fruit diameter",
+   "values": [
+    "1.0039999999999998",
+    "0.747",
+    "0.983",
+    "0.736",
+    "0.618",
+    "1.022",
+    "0.97",
+    "0.835",
+    "0.828",
+    "0.824",
+    "1.322",
+    "1.508",
+    "1.344",
+    "1.605",
+    "1.543"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "9946ea75f4687d549938f6f764763174f0cb765b96c4ea2cbbb915750a26f49f",
+   "display": "Fruit shape",
+   "values": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_buah"
+  },
+  {
+   "id": "96c91075422c5f2e1b841c58f1af7b72c82eafc4bbd8be3325aad2380fc886ec",
+   "display": "Stem diameter",
+   "values": [
+    "0.6230000000000001",
+    "0.767",
+    "0.727",
+    "0.79",
+    "0.74",
+    "0.907",
+    "0.71",
+    "0.825",
+    "0.858",
+    "0.991",
+    "0.632",
+    "0.596",
+    "0.776",
+    "0.997",
+    "0.825"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "f68f106d5af5bb4f2203598a9488c1b6069ce5bcfb3b88a0bec89d214996d227",
+   "display": "Intermediate fruit colour",
+   "values": [
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "02ac9726acc99e5696a6f6411a0ccea465dd1a17a0abad812d0eafcb21a4701c",
+   "display": "Pericarp thickness",
+   "values": [
+    "0.155",
+    "0.145",
+    "0.146",
+    "0.122",
+    "0.16299999999999998",
+    "0.22",
+    "0.12",
+    "0.143",
+    "0.12",
+    "0.153",
+    "0.165",
+    "0.22",
+    "0.181",
+    "0.183",
+    "0.20299999999999996"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "72dc7ebdb839cfafd301eafcabbb98d1f4bd1eb8d4fb7613df5f4cb2a3a80368",
+   "display": "Fresh mass of seedless fruit tissue",
+   "values": [
+    "0.953",
+    "0.5153",
+    "0.8737",
+    "0.4454",
+    "0.4891",
+    "0.9797",
+    "1.1048",
+    "0.8958",
+    "0.7179",
+    "1.1735",
+    "1.0911",
+    "1.7472",
+    "1.0552",
+    "1.64",
+    "1.2197"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "59c75a0c10c931bd2d214d514a0dde5000903e9713b0436bc26f7ea4bb34ef98",
+   "display": "Mature fruit weight",
+   "values": [
+    "1.3452",
+    "0.7374",
+    "1.2017",
+    "0.6417",
+    "0.7431",
+    "1.4109",
+    "1.4942",
+    "1.1754",
+    "0.9176",
+    "1.5196",
+    "1.3018",
+    "2.1102",
+    "1.2853",
+    "1.8563",
+    "1.4859"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "bb28f2783db35b9f69b1cb49e0f4d363bf7de817f435a99414c364e1475251fc",
+   "display": "Branching density",
+   "values": [
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "9fbd83d1186e27f0410374540b2a516e6ab9d319d262cfcf4e277750c13d30a1",
+   "display": "Corolla colour",
+   "values": [
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "658479f4eb41a8553bc1ca87d8724b41653f75d4b9fab3232d3384b093503a58",
+   "display": "Mature fruit colour",
+   "values": [
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_masak"
+  },
+  {
+   "id": "566c84f188692c8e150ab01731bb5c97474ff4aff7c64b615fc1f679aa0779e9",
+   "display": "Dry mass of seedless fruit tissue",
+   "values": [
+    "0.1496",
+    "0.0844",
+    "0.1389",
+    "0.0855",
+    "0.0892",
+    "0.142",
+    "0.1738",
+    "0.1219",
+    "0.1079",
+    "0.2071",
+    "0.1181",
+    "0.1808",
+    "0.1158",
+    "0.1868",
+    "0.1362"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "daa87614ae6ddee31babe86e59110c30f51a9a0328dc9a49a0c0b8143b405b13",
+   "display": "Plant height",
+   "values": [
+    "150",
+    "132",
+    "120",
+    "119",
+    "130",
+    "104",
+    "108",
+    "110",
+    "90",
+    "112",
+    "37",
+    "34",
+    "37",
+    "31",
+    "32"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "00a72b703d8f3cf384ea161213d9e5ec1fdab781db964585a77abbc07bef5ba3",
+   "display": "Stem length",
+   "values": [
+    "107",
+    "85",
+    "81",
+    "103",
+    "92",
+    "32",
+    "58",
+    "38",
+    "43",
+    "36",
+    "10",
+    "11",
+    "10",
+    "11",
+    "11"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "1a7c05a72dc1055892dee4dc9c8a57b0cadec32db5e4e8c35de0b2a74298d0b1",
+   "display": "Immature fruit colour",
+   "values": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_muda"
+  },
+  {
+   "id": "55a77f639c2e16390bbf0238c7df899a4c8a265fdc517b411cc5a54edd73b443",
+   "display": "Mature fruit length",
+   "values": [
+    "3.443",
+    "2.729",
+    "2.983",
+    "2.771",
+    "2.77",
+    "2.585",
+    "3.401",
+    "2.908",
+    "2.809",
+    "3.619",
+    "1.802",
+    "2.4170000000000003",
+    "1.975",
+    "2.19",
+    "1.903"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_buah_masak"
+  },
+  {
+   "id": "79b1c7aa41abe53afeaa3d340ce0655ff219bac157b1aa5135cd3e2fd965ce4f",
+   "display": "Seeds per fruit",
+   "values": [
+    "27",
+    "15",
+    "27",
+    "15",
+    "20",
+    "40",
+    "39",
+    "30",
+    "23",
+    "33",
+    "23",
+    "32",
+    "19",
+    "16",
+    "20"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "jumlah_biji_buah_masak"
+  },
+  {
+   "id": "e2a0078fb2b9c0fd8ad56bc3d3aef4b20c0a5431600954ce5dce8b635fe98486",
+   "display": "Plant growth habit",
+   "values": [
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  }
+ ],
+ "N09": [
+  {
+   "id": "77ad75c3cdf1088a79f409493fee15470e74ade39b24d97cd9046350c688a8c1",
+   "display": "Asal",
+   "values": [
+    "Dalam negeri",
+    "Dalam Negeri",
+    "Dalam Negeri",
+    "Dalam Negeri PT. Hibrida Jaya Unggul",
+    "Pemuliaan Dalam negeri",
+    "PT East West Seed Indonesia"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "65c201c8c2b3b3255741c07328d5ae6e38770154a5dd1fb64f74c186b018eb29",
+   "display": "Silsilah",
+   "values": [
+    "Mutasi kimia cabai varietas Gelora menggunakan EMS",
+    "Kencana X AVPP0207",
+    "Mutasi kimia cabai varietas Gelora menggunakan EMS",
+    "Proses persilangan dari KA01 x KU01 (CK 08-11-8-4-1-1-1-0-0)",
+    "Hasil seleksi dari Cr 15 x Cr 55-a",
+    "♀ 99277 x ♂ 77451-B-6-1-1-1-2-2-B-B"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "f19884a7d8bd1664fdc8eed53521be10aae0fc6728060be7bc522d495c7a15d1",
+   "display": "Golongan varietas",
+   "values": [
+    "Bersari bebas",
+    "Bersari bebas (OP)",
+    "Bersari bebas (OP)",
+    "Bersari bebas",
+    "Bersari bebas",
+    "Hibrida"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "ac3f54b5537dca02e0021825e39ee84582563e07779469c8a8a8820d36c1d0d9",
+   "display": "Tinggi tanaman",
+   "values": [
+    "60-70 cm",
+    "46-83 cm",
+    "",
+    "65,32 - 72,32 cm",
+    "87,9 - 109,8 cm",
+    "57,27-65,34 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "84b910dbbeeff611976cab95b27979ba3b380385b3a70d1fa3ae7feb5e1148fc",
+   "display": "Bentuk penampang batang",
+   "values": [
+    "Bulat",
+    "Bulat",
+    "Bulat",
+    "Bulat/Silindris",
+    "Bersudut",
+    "Bulat"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7d9caf7c9459666616ea019f07568de1b8cab72ee2200f5580ef727921123ab5",
+   "display": "Diameter batang",
+   "values": [
+    "13,54-14,82 cm",
+    "1,30-1,70 cm",
+    "",
+    "0,86 - 0,94 cm",
+    "1,05 - 1,37 cm",
+    "1,87-2,11 cm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "f77c0355553ee098a11f131edfcdd19eb1ce401edb661017028de3aa34af733a",
+   "display": "Warna batang",
+   "values": [
+    "Hijau keunguan (RHS N 92 C)",
+    "Abu-abu (CBG199D)",
+    "Hijau dengan antosianin rendah (RHS 137D)",
+    "Hijau (RHS Green Group 137 D)",
+    "Hijau tua (Green Group RHS 137 A)",
+    "Hijau (RHS 137C)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "6888e1e00abcdad6ccc99fc36ff3aa57216a53b6272a359abbb2ae02474fa7b3",
+   "display": "Bentuk daun",
+   "values": [
+    "Eliptical",
+    "Lanceolate",
+    "Ovate",
+    "Lanset (Lanceolate)",
+    "Bulat telur",
+    "Lanceolate"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_daun"
+  },
+  {
+   "id": "52a15f02e43ae1bb7c74519d2d8c3cc7bc1caf78319380b1c73caef7405b25cc",
+   "display": "Warna daun",
+   "values": [
+    "Hijau tua (RHS N 137 A)",
+    "Hijau (GOG NN137A)",
+    "Hijau (RHS NN 137A)",
+    "Hijau Gelap (RHS Green Group NN 137 A)",
+    "Hijau tua (Green Group RHS NN 137 A)",
+    "Hijau (RHS 136A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_daun"
+  },
+  {
+   "id": "d3723c70a8166a828bb3c75af373e943b688bdb0b09f4b76416c6eea6b6b67d1",
+   "display": "Bentuk bunga",
+   "values": [
+    "Bintang",
+    "",
+    "Bintang",
+    "",
+    "Seperti bintang",
+    "Seperti Bintang"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_bunga"
+  },
+  {
+   "id": "c826987d3e71f428fff9c5e2c555e684b4c2ed16e38a2916f00e4bba70205fed",
+   "display": "Warna kelopak bunga",
+   "values": [
+    "Hijau (RHS 155 A)",
+    "Hijau (DYG 139B)",
+    "",
+    "",
+    "",
+    "Hijau (RHS 137C)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kelopak_bunga"
+  },
+  {
+   "id": "c7ee96f33a330b9b62d13d507bfcc1de771d72b180aa5f34c75d1c7924c7fc63",
+   "display": "Warna mahkota bunga",
+   "values": [
+    "Hijau (RHS 142 A)",
+    "Putih (YW NN 155C)",
+    "",
+    "",
+    "",
+    "Putih (RHS NN155C)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "2aafbf611369917acf8b4d61ad018966a7cbf76fd5a83498acbcb12c6dc604a2",
+   "display": "Warna kepala putik",
+   "values": [
+    "Biru keunguan (RHS 93 A)",
+    "Hijau (SYG 142A)",
+    "",
+    "",
+    "",
+    "Kuning-Hijau (RHS 150B)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "d435b511f2517b4978e945dac050c908d5da63c0634b0baac2c823fb88d50ffe",
+   "display": "Umur mulai berbunga",
+   "values": [
+    "46-51 hari setelah tanam",
+    "31-37 hst",
+    "",
+    "28 - 31 hari setelah tanam",
+    "35 - 38 HST",
+    "29-32 hari setelah tanam"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "071bd168f127d505feed060f9ca3b34980b811f3c7a6a89abd2e8b9964571fb1",
+   "display": "Umur mulai panen",
+   "values": [
+    "91-96 hari setelah tanam",
+    "91-117 hst",
+    "",
+    "86 - 91 hari setelah tanam",
+    "95 - 100 HST",
+    "76-78 hari setelah tanam"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2fb2f098629e85d0d7eed405241351286a55502f36ccad699ad2864a956d29c3",
+   "display": "Bentuk buah",
+   "values": [
+    "Panjang rata",
+    "",
+    "Memanjang",
+    "Silindris Panjang dengan permukaan buah rata",
+    "Berbentuk segitiga",
+    "Silindris"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_buah"
+  },
+  {
+   "id": "5f9e2938d68b6749d4ced28493172c85cf24295dd7676e273f4bc04c0f804ce5",
+   "display": "Warna buah muda",
+   "values": [
+    "Hijau (Green Group RHS 139 A)",
+    "Hijau (SYG 144 A)",
+    "Hijau (RHS 1394)",
+    "Hijau Tua (RHS Green Group 137 A)",
+    "Kuning kehijauan (Yellow Green Group RHS 150 C)",
+    "Hijau (RHS 141A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_muda"
+  },
+  {
+   "id": "ecf264ac4ccd1f0ee18d3535079dd2a186b2e69c2dc54463dc2837590d6e47f5",
+   "display": "Warna buah tua",
+   "values": [
+    "Merah (Red Group RHS 46 A)",
+    "Merah (VR 45 A)",
+    "Merah (RHS 45A)",
+    "Merah (RHS Red Group 45 A)",
+    "Merah (Red Group RHS 45 A)",
+    "Merah (RHS 45A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_masak"
+  },
+  {
+   "id": "5feddc7ff1dbe9497a2f2122741a78cbf61e6fb66934eeb97c34e7a0bf96cd8b",
+   "display": "Tebal kulit buah",
+   "values": [
+    "2,91-3,37 mm",
+    "1,0-1,2 mm",
+    "",
+    "0,05 - 0,07 cm",
+    "1,24 - 1,52 mm",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "bcac431826ae3a7a2e4aec31f11a0c502d1fb0363e2617f21265034fd3867d72",
+   "display": "Rasa buah",
+   "values": [
+    "Pedas",
+    "Pedas",
+    "Pedas",
+    "Pedas",
+    "Pedas",
+    "Pedas"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "27f6ef8fb1c09546186781fe7c4909d0c932b5d809bcc806ea8b679c51cdb24d",
+   "display": "Bentuk biji",
+   "values": [
+    "Bulat gepeng",
+    "",
+    "Bulat Pipih",
+    "Bulat pipih",
+    "Bulat pipih",
+    "Bulat Pipih"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "e36bf3d13b7f270a4d24bac665f939fcda4bac6cffec7e029d31b706f0a80e19",
+   "display": "Warna biji",
+   "values": [
+    "Kuning jerami (RHS 2 B)",
+    "Kuning jerami (MY 161A)",
+    "Kuning (RHS 10B)",
+    "Kuning Terang (RHS Light Yellow Group 4 D)",
+    "Coklat kekuningan (Greyed Orange Group RHS 163 C)",
+    "Kuning (RHS 18B)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_biji"
+  },
+  {
+   "id": "25fa82fc5317f29d8995944ab3172722f38c2956b1a2c824e538dfdf5cafe238",
+   "display": "Berat 1.000 biji",
+   "values": [
+    "7,12-7,39 cm",
+    "",
+    "",
+    "5,34 - 5,58 gram",
+    "4,80 - 5,40 gram",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "e63afe5c9d8acd20780448eb800baa6e9b1cf9d7d7f1ae4e8209e0f470d8552b",
+   "display": "Berat per buah",
+   "values": [
+    "12,58-12,85 gram",
+    "5,87-7,80 gram",
+    "",
+    "5,64 - 7,32 gram",
+    "2,54 - 3,41 gram",
+    "13,25-15,07 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "bea51c019df82f15883e2b37dbb2798ddf1791048bc0ca48e168a67e03699df1",
+   "display": "Jumlah buah per tanaman",
+   "values": [
+    "84-92 buah",
+    "95-126 buah",
+    "",
+    "185,00 - 211,50 buah",
+    "296 - 326 buah",
+    "87-94 buah"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "dd9807ade6da01c86194cd2403c0a190820f8ffde1eef184abd1072adb73fe9a",
+   "display": "Berat buah per tanaman",
+   "values": [
+    "1,076-1,130 kg",
+    "540-1.038 kg",
+    "",
+    "1,02 - 1,49 kg",
+    "764,98 - 913,59 gram",
+    "0,98-1,11 kg"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "07baf23e1a759a83f71080e7f073e994037e214c0a5c52c25aa0b40cb78e4de6",
+   "display": "Ketahanan terhadap hama",
+   "values": [
+    "Agak toleran terhadap hama penghisap daun (trips)",
+    "",
+    "Agak toleran terhadap hama pengisap daun (Trips)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "cb1122bff125988e6d108d0aead5be06b93b86efc012dba101d734d5d9731759",
+   "display": "Ketahanan terhadap penyakit",
+   "values": [
+    "Tahan terhadap virus belang (ChiVMV)",
+    "",
+    "Tahan terhadap virus kuning (PepYLCV)",
+    "",
+    "",
+    "Sangat tahan terhadap layu bakteri (Ralstonia solanacearum), busuk batang dan buah (Phytophthora capsici) dan virus gemini."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "aa2f7b88910c09a4bad7755e99a2cc001eec3f90531ce750d45542b5222aadcd",
+   "display": "Daya simpan buah pada suhu 24-27 oC",
+   "values": [
+    "14-15 hari setelah panen",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "f4655d87a043529db03fea7e1c972f6f2465767d28becb41ba7eef239c4f6ea0",
+   "display": "Hasil buah per hektar",
+   "values": [
+    "21-23 ton",
+    "9,45-18,16 ton",
+    "",
+    "11,09 - 12,85 ton/Ha",
+    "11,20 - 13,78 ton/ha",
+    "18,69-21,44 ton"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "0cf54757d78f2ea390b94bc645e8ff37400149aefc5d990ba78d8624b1fc3a5c",
+   "display": "Populasi per hektar",
+   "values": [
+    "23.000 tanaman",
+    "",
+    "",
+    "22.333 tanaman/Ha",
+    "23.333 tanaman/Ha",
+    "23809 tanaman"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "33f33f8dbc5f04aa5885cdfba0117a00bec3bc8794eaa93d15c7fb3145a34bdd",
+   "display": "Kebutuhan benih per hektar",
+   "values": [
+    "200 gram",
+    "",
+    "",
+    "140,31 - 146,61 gram/Ha",
+    "125,93 - 141,67 gr/ha",
+    "128-160 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2f6bf2a391a3a9194ac5467b12d4c1a02f78c68604f5b915047c85e8f61bba04",
+   "display": "Penciri utama",
+   "values": [
+    "Undulesi tepi daun sedang dan warna buah masak merah (RHS 46 A)",
+    "1. Tipe tanaman intermediate 2. Warna buah muda hijau kekuningan (SYG 144A) 3. Warna buah tua adalah merah (VR 45A) 4. Profil sidik jari berdasarkan 3 marka molekuler (IndlAntr-CAMS390-EPMS441)",
+    "Batas kelopak buah bergerigi (Shellow dan bergerigi), Predominantly One (Lokus tunggal)",
+    "1. Tangkai daun pendek dengan sisi daun bergelombang 2. Bentuk buah Silindris Panjang dengan permukaan buah yang rata",
+    "Memiliki dikotomus pendek, ruas batang pendek, dan warna kotak sari hijau keabuan (Greyed Green Group RHS N189 B)",
+    "Profil potongan melintang daun Strongly Concave, Orientasi pedunculus Drooping dan Warna buah tua Merah (RHS 45A)."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "b1c81c8ea128e888398a940b4b660ac6c2e3781341f12901f404c60184c4f1d2",
+   "display": "Keunggulan varietas",
+   "values": [
+    "Tahan virus dan produksi tinggi",
+    "Tahan antraknos dan produktivitas tinggi",
+    "Hasil perhektar tinggi, tahan terhadap virus kuning (virus Gemini)",
+    "Produktivitas tinggi (11,09 - 12,85 ton/Ha)",
+    "Potensi produksi tinggi (11,20 - 13,78 ton/ha)",
+    "Produksi per satuan luas tinggi (18,69-21,44 ton/hektar), sangat tahan terhadap layu bakteri (Ralstonia solanacearum), busuk batang dan buah (Phytophthora capsici) dan virus gemini."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "18e9e0cf04ae5ac1f6da7eea301bbb3b9d6bae91372b1285810af8254a1e975c",
+   "display": "Wilayah adaptasi",
+   "values": [
+    "Sesuai di dataran tinggi pada musim hujan",
+    "Sesuai pada musim kemarau di dataran tinggi Kec. Pacet, Kab. Cianjur, Provinsi Jawa Barat.",
+    "Sesuai untuk dataran medium-tinggi pada musim hujan",
+    "Beradaptasi dengan baik pada dataran rendah di Kabupaten Sleman, D.I. Yogyakarta pada musim Kemarau",
+    "Beradaptasi dengan baik di dataran tinggi di kabupaten Semarang pada musim penghujan",
+    "Sesuai untuk dataran rendah pada musim penghujan"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "adaptasi_ekologi"
+  },
+  {
+   "id": "aabd2b82e442c06e33ed34526959c3b0c5cf6413a2f82e3ee65738dc6b0fd1a5",
+   "display": "Ukuran daun Panjang",
+   "values": [
+    "",
+    "4,10-5,10 cm",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_daun"
+  },
+  {
+   "id": "bb1051d2971e95dad14b5440e9541493ed79c90d1ccdc776da6625a5b43907e5",
+   "display": "Ukuran daun Lebar",
+   "values": [
+    "",
+    "1,70-2,20 cm",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lebar_daun"
+  },
+  {
+   "id": "a6edf85e586387a99bee8800f69fcd927e00c8423bd33bced58c1903e873bff6",
+   "display": "Ukuran buah Diameter",
+   "values": [
+    "",
+    "8,6-14,7 cm",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "7a503cb680a45fadba5c8e71ec913cdeae1b787d93af99818aea9d478a9fbbdc",
+   "display": "Berat 1000 biji",
+   "values": [
+    "",
+    "5,60-5,92 gram",
+    "7.02-7,25 (gr)",
+    "",
+    "",
+    "4,32-5,38 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "eb3fc1ce8ed0a9d59685ee65a079d13672723a6b51a1a1f2875a6b5ee7338c53",
+   "display": "Daya simpan buah pada suhu (25-30 oC)",
+   "values": [
+    "",
+    "8-14 hsp",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "763ab63ddb8dac1f231dbafe0d3708cb968d455ed4aa9d5a2e89a92add8f9fd4",
+   "display": "Populasi Tanaman per ha",
+   "values": [
+    "",
+    "25.000 tanaman",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "a1491787951fd8b99169c5dfa8c5ca32ad5a7bbd40b709492354efaff172fb1a",
+   "display": "Kebutuhan benih per ha",
+   "values": [
+    "",
+    "250 gram",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "c2dcd7c972577ffbd50571cf3434728e6080c72f3472e6bda9cc7574ac774b14",
+   "display": "Tinggi tanaman (cm)",
+   "values": [
+    "",
+    "",
+    "50,73-67,93 (cm)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "456def8cfd8c2555e70d1fddb43146f14dc82aeb93dac1958c5360f402e6cdf3",
+   "display": "Habitus tanaman",
+   "values": [
+    "",
+    "",
+    "Tegak",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  },
+  {
+   "id": "f3f47419ab104bd1190dda773d8225a92797c0694ad0c4ef4e1bc95304582f73",
+   "display": "Diameter batang (cm)",
+   "values": [
+    "",
+    "",
+    "0,9-1,50 (cm)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "867dafd533e71bb97e2e63def022fdab1bb8af2110d20a9a10c70ff63d04b651",
+   "display": "Panjang daun",
+   "values": [
+    "",
+    "",
+    "6,45-10,64 (cm)",
+    "",
+    "",
+    "7,72-8,78 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_daun"
+  },
+  {
+   "id": "c0a7d9a6cd26762f047a86c358dea10fc668144cbcae439951b49a1e899246c3",
+   "display": "Lebar daun",
+   "values": [
+    "",
+    "",
+    "2,73-4,04 (cm)",
+    "",
+    "",
+    "2,98-3,32 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lebar_daun"
+  },
+  {
+   "id": "8d10140fab9f30dc5e49417dfbf3740f6fa747de79291aefb72243e6e0e47c4d",
+   "display": "Warna bunga",
+   "values": [
+    "",
+    "",
+    "Putih (RHS White grup NN155A)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "6bd86a9d6a2bbf89221c0c0f1c70aeca93a792af67e9d293ea6a6e99d31f4e47",
+   "display": "Kelopak",
+   "values": [
+    "",
+    "",
+    "Hijau (RHS 137C)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kelopak_bunga"
+  },
+  {
+   "id": "6cab58e6beef12003b20eccc99ae372e763dcb269688b81f7098406f270101ba",
+   "display": "Mahkota",
+   "values": [
+    "",
+    "",
+    "Putih (RHS 155C)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "f5e675962c87595432541ea46082e63c8ef3c136ff0b0ad31ff7863e62959ae1",
+   "display": "Umur mulai berbunga (hari)",
+   "values": [
+    "",
+    "",
+    "26,67-42,25 (HST)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "9051d1d65b35ce24f49d4b40471d304b0ccb46b98f2ab7634ef01837e064e2b3",
+   "display": "Umur mulai panen (hari)",
+   "values": [
+    "",
+    "",
+    "90,33-96,76 (HST)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "6d02ab6eef534c66ff07839beb3863e5ae772320b1bd6a0ee5f7d05cd148aa91",
+   "display": "Tebal kulit buah (cm)",
+   "values": [
+    "",
+    "",
+    "1,70-3,24 (mm)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "585dcc0a7d92c7ee7fad074e1791f294c9be21a0781fae6d57a180ade2e3ca9e",
+   "display": "Daya simpan buah pada suhu kamar (24-27 oC)",
+   "values": [
+    "",
+    "",
+    "11,00-14,20 (hari)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "69d73d7e79d6d07a301af5beb8050d514541df67f862b7918f39fca3ccc578e9",
+   "display": "Hasil buah per hektar (ton)",
+   "values": [
+    "",
+    "",
+    "12,34-40,37 ton/ha",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "ef14dd1ca405259826af16a6837b2d1f8768ded8931c710e925ada6e3eee4ecd",
+   "display": "Populasi per hektar (tanaman)",
+   "values": [
+    "",
+    "",
+    "23.000-27.000",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "282d7e3c117eb3030c853c2311e801a4fd551000f1cc6658a45da4609e109199",
+   "display": "Kebutuhan benih per hektar (g)",
+   "values": [
+    "",
+    "",
+    "0,20-0,24 kg",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "3c4916ed96b747694c4fca9552f31c893116b78e8caf9c3a7036da02d3f138af",
+   "display": "Bentuk pangkal daun",
+   "values": [
+    "",
+    "",
+    "",
+    "Membulat",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_pangkal_daun"
+  },
+  {
+   "id": "7461e275068c09f883e41a2da63c344703a850df056857eb772188fa73cb4f0c",
+   "display": "Kelopak Bunga",
+   "values": [
+    "",
+    "",
+    "",
+    "Hijau Gelap (RHS Green Group 141 A)",
+    "Hijau (Green Group RHS 143 A)",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kelopak_bunga"
+  },
+  {
+   "id": "4ed15c9fec95e8d575ccf2cf74eb8ee886b22b89554d9c0ba19ef8379b81cccb",
+   "display": "Mahkota Bunga",
+   "values": [
+    "",
+    "",
+    "",
+    "Putih (RHS Green White Group 155 A)",
+    "Putih kehijauan (Yellow Green Group RHS 145 D)",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "7a4ad5239b11d52032565c2f51432ea81fb2f9546e1c164031c9fb4783dc2be7",
+   "display": "Kepala Putik",
+   "values": [
+    "",
+    "",
+    "",
+    "Putih (RHS Green White Group 157 B)",
+    "Kuning terang (Yellow Green Group RHS 154 C)",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "fcd19ab2f8bc50f6d998d19ca988ca785a41819eb5bb737803d5b4f0bc9c472f",
+   "display": "Kotak Sari",
+   "values": [
+    "",
+    "",
+    "",
+    "Hijau kebiruan (RHS Blue Green Group 122 B)",
+    "Hijau keabuan (Greyed Green Group RHS N189 B)",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kepala_sari"
+  },
+  {
+   "id": "4ce32c36a7dc677100b6aeb11e65b20282e0c0a59e68d6c785d06c2f9225284e",
+   "display": "Daya simpan buah pada suhu (25-27 oC)",
+   "values": [
+    "",
+    "",
+    "",
+    "4 - 5 hari setelah panen",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "3bc6e5c2314332cc3fc1ec46e6a589f1128252478fb075d2679695dee467b222",
+   "display": "Pemohon",
+   "values": [
+    "",
+    "",
+    "",
+    "PT. Hibrida Jaya Unggul",
+    "CV. Herkreasi",
+    "PT East West Seed Indonesia"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "fa88ff3c979c363eca94d5bb999e285107abfe4930778aa476fc1c6e44a84284",
+   "display": "Pemulia",
+   "values": [
+    "",
+    "",
+    "",
+    "Ari Wibowo",
+    "Ade Yatna dan Supri Hertanto, SP",
+    "Fatkhu Rokhman, Aji Supriyadi, dan Puji Syara Anggia"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "55b9c1fb02a995774d1d862c1dbb792235748602ee6fb6abdcc106c0f694ab85",
+   "display": "Peneliti",
+   "values": [
+    "",
+    "",
+    "",
+    "Agus Abudharin Munif, Ari Wibowo, Arif Rizki, dan Ajimas Mukti.",
+    "Arfan Adi Nugroho, Ade Priyono, dan Puji Priyadi",
+    "Abdul Kohar, Febryana Erlyandari, Gigin Fajaruddin dan Bagus Arrasyid."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "da8afb98545134cf96578dc8141b71bdad2476334204732e8efbeb82ea018395",
+   "display": "Panjang dikotomus",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "Pendek (26,90 - 32,40 cm)",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "a73d61b9cde40c6bbc0ab94eff206d597044ba0df26d4a609527a19dd114e430",
+   "display": "Panjang ruas batang",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "Pendek (1,40 - 2,00 cm)",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "1f01348c3fab3e4b8017032e2676286c2113519e7fbf515600e8d78951a6f1fd",
+   "display": "Daya simpan buah pada suhu 25 - 27 oC",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "6 - 8 HSP",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "d7b008a3662c675e7d3080e8434df091c584756323d525f3cdb81a9929ba5aed",
+   "display": "Profil potongan melintang",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Strongly Concave"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2d045e1f9f316763feea4dec133ebed5423a9af425a43bde29ecf5a183fcf0fb",
+   "display": "Diameter buah",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "1,35-1,46 cm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "d75857456e32a0766af34bbffb7733fda23a9bd151f75fc119d3b7f98a9dfd30",
+   "display": "Daya simpan buah pada suhu 27-31 oC",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "5-6 hari setelah panen"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  }
+ ],
+ "R02": [
+  {
+   "id": "b94c3e03932efcd8c3ff7551435f4e6325847d983e817f43542e979e7c91618d",
+   "display": "Varietas Cabai",
+   "values": [
+    "Carvi Agrihorti",
+    "Biocarpa Agrihorti",
+    "Biocarning Agrihorti",
+    "JS CK 01",
+    "CR P1",
+    "CB 96307"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "f59c3739d3c59ff8d11606c68e4492d105ec8ed10fe792fd93fa909e4e3b6e6d",
+   "display": "Leaf shape",
+   "values": [
+    "Eliptical",
+    "Lanceolate",
+    "Ovate",
+    "Lanset (Lanceolate)",
+    "Bulat telur",
+    "Lanceolate"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_daun"
+  },
+  {
+   "id": "76668305c959eb08f28c9e52b243ca684628c40f1c126716bd02d94a48b5ffb7",
+   "display": "Fruit diameter",
+   "values": [
+    "14,00-14,93 mm",
+    "8,6-14,7 cm",
+    "1,47-1,64 (cm)",
+    "0,69 - 0,71 cm",
+    "1,29 - 1,41 cm",
+    "1,35-1,46 cm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "9ebe3bd4e87c2f4b61cb15a6994462a374c343e705e0a66696fa471687ed6660",
+   "display": "Fruit shape",
+   "values": [
+    "Panjang rata",
+    "",
+    "Memanjang",
+    "Silindris Panjang dengan permukaan buah rata",
+    "Berbentuk segitiga",
+    "Silindris"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_buah"
+  },
+  {
+   "id": "98303b1630cd1a609ef82e2768554d4bf0f718df1f9abebddf6bbda5303e63cd",
+   "display": "Stem diameter",
+   "values": [
+    "13,54-14,82 cm",
+    "1,30-1,70 cm",
+    "0,9-1,50 (cm)",
+    "0,86 - 0,94 cm",
+    "1,05 - 1,37 cm",
+    "1,87-2,11 cm"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "eb9d7cd32ca356adacb68bc693609fa5abfca9a4d5dc07e3f66d820365d3e05f",
+   "display": "Pericarp thickness",
+   "values": [
+    "2,91-3,37 mm",
+    "1,0-1,2 mm",
+    "1,70-3,24 (mm)",
+    "0,05 - 0,07 cm",
+    "1,24 - 1,52 mm",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "572ad8ab1b3ff8875ddd1c4fbb34005ad939415aca58d48745e473a636c40d07",
+   "display": "Mature fruit weight",
+   "values": [
+    "12,58-12,85 gram",
+    "5,87-7,80 gram",
+    "",
+    "5,64 - 7,32 gram",
+    "2,54 - 3,41 gram",
+    "13,25-15,07 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "653d97019d2515433ae2e4121343cc5f3ed4b46a191175d00162d157e7f42018",
+   "display": "Corolla colour",
+   "values": [
+    "Hijau (RHS 142 A)",
+    "Putih (YW NN 155C)",
+    "Putih (RHS 155C)",
+    "Putih (RHS Green White Group 155 A)",
+    "Putih kehijauan (Yellow Green Group RHS 145 D)",
+    "Putih (RHS NN155C)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "9ba0963dc8673793237e15014d4a99349363774be627652baf5bd0395338f860",
+   "display": "Mature fruit colour",
+   "values": [
+    "Merah (Red Group RHS 46 A)",
+    "Merah (VR 45 A)",
+    "Merah (RHS 45A)",
+    "Merah (RHS Red Group 45 A)",
+    "Merah (Red Group RHS 45 A)",
+    "Merah (RHS 45A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_masak"
+  },
+  {
+   "id": "a549026ed2e42fec73821a7505ea541fb1fd8aa1fd564973a8eba9ceda627fea",
+   "display": "Plant height",
+   "values": [
+    "60-70 cm",
+    "46-83 cm",
+    "50,73-67,93 (cm)",
+    "65,32 - 72,32 cm",
+    "87,9 - 109,8 cm",
+    "57,27-65,34 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "a1bf7db40b82095a6af34ed9f5c12e7ec1af38d8c8ec3fbcc10c06ce6bc5ab7d",
+   "display": "Immature fruit colour",
+   "values": [
+    "Hijau (Green Group RHS 139 A)",
+    "Hijau (SYG 144 A)",
+    "Hijau (RHS 1394)",
+    "Hijau Tua (RHS Green Group 137 A)",
+    "Kuning kehijauan (Yellow Green Group RHS 150 C)",
+    "Hijau (RHS 141A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_muda"
+  },
+  {
+   "id": "fa123bcf2a9a1d9d41d2ca2ad625ca88a07145aaf34839e7ce2c9d696ad154a5",
+   "display": "Mature fruit length",
+   "values": [
+    "12,14-12,52 cm",
+    "12,0-16,2 cm",
+    "10,74-14,03 (cm)",
+    "13,87 - 15,63 cm",
+    "4,18 - 5,32 cm",
+    "13,76-15,51 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_buah_masak"
+  },
+  {
+   "id": "ae86c49abf48a62960f0280455bff61e975cc4c83498b454c19d1acdbf421aed",
+   "display": "Plant growth habit",
+   "values": [
+    "",
+    "",
+    "Tegak",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  },
+  {
+   "id": "f923169d069667831dd95f07084db77aa8cae721b29cf99539f23b2a7b865523",
+   "display": "Panjang daun",
+   "values": [
+    "",
+    "4,10-5,10 cm",
+    "6,45-10,64 (cm)",
+    "",
+    "",
+    "7,72-8,78 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_daun"
+  },
+  {
+   "id": "ef5fc7a887ab8b4d53cd942ab576ca39d5e95cf17844b3bc95046db6465d2053",
+   "display": "Lebar daun",
+   "values": [
+    "",
+    "1,70-2,20 cm",
+    "2,73-4,04 (cm)",
+    "",
+    "",
+    "2,98-3,32 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lebar_daun"
+  },
+  {
+   "id": "9654e9d35acd82e4a1f3ddc45107f86da342448a681b953827869b558834d390",
+   "display": "Bentuk pangkal daun",
+   "values": [
+    "",
+    "",
+    "",
+    "Membulat",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_pangkal_daun"
+  },
+  {
+   "id": "ae5c9e57b4013c69764a61cc2826e339b65043387b755ca9f5c332ed1dab4ac0",
+   "display": "Warna daun",
+   "values": [
+    "Hijau tua (RHS N 137 A)",
+    "Hijau (GOG NN137A)",
+    "Hijau (RHS NN 137A)",
+    "Hijau Gelap (RHS Green Group NN 137 A)",
+    "Hijau tua (Green Group RHS NN 137 A)",
+    "Hijau (RHS 136A)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_daun"
+  },
+  {
+   "id": "c2ce05becfe24a19292040b46ef93b395d24f3eb49591992e12dc0aa2ea09e3c",
+   "display": "Profil potongan melintang daun",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Strongly Concave"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "1bb3776af378e2427d111185b4704a0efa8ab50f3d2b7e353f985c398880b539",
+   "display": "Warna batang",
+   "values": [
+    "Hijau keunguan (RHS N 92 C)",
+    "Abu-abu (CBG199D)",
+    "Hijau dengan antosianin rendah (RHS 137D)",
+    "Hijau (RHS Green Group 137 D)",
+    "Hijau tua (Green Group RHS 137 A)",
+    "Hijau (RHS 137C)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "f37fed1c78d34f3d7ada92b83fcd73328ebe81e8828ebb2e896a284a4e51f5d1",
+   "display": "Bentuk penampang batang",
+   "values": [
+    "Bulat",
+    "Bulat",
+    "Bulat",
+    "Bulat/Silindris",
+    "Bersudut",
+    "Bulat"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "c79812b0de0fab6bc8b9498f8a373d485778dba3cfdb9098e01f7100bb7b3820",
+   "display": "Panjang dikotomus",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "Pendek (26,90 - 32,40 cm)",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "31a8d1efab9cdecbcde3273bdbd6809df65649f30dbe805e456f066660db3acd",
+   "display": "Panjang ruas batang",
+   "values": [
+    "",
+    "",
+    "",
+    "",
+    "Pendek (1,40 - 2,00 cm)",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "41769e90389be5e1dd0383c8d0ff5c8b69198954807e30a2c964e8e2309bdb4b",
+   "display": "Bentuk bunga",
+   "values": [
+    "Bintang",
+    "",
+    "Bintang",
+    "",
+    "Seperti bintang",
+    "Seperti Bintang"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_bunga"
+  },
+  {
+   "id": "80b97f142c1d09a038f3ff83a5082737d23bebd1237cf901d5853008a3b7e011",
+   "display": "Warna bunga",
+   "values": [
+    "",
+    "",
+    "Putih (RHS White grup NN155A)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "3f1bfa592b9e99e83dc9cfa7e24143b543d6e6dd4e96b0729840c5a0ed869154",
+   "display": "Warna kelopak bunga",
+   "values": [
+    "Hijau (RHS 155 A)",
+    "Hijau (DYG 139B)",
+    "Hijau (RHS 137C)",
+    "Hijau Gelap (RHS Green Group 141 A)",
+    "Hijau (Green Group RHS 143 A)",
+    "Hijau (RHS 137C)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kelopak_bunga"
+  },
+  {
+   "id": "54f4d4ca5e18ac3d5ddba6c2aa2875d35e62674527c2cee22b521394cadab80a",
+   "display": "Warna kepala putik",
+   "values": [
+    "Biru keunguan (RHS 93 A)",
+    "Hijau (SYG 142A)",
+    "",
+    "Putih (RHS Green White Group 157 B)",
+    "Kuning terang (Yellow Green Group RHS 154 C)",
+    "Kuning-Hijau (RHS 150B)"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "3eae4bf5a54c84169eca9850e7226a7cc28567b5aa9172ad5fe2a466aed09a4f",
+   "display": "Warna kotak sari",
+   "values": [
+    "",
+    "",
+    "",
+    "Hijau kebiruan (RHS Blue Green Group 122 B)",
+    "Hijau keabuan (Greyed Green Group RHS N189 B)",
+    ""
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_kepala_sari"
+  },
+  {
+   "id": "f6686398d206766c154b47def8176847a58aad458879fe32fe34ce4737309644",
+   "display": "Umur mulai berbunga",
+   "values": [
+    "46-51 hari setelah tanam",
+    "31-37 hst",
+    "26,67-42,25 (HST)",
+    "28 - 31 hari setelah tanam",
+    "35 - 38 HST",
+    "29-32 hari setelah tanam"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "ed98d16a786a0edc43ef45c60593edca5207f52af1e0f64755cb20e25c089dc6",
+   "display": "Umur mulai panen",
+   "values": [
+    "91-96 hari setelah tanam",
+    "91-117 hst",
+    "90,33-96,76 (HST)",
+    "86 - 91 hari setelah tanam",
+    "95 - 100 HST",
+    "76-78 hari setelah tanam"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "90bc5dce18f655e8cea6cf91ad721118230788afd3f3e7becaf8c3f74b0eba8c",
+   "display": "Rasa buah",
+   "values": [
+    "Pedas",
+    "Pedas",
+    "Pedas",
+    "Pedas",
+    "Pedas",
+    "Pedas"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "331c1923536173a32ce255d3904cf6a1d9824ec17b82181f5378b7245ebe977c",
+   "display": "Bentuk biji",
+   "values": [
+    "Bulat gepeng",
+    "",
+    "Bulat Pipih",
+    "Bulat pipih",
+    "Bulat pipih",
+    "Bulat Pipih"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "20de6a57e1b08d55641d69c2769d5d7c22e626fbefb2d763b7013c2b638b1f7f",
+   "display": "Warna biji",
+   "values": [
+    "Kuning jerami (RHS 2 B)",
+    "Kuning jerami (MY 161A)",
+    "Kuning (RHS 10B)",
+    "Kuning Terang (RHS Light Yellow Group 4 D)",
+    "Coklat kekuningan (Greyed Orange Group RHS 163 C)",
+    "Kuning (RHS 18B)"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_biji"
+  },
+  {
+   "id": "b630b6741557a0a69b552ffb1384bfecd42f0dd5d709320e314fd1f6059e07cd",
+   "display": "Berat 1.000 biji",
+   "values": [
+    "7,12-7,39 cm",
+    "5,60-5,92 gram",
+    "7.02-7,25 (gr)",
+    "5,34 - 5,58 gram",
+    "4,80 - 5,40 gram",
+    "4,32-5,38 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "ec2080989859fd2999113ab77fa074d0e8f92b478aa2c9fe0c3ebdcf56dfba9d",
+   "display": "Jumlah buah per tanaman",
+   "values": [
+    "84-92 buah",
+    "95-126 buah",
+    "",
+    "185,00 - 211,50 buah",
+    "296 - 326 buah",
+    "87-94 buah"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "bab20a1958773f00d28ffe89864485b908afea7b06c4968cc1ee8097c2308b3d",
+   "display": "Berat buah per tanaman",
+   "values": [
+    "1,076-1,130 kg",
+    "540-1.038 kg",
+    "",
+    "1,02 - 1,49 kg",
+    "764,98 - 913,59 gram",
+    "0,98-1,11 kg"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "bc2316b5b7af80ebd91b71d910a717f4ed959e87cb7aaa2524511ee2e1ce6a3c",
+   "display": "Daya simpan buah",
+   "values": [
+    "14-15 hari setelah panen",
+    "8-14 hsp",
+    "11,00-14,20 (hari)",
+    "4 - 5 hari setelah panen",
+    "6 - 8 HSP",
+    "5-6 hari setelah panen"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "a321850c0ce6ea4d9d6ecda6213e8135096f0ce45316dfd4792482e8e3efc797",
+   "display": "Ketahanan terhadap hama",
+   "values": [
+    "Agak toleran terhadap hama penghisap daun (trips)",
+    "",
+    "Agak toleran terhadap hama pengisap daun (Trips)",
+    "",
+    "",
+    ""
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "6690358794b861000312ac8e36652c9183df9b5d664e7086ec610c9ee17623cb",
+   "display": "Ketahanan terhadap penyakit",
+   "values": [
+    "Tahan terhadap virus belang (ChiVMV)",
+    "",
+    "Tahan terhadap virus kuning (PepYLCV)",
+    "",
+    "",
+    "Sangat tahan terhadap layu bakteri (Ralstonia solanacearum), busuk batang dan buah (Phytophthora capsici) dan virus gemini."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "99c402389cbb7d71ace457feb267af802961b3fad0281f6acf9f7e61e8b4cbc1",
+   "display": "Hasil buah per hektar",
+   "values": [
+    "21-23 ton",
+    "9,45-18,16 ton",
+    "12,34-40,37 ton/ha",
+    "11,09 - 12,85 ton/Ha",
+    "11,20 - 13,78 ton/ha",
+    "18,69-21,44 ton"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "2e03f56716d3ed4192102bf81c07592fab35d572bf407521105e9d6f9411e7cd",
+   "display": "Populasi per hektar",
+   "values": [
+    "23.000 tanaman",
+    "25.000 tanaman",
+    "23.000-27.000",
+    "22.333 tanaman/Ha",
+    "23.333 tanaman/Ha",
+    "23809 tanaman"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "8323f111e97cac29846c87e495021fb0026e335b8e8164a79661afdbbdaf2fcf",
+   "display": "Kebutuhan benih per hektar",
+   "values": [
+    "200 gram",
+    "250 gram",
+    "0,20-0,24 kg",
+    "140,31 - 146,61 gram/Ha",
+    "125,93 - 141,67 gr/ha",
+    "128-160 g"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "0ad54d62bff35c9b351888f0f36e2e1f26366a33d02fc114cb936f8c6ceb5647",
+   "display": "Penciri utama",
+   "values": [
+    "Undulesi tepi daun sedang dan warna buah masak merah (RHS 46 A)",
+    "1. Tipe tanaman intermediate 2. Warna buah muda hijau kekuningan (SYG 144A) 3. Warna buah tua adalah merah (VR 45A) 4. Profil sidik jari berdasarkan 3 marka molekuler (IndlAntr-CAMS390-EPMS441)",
+    "Batas kelopak buah bergerigi (Shellow dan bergerigi), Predominantly One (Lokus tunggal)",
+    "1. Tangkai daun pendek dengan sisi daun bergelombang 2. Bentuk buah Silindris Panjang dengan permukaan buah yang rata",
+    "Memiliki dikotomus pendek, ruas batang pendek, dan warna kotak sari hijau keabuan (Greyed Green Group RHS N189 B)",
+    "Profil potongan melintang daun Strongly Concave, Orientasi pedunculus Drooping dan Warna buah tua Merah (RHS 45A)."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "20f9699c34c46b8ebcb006bbeed85fd15ece6913468f0b6469bfe0968eab8a6d",
+   "display": "Keunggulan varietas",
+   "values": [
+    "Tahan virus dan produksi tinggi",
+    "Tahan antraknos dan produktivitas tinggi",
+    "Hasil perhektar tinggi, tahan terhadap virus kuning (virus Gemini)",
+    "Produktivitas tinggi (11,09 - 12,85 ton/Ha)",
+    "Potensi produksi tinggi (11,20 - 13,78 ton/ha)",
+    "Produksi per satuan luas tinggi (18,69-21,44 ton/hektar), sangat tahan terhadap layu bakteri (Ralstonia solanacearum), busuk batang dan buah (Phytophthora capsici) dan virus gemini."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "98e40e18be7f8eb0cd27ce460fdcbc968853cc0292747a9a635affb307c241ff",
+   "display": "Wilayah adaptasi",
+   "values": [
+    "Sesuai di dataran tinggi pada musim hujan",
+    "Sesuai pada musim kemarau di dataran tinggi Kec. Pacet, Kab. Cianjur, Provinsi Jawa Barat.",
+    "Sesuai untuk dataran medium-tinggi pada musim hujan",
+    "Beradaptasi dengan baik pada dataran rendah di Kabupaten Sleman, D.I. Yogyakarta pada musim Kemarau",
+    "Beradaptasi dengan baik di dataran tinggi di kabupaten Semarang pada musim penghujan",
+    "Sesuai untuk dataran rendah pada musim penghujan"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "adaptasi_ekologi"
+  },
+  {
+   "id": "0b7028e9057af1ff842b7424eb35ad396e95793692ecffd4ebc081e43841a9a4",
+   "display": "Asal",
+   "values": [
+    "Dalam negeri",
+    "Dalam Negeri",
+    "Dalam Negeri",
+    "Dalam Negeri PT. Hibrida Jaya Unggul",
+    "Pemuliaan Dalam negeri",
+    "PT East West Seed Indonesia"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "03438377912384a607e41fd2fe52db4b6414d5ca5dea2c0f6161ae4dcbcd9767",
+   "display": "Silsilah",
+   "values": [
+    "Mutasi kimia cabai varietas Gelora menggunakan EMS",
+    "Kencana X AVPP0207",
+    "Mutasi kimia cabai varietas Gelora menggunakan EMS",
+    "Proses persilangan dari KA01 x KU01 (CK 08-11-8-4-1-1-1-0-0)",
+    "Hasil seleksi dari Cr 15 x Cr 55-a",
+    "♀ 99277 x ♂ 77451-B-6-1-1-1-2-2-B-B"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "d301a66803cb12b94938d41e0a7ebb92661da888160c36ca8d4773d5f6319e38",
+   "display": "Golongan varietas",
+   "values": [
+    "Bersari bebas",
+    "Bersari bebas (OP)",
+    "Bersari bebas (OP)",
+    "Bersari bebas",
+    "Bersari bebas",
+    "Hibrida"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "ecefd0698ba0c161d31409d49b602591556f5252587ca700dfdd44e48adb7b0e",
+   "display": "Pemohon",
+   "values": [
+    "",
+    "",
+    "",
+    "PT. Hibrida Jaya Unggul",
+    "CV. Herkreasi",
+    "PT East West Seed Indonesia"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "58194c692465179feba192523d7011240d775bf9db2b0a58fbb42804785b40ba",
+   "display": "Pemulia",
+   "values": [
+    "",
+    "",
+    "",
+    "Ari Wibowo",
+    "Ade Yatna dan Supri Hertanto, SP",
+    "Fatkhu Rokhman, Aji Supriyadi, dan Puji Syara Anggia"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "0454501e3bc06d606222f67eb3612fbb735ada6e7a7fe29407abf882639ef60b",
+   "display": "Peneliti",
+   "values": [
+    "",
+    "",
+    "",
+    "Agus Abudharin Munif, Ari Wibowo, Arif Rizki, dan Ajimas Mukti.",
+    "Arfan Adi Nugroho, Ade Priyono, dan Puji Priyadi",
+    "Abdul Kohar, Febryana Erlyandari, Gigin Fajaruddin dan Bagus Arrasyid."
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  }
+ ],
+ "S01": [
+  {
+   "id": "f4511b2614db3773b38f7e3e3feffbf06681b4b4b3f4ccd19408d52fbd5e9e20",
+   "display": "Bentuk pertumbuhan tanaman",
+   "values": [
+    "Tegak kompak",
+    "Semak rapat"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  },
+  {
+   "id": "fea1b0db6809accede584bc7e30f66c211f64afbe3905fc0872416e61d4124a9",
+   "display": "Tinggi keseluruhan tanaman",
+   "values": [
+    "60 - 89 cm",
+    "90–120 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "c2290ce8c22c62d0614a94567ec830b2532e38968010f6526aadb0ab2b5f2db8",
+   "display": "Siklus hidup tanaman",
+   "values": [
+    "Semusim",
+    "Tahunan"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "umur"
+  },
+  {
+   "id": "2cfa55729e0872f45e066df2d6ac6555ff4b4e6aa2a64c29f37305c1bcf5911f",
+   "display": "Kesesuaian lingkungan tumbuh",
+   "values": [
+    "Dataran rendah lembap",
+    "Dataran tinggi"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "adaptasi_ekologi"
+  },
+  {
+   "id": "9f58ba045d4d9d5cb1567630d1399b9e87a3da9348e8cb6a2666f328e42b34f9",
+   "display": "Permukaan batang",
+   "values": [
+    "Berbulu halus",
+    "Berbulu sedang"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "batang"
+  },
+  {
+   "id": "89630e5132e94199ae9de28787907c649b4c776144b707bd064a7ae24f586850",
+   "display": "Tekstur permukaan daun",
+   "values": [
+    "Halus",
+    "Kasar"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tekstur_daun"
+  },
+  {
+   "id": "0195a967800fc32d6d8d0b67c64c296228754fce65df435c18065e33e518c76c",
+   "display": "Warna dominan daun",
+   "values": [
+    "Hijau",
+    "Hijau pekat"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_daun"
+  },
+  {
+   "id": "aa588487a5a23881aa9ce16d4a6dcf7a52206a4feba1831c0dde17664b802e46",
+   "display": "Ukuran panjang helai daun",
+   "values": [
+    "10,2–12,4 cm",
+    "12,2 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_daun"
+  },
+  {
+   "id": "59c963f4d76eaa1ce7d691ff1de07a604dac056f53f80939f75154b2012c1c0b",
+   "display": "Lebar helai daun",
+   "values": [
+    "4,0–5,1 cm",
+    "5,8 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lebar_daun"
+  },
+  {
+   "id": "44e82f9ff06107a648b2e830b5f887cf053ef3e4d8d98dff2dec3424cfaa9ded",
+   "display": "Warna mahkota bunga",
+   "values": [
+    "Putih",
+    "Ungu"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "1f130dbd23950dc71939141d06bcb86a178c3ca7f56eb0a494defcce84ff24ee",
+   "display": "Jumlah helai mahkota",
+   "values": [
+    "5",
+    "6"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "jumlah_mahkota_bunga"
+  },
+  {
+   "id": "16b3971825ac624762e10160b4db4103cdb1d0c6c19d511d5f2b44e24679dbd5",
+   "display": "Arah bunga pada tanaman",
+   "values": [
+    "Tegak",
+    "Menggantung"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_bunga"
+  },
+  {
+   "id": "856f7afa357de3734b8b6d422b8d03688c50376cd9363e89c23a19fc5b9e4a2e",
+   "display": "Panjang buah belum masak",
+   "values": [
+    "10,3–12,1 cm",
+    "4,1 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_buah_muda"
+  },
+  {
+   "id": "d495005add2826056b027ee0879f951ea5f135b893aced49facafec58f58ecb5",
+   "display": "Keliling buah belum masak",
+   "values": [
+    "2,8–3,4 cm",
+    "4,8 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "keliling_buah_muda"
+  },
+  {
+   "id": "bc114a1cbb922422fd0979436dc2bf8ee01cddea3ff9b440a899a78a4cd6fadd",
+   "display": "Warna buah ketika matang",
+   "values": [
+    "Merah cerah",
+    "Merah tua"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_masak"
+  },
+  {
+   "id": "902029b56f794b3b0534593586ba5fb555dc1599de240e1e1d44307b4105f824",
+   "display": "Posisi buah matang",
+   "values": [
+    "Tegak",
+    "Menggantung"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_buah_masak"
+  },
+  {
+   "id": "fc817a84e797acb2a70be29734b85b0097feec396daf7dde33f898cec7e8b3ee",
+   "display": "Bentuk ujung buah",
+   "values": [
+    "Runcing",
+    "Tumpul"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_ujung_buah"
+  },
+  {
+   "id": "73703650db5e4ab8f69d2c6f2496627fc1a34ea1df3e5625c511f1ca35f963a6",
+   "display": "Warna kulit biji",
+   "values": [
+    "Krem kekuningan",
+    "Krem"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_biji"
+  },
+  {
+   "id": "445e4c32eb662afd2ef3f0a016fb9a41de5450dd1e4a01978e8ae7138100e0c0",
+   "display": "Jumlah biji pada buah matang",
+   "values": [
+    "46",
+    "26"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "jumlah_biji_buah_masak"
+  },
+  {
+   "id": "28ee3eb11563ed388a6a4b41fe7981dd5428774c8e36dc4f4d07c4aaf76a097f",
+   "display": "Lokasi pengambilan sampel",
+   "values": [
+    "Agam, Sumatera Barat",
+    "Toraja Utara, Sulawesi Selatan"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lokasi"
+  },
+  {
+   "id": "4c769c02cb73cca2d92eb4b89a259a1da34af92aa363e206d9dba7b28d81f195",
+   "display": "Kandungan klorofil (SPAD)",
+   "values": [
+    "44.7",
+    "52.6"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  }
+ ],
+ "S02": [
+  {
+   "id": "07e9aad3c779830db8d1919a0e02ee2d46a5f9a1c8e873bc358104e063f98eea",
+   "display": "Sample code",
+   "values": [
+    "ENG-002",
+    "",
+    "",
+    "",
+    "ENG-004"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "a51e234f3acec8345a17b5fce1a8fa15d3992c549fc82b79c449f5b9939a21cb",
+   "display": "Variety",
+   "values": [
+    "Kopay",
+    "",
+    "",
+    "",
+    "Katokkon"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "af68f7aa504ae14e3ce8c91882244fdf1d6a744e4af40253d4045df568b2d4e8",
+   "display": "Overall plant growth form",
+   "values": [
+    "Herbaceous upright",
+    "",
+    "",
+    "",
+    "Dense bush"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  },
+  {
+   "id": "9197777f44b28a50ec8c805449ea202e373a30369477ce47ca7a9d93177ca0d4",
+   "display": "Vertical size at maturity",
+   "values": [
+    "60–89 cm",
+    "",
+    "",
+    "",
+    "90–120 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "79c1ea0ae66cd5071aa4eaa3d47c4d91642e71747336777252f0ddc1eef85e3e",
+   "display": "Productive plant lifespan",
+   "values": [
+    "Annual",
+    "",
+    "",
+    "",
+    "Perennial"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "umur"
+  },
+  {
+   "id": "e5c457cf1db363c14bee4ccd1ea3a4dc540b9de7da6c30f39eee61ec5db97b90",
+   "display": "Suitable growing environment",
+   "values": [
+    "Humid lowland zone",
+    "",
+    "",
+    "",
+    "Mountain growing zone"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "adaptasi_ekologi"
+  },
+  {
+   "id": "babee03fbdec29f38229e614113edbffc2d25c8eb7b8b7098225b3b19173286c",
+   "display": "Hair coverage on the stem",
+   "values": [
+    "Sparse fine hairs",
+    "",
+    "",
+    "",
+    "Moderate hairs"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "batang"
+  },
+  {
+   "id": "368fc5e867619792652e1e2df4ab921cf7c968be57ae0e9e29bb419c5e5833b1",
+   "display": "Leaf surface feel",
+   "values": [
+    "Smooth",
+    "",
+    "",
+    "",
+    "Rough"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tekstur_daun"
+  },
+  {
+   "id": "695c1a49ffdbd032609139a1a50607bf5c4f0b00f312829e36052e60d26387b7",
+   "display": "Dominant foliage shade",
+   "values": [
+    "Medium green",
+    "",
+    "",
+    "",
+    "Deep green"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_daun"
+  },
+  {
+   "id": "3bc62246d4510cdafee6504a2bc29650ed09b3b6525dcc2f9830f00a6e207599",
+   "display": "Leaf blade longitudinal size",
+   "values": [
+    "10.2–12.4 cm",
+    "",
+    "",
+    "",
+    "12.2 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_daun"
+  },
+  {
+   "id": "76c4b62bee6711ca602bbbf1724d6553afb91b28d2f9c8cb9db13f6214186196",
+   "display": "Leaf blade crosswise span",
+   "values": [
+    "4.0–5.1 cm",
+    "",
+    "",
+    "",
+    "5.8 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lebar_daun"
+  },
+  {
+   "id": "8403147eb30abc521e58705c553b65ea8e03733f2e284bca5923aa074e302c4d",
+   "display": "Leaf-tip profile",
+   "values": [
+    "Pointed",
+    "",
+    "",
+    "",
+    "Long-tapered"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_ujung_daun"
+  },
+  {
+   "id": "94a6228bf0ee4cd5646cd80dbdf0f23095ac15edb68810673892c4a84b79a5b3",
+   "display": "Leaf arrangement along the stem",
+   "values": [
+    "Alternate",
+    "",
+    "",
+    "",
+    "Alternating"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "kedudukan_daun"
+  },
+  {
+   "id": "2f17cd9b04d6696b3dfdac6e77335e8ef3756af34770cadd0051e12ee6ce2d9c",
+   "display": "Petal pigmentation",
+   "values": [
+    "White",
+    "",
+    "",
+    "",
+    "Purple"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "3a6de7163f4664ab1a47c7e8781bdbf1d99617396f3ce5d5705b59678192e1ea",
+   "display": "Petals found on each bloom",
+   "values": [
+    "5",
+    "",
+    "",
+    "",
+    "6"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "jumlah_mahkota_bunga"
+  },
+  {
+   "id": "39d4af26691424fad4b5a0a679008674850b06f812ce8e1a2688a8affad3e63a",
+   "display": "Flower orientation on the plant",
+   "values": [
+    "Upright",
+    "",
+    "",
+    "",
+    "Pendant"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_bunga"
+  },
+  {
+   "id": "e97095a78a15901cbe6b8086b9ac9f9b120f2d59951cc593751669ebeaa853e3",
+   "display": "Longitudinal size of the unripe pod",
+   "values": [
+    "10.3–12.1 cm",
+    "",
+    "",
+    "",
+    "4.1 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_buah_muda"
+  },
+  {
+   "id": "600e7122bd2f822344210159df9881c9baeb0525475ceabbb4cec2f1be3c25d3",
+   "display": "Girth of the unripe pod",
+   "values": [
+    "2.8–3.4 cm",
+    "",
+    "",
+    "",
+    "4.8 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "keliling_buah_muda"
+  },
+  {
+   "id": "dba82b94f52d52ad1e89be1a057e346c9d3874be7c1d01b570977e12349b637a",
+   "display": "Pigmentation of ripe pods",
+   "values": [
+    "Bright red",
+    "",
+    "",
+    "",
+    "Deep red"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_masak"
+  },
+  {
+   "id": "d93a578c01785f288769372bb073bd74f27e0394241615d3db3e47c1bacafbfd",
+   "display": "Orientation of ripe pods",
+   "values": [
+    "Upright",
+    "",
+    "",
+    "",
+    "Pendant"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_buah_masak"
+  },
+  {
+   "id": "40ce8fd89b25d78925a2528c3c272f7d15318917257aec2433cb13ba4893fbf3",
+   "display": "Fruit-tip profile",
+   "values": [
+    "Pointed",
+    "",
+    "",
+    "",
+    "Blunt"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_ujung_buah"
+  },
+  {
+   "id": "06ac206f33356f282ac0805c498591e1d68bdbe907b75d28eb2e830acc60f9f6",
+   "display": "Seed coat shade",
+   "values": [
+    "Yellowish cream",
+    "",
+    "",
+    "",
+    "Cream"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_biji"
+  },
+  {
+   "id": "4a728db0fc1fc11c1665a7ba3556d14054f40b3449072067d3aa6ebc66d2469b",
+   "display": "Seed load in each ripe pod",
+   "values": [
+    "46",
+    "",
+    "",
+    "",
+    "26"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "jumlah_biji_buah_masak"
+  },
+  {
+   "id": "1a1130373b961f153e1ba50a12b109bef9ea4992caada3ef896e53b23f4ad49d",
+   "display": "Specimen collection site",
+   "values": [
+    "Agam, West Sumatra",
+    "",
+    "",
+    "",
+    "North Toraja, South Sulawesi"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lokasi"
+  },
+  {
+   "id": "e51996c3165dd32de13b412c4e6e997812568c8e72d5778813a9b13f39630dbf",
+   "display": "Chlorophyll reading (SPAD)",
+   "values": [
+    "44.7",
+    "",
+    "",
+    "",
+    "52.6"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "610d8bb37602bca8811749733e592ce14d4e4af1922b3b7e538fab8be66df2d5",
+   "display": "Soil acidity reading",
+   "values": [
+    "5.8",
+    "",
+    "",
+    "",
+    "6.4"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  }
+ ],
+ "S03": [
+  {
+   "id": "396f273bdfa44279c3f7cd67bff5f1defac9d2bfbf401b729b0b5a7a65127f0d",
+   "display": "Varietas",
+   "values": [
+    "Katokkon"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "924c63d2a260060c325bb2c4f258ef3ff74ec0b3c30759a89d88430ba926161b",
+   "display": "Kode Sampel",
+   "values": [
+    "ML-001"
+   ],
+   "gold_status": "NO_MATCH",
+   "gold_key": ""
+  },
+  {
+   "id": "b536d05b96fc3c905e93254fc25ee7952c8161f0ffe0d765543a2f76bd2921bb",
+   "display": "Vegetatif / Bentuk tumbuh",
+   "values": [
+    "Semak rapat"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "habitus"
+  },
+  {
+   "id": "72bd51369d838fa613cec62b77ecbad45c17a5e1b6302943181f81b0380055a5",
+   "display": "Vegetatif / Ukuran tinggi",
+   "values": [
+    "90–120 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tinggi_tanaman"
+  },
+  {
+   "id": "3cfde8a33de5fb75340a36264d7c5edf7610a8ebe4dd040907c0fb045b593ae4",
+   "display": "Vegetatif / Lama hidup",
+   "values": [
+    "Tahunan"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "umur"
+  },
+  {
+   "id": "5597349ee7cf641ee918597c67c2303aa94737ccfc3c79a46f1a1242ae424f9f",
+   "display": "Vegetatif / Permukaan batang",
+   "values": [
+    "Berbulu sedang"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "batang"
+  },
+  {
+   "id": "79e0ae1c9bb50132905186cf674b9b7db9b812365cbe9a05596318f4fda1b928",
+   "display": "Daun / Tekstur",
+   "values": [
+    "Kasar"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "tekstur_daun"
+  },
+  {
+   "id": "b259c7bbd7a70294e8e0fd95c06ec39a6917bd61199611279118c07eb98fff43",
+   "display": "Daun / Warna",
+   "values": [
+    "Hijau pekat"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_daun"
+  },
+  {
+   "id": "5255c5bfc611814a684b7e7e11e5104d744395885c4f69ef6b6e16be55da3f13",
+   "display": "Daun / Panjang",
+   "values": [
+    "12,2 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_daun"
+  },
+  {
+   "id": "c4e86166bdb3e718d9cb2727f83256a9ff8c6de28a187c08a811c2b3f62b2cea",
+   "display": "Daun / Lebar",
+   "values": [
+    "5,8 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lebar_daun"
+  },
+  {
+   "id": "8da6b555803ca78b90293266dc7d2c81a52d34b5569d622155d02300875b2e0c",
+   "display": "Bunga / Warna mahkota",
+   "values": [
+    "Ungu"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_mahkota"
+  },
+  {
+   "id": "33778f83ba1c4e6a458c479788e3050832d8c50b8a38ae8e406b35fa98d997ac",
+   "display": "Bunga / Jumlah mahkota",
+   "values": [
+    "6"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "jumlah_mahkota_bunga"
+  },
+  {
+   "id": "9cbdfba1d36546898746c3b02a5c7427faa2c7cc4844f5598dbd4a13af60a453",
+   "display": "Bunga / Posisi",
+   "values": [
+    "Menggantung"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_bunga"
+  },
+  {
+   "id": "8632746e446d744b5545f8445d82f277abca1fa1d05015736831ce51de2fa0d2",
+   "display": "Buah Muda / Panjang",
+   "values": [
+    "4,1 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_buah_muda"
+  },
+  {
+   "id": "39babf6aaf1a83b1c6307d3210b4cd059a1471af236c2b3b1e7082afb7695d63",
+   "display": "Buah Muda / Keliling",
+   "values": [
+    "4,8 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "keliling_buah_muda"
+  },
+  {
+   "id": "ca979ec0b9f36c0cddf1ec66fe19ec863ec8dee23fec5619a814303880f8ba6e",
+   "display": "Buah Muda / Panjang tangkai",
+   "values": [
+    "2,3 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_tangkai_buah_muda"
+  },
+  {
+   "id": "98d7e28102d66a4c4c2dd6a7e0c35c930a55a6f1b33c6d11b8d69a62a98ce10c",
+   "display": "Buah Muda / Panjang kelopak",
+   "values": [
+    "1,1 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_kelopak_buah_muda"
+  },
+  {
+   "id": "f8370c18c0d5d0acd451485cea2f5643f26d343c19105fbc2c65af27c5ab0a85",
+   "display": "Buah Muda / Keliling kelopak",
+   "values": [
+    "3,2 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "keliling_kelopak_buah_muda"
+  },
+  {
+   "id": "38bfa12ca85c1664dfdb6907d6350ce2f7d6c7cbbe56eecc6cb4eee41b0bf0eb",
+   "display": "Buah Muda / Bentuk kelopak",
+   "values": [
+    "Mangkuk"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "bentuk_kelopak_buah_muda"
+  },
+  {
+   "id": "19c9787b9d762587b14e1b1455e7977fb30de73778a704f7209fdc4b1a9af51c",
+   "display": "Buah Muda / Posisi",
+   "values": [
+    "Menggantung"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_buah_muda"
+  },
+  {
+   "id": "e07e50f00f6eaef614ee071d600eaee1fe888078180b9b568473cecf23e208e8",
+   "display": "Buah Masak / Panjang",
+   "values": [
+    "4,6 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_buah_masak"
+  },
+  {
+   "id": "e49afda5142a6766a62a05446daebe6e5dbd4ee67bb5835361dc6b811e14d04b",
+   "display": "Buah Masak / Keliling",
+   "values": [
+    "5,2 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "keliling_buah_masak"
+  },
+  {
+   "id": "c25d43af021bd2f8ae533e4d341484928317e827608db0a7db6ee53c41367a18",
+   "display": "Buah Masak / Panjang tangkai",
+   "values": [
+    "2,5 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_tangkai_buah_masak"
+  },
+  {
+   "id": "2d48b09aacd632f697792a3192d26275dd4d852788f65bf447e71783c649bc25",
+   "display": "Buah Masak / Panjang kelopak",
+   "values": [
+    "1,2 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "panjang_kelopak_buah_masak"
+  },
+  {
+   "id": "4f611c0a1fa6cd176f61792d686626b84210a919ffe94f111616dbcdc592bbd2",
+   "display": "Buah Masak / Keliling kelopak",
+   "values": [
+    "3,4 cm"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "keliling_kelopak_buah_masak"
+  },
+  {
+   "id": "68285f197a264c7a754ce7433277a01934fcb314958abb1e58b95c799ad410a0",
+   "display": "Buah Masak / Warna",
+   "values": [
+    "Merah tua"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_buah_masak"
+  },
+  {
+   "id": "8c3afb8c783cf84b8cc141c576bbc31c4c430ba5131e73067092fc71daab1ac0",
+   "display": "Buah Masak / Posisi",
+   "values": [
+    "Menggantung"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "posisi_buah_masak"
+  },
+  {
+   "id": "f37100e967be295c20883ec22cacec34a3c70d3ebe085e2454b295b71ba7e9c2",
+   "display": "Biji / Warna",
+   "values": [
+    "Krem"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "warna_biji"
+  },
+  {
+   "id": "3698d1304ef0969e2d8780c108039c6ff6b385ac6a4143c49b0ecc360dbc3959",
+   "display": "Biji / Jumlah",
+   "values": [
+    "26"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "jumlah_biji_buah_masak"
+  },
+  {
+   "id": "6b65e271ec84520ce3fd2cd7148cec89c05d9858777b1bb6d6d37123ef0d7e7d",
+   "display": "Lokasi",
+   "values": [
+    "Toraja Utara, Sulawesi Selatan"
+   ],
+   "gold_status": "ONE_TO_ONE",
+   "gold_key": "lokasi"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+magneto-matcher 6620623
+torch==2.15.0+cpu sentence-transformers==6.3.0 transformers==5.23.0 litellm==1.109.1 valentine==1.1.1

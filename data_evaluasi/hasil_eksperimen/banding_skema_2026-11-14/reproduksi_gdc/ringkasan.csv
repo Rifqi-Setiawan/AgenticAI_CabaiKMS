@@ -1,0 +1,4 @@
+metode,mrr_rerata,mrr_sb,recall_at_gt_rerata,recall_at_gt_sb
+COMA (skema),0.553,0.123,0.312,0.104
+"Magneto-zs-bp (repeat, priority)",0.707,0.095,0.371,0.105
+"Makalah: Magneto-zs-bp (repeat, priority), Tabel 4",0.591,0.094,0.344,0.081

@@ -445,3 +445,10 @@ mapping problems that sit above "which variant is this":
 - **Hasil** (`data_evaluasi/hasil_eksperimen/model_visi_2026-11-14/LAPORAN_D26.md`): tidak ada kandidat yang lebih baik secara keseluruhan. Recall KNOWN Gemini 0,51-0,56 vs Qwen3.8 Flash 0,26, Claude Opus 5.5 0,16, Grok 4.7 0,15, GPT-6.1 Sol 0,10, GPT-6 Astra 0,08. Claude, GPT, dan Grok 0 tautan salah tetapi hampir semua foto ke REVIEW; Qwen3.8 Flash paling banyak menangkap nama berkas salah (REVIEW_MISMATCH 17/40 vs 7/40) dengan tautan salah setara Gemini (8/120). Workbook Indonesia F1 Gemini 0,980 vs kandidat 0,933-0,947.
 - **Akibat:** Gemini 3.8 Flash high tetap model visi sistem. Hasil D26 dilaporkan sebagai trade-off presisi/cakupan antar model; perbandingan memakai prompt dan ambang yang dikembangkan bersama Gemini.
 
+## (z) D27: Pembanding pemetaan atribut eksternal (14-15 Nov 2026)
+
+- **Konteks:** skor pemetaan atribut CABAI-KMS (F1 1,000 di uji baru) perlu pembanding sistem lain pada data yang sama.
+- **Keputusan:** data kita dijalankan di Valentine (ICDE 2021) dan Magneto (PVLDB 2025, kode resmi), dengan target template kanonik tanpa alias, gold dan metrik yang sama, ambang dipilih di pengembangan. Magneto juga diuji di benchmark GDC miliknya untuk memastikan setup benar. Paket pembanding dipasang di venv terpisah `.venv-banding` (tidak di-commit); `.venv-kms` tidak berubah.
+- **Hasil** (`data_evaluasi/hasil_eksperimen/banding_skema_2026-11-14/LAPORAN_D27.md`): Magneto LLM (bge-m3 + Gemini 3.8 Flash) F1 0,957, selisih CABAI-KMS +0,043 [+0,013; +0,083]; Valentine terbaik 0,661; Magneto tanpa LLM 0,423-0,481. Reproduksi GDC: Recall@GT 0,371 (makalah 0,344), MRR 0,707 (makalah 0,591).
+- **Catatan:** varian LLM Magneto lewat gateway Octa dari PC (9router antigravity 403); 1 run.
+

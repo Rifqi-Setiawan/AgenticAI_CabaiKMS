@@ -1,0 +1,88 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\Rifqi\AppData\Local\Temp\cvm\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Rifqi\.cache\huggingface\hub\models--sentence-transformers--all-mpnet-base-v2. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+C:\Users\Rifqi\AppData\Local\Temp\cvm\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Rifqi\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 25/199 [00:00<00:00, 218.56it/s]Loading weights:  24%|██▎       | 47/199 [00:00<00:01, 148.04it/s]Loading weights:  33%|███▎      | 66/199 [00:00<00:00, 158.91it/s]Loading weights:  42%|████▏     | 84/199 [00:00<00:00, 157.47it/s]Loading weights:  51%|█████     | 101/199 [00:00<00:00, 121.72it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 253.91it/s]
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▉         | 18/199 [00:00<00:01, 176.68it/s]Loading weights:  23%|██▎       | 46/199 [00:00<00:00, 210.63it/s]Loading weights:  34%|███▎      | 67/199 [00:00<00:00, 205.94it/s]Loading weights:  46%|████▌     | 91/199 [00:00<00:00, 205.18it/s]Loading weights:  57%|█████▋    | 113/199 [00:00<00:00, 203.41it/s]Loading weights:  67%|██████▋   | 134/199 [00:00<00:00, 192.39it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 270.70it/s]
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  21%|██        | 41/199 [00:00<00:00, 363.30it/s]Loading weights:  39%|███▉      | 78/199 [00:00<00:00, 356.30it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 698.96it/s]
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 1s [Retry 1/5].
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 2s [Retry 2/5].
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 4s [Retry 3/5].
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 8s [Retry 4/5].
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   7%|▋         | 13/199 [00:00<00:03, 51.90it/s]Loading weights:  10%|▉         | 19/199 [00:00<00:03, 47.81it/s]Loading weights:  12%|█▏        | 24/199 [00:00<00:04, 40.49it/s]Loading weights:  17%|█▋        | 34/199 [00:00<00:03, 54.30it/s]Loading weights:  40%|████      | 80/199 [00:00<00:00, 157.87it/s]Loading weights:  50%|████▉     | 99/199 [00:00<00:00, 137.55it/s]Loading weights: 100%|██████████| 199/199 [00:01<00:00, 189.57it/s]
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   5%|▌         | 10/199 [00:00<00:02, 92.69it/s]Loading weights:  11%|█         | 21/199 [00:00<00:01, 102.38it/s]Loading weights:  17%|█▋        | 33/199 [00:00<00:01, 102.83it/s]Loading weights:  36%|███▌      | 71/199 [00:00<00:00, 192.04it/s]Loading weights:  45%|████▌     | 90/199 [00:00<00:00, 167.62it/s]Loading weights:  54%|█████▍    | 107/199 [00:00<00:00, 158.37it/s]Loading weights:  66%|██████▋   | 132/199 [00:00<00:00, 171.04it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 221.13it/s]
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 1s [Retry 1/5].
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▊         | 17/199 [00:00<00:01, 159.32it/s]Loading weights:  19%|█▉        | 38/199 [00:00<00:00, 173.46it/s]Loading weights:  34%|███▍      | 68/199 [00:00<00:00, 219.28it/s]Loading weights:  54%|█████▍    | 108/199 [00:00<00:00, 280.11it/s]Loading weights:  75%|███████▍  | 149/199 [00:00<00:00, 313.33it/s]Loading weights:  91%|█████████ | 181/199 [00:00<00:00, 299.98it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 298.88it/s]
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   7%|▋         | 13/199 [00:00<00:01, 114.53it/s]Loading weights:  13%|█▎        | 25/199 [00:00<00:02, 83.13it/s] Loading weights:  18%|█▊        | 36/199 [00:00<00:01, 90.83it/s]Loading weights:  25%|██▍       | 49/199 [00:00<00:01, 95.68it/s]Loading weights:  32%|███▏      | 64/199 [00:00<00:01, 110.63it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 289.48it/s]
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 1s [Retry 1/5].
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 2s [Retry 2/5].
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 4s [Retry 3/5].
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 8s [Retry 4/5].
+'[WinError 10054] An existing connection was forcibly closed by the remote host' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/2_Normalize/config.json
+Retrying in 8s [Retry 5/5].
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+{"metode": "MagnetoLLM (mpnet + Gemini)", "ambang_dev": 0.88, "detik": 5117.9, "llm_panggilan": 285, "llm_coba_ulang": 0, "dev_precision": 1.0, "dev_recall": 0.757, "dev_f1": 0.862, "dev_recall_null": 1.0, "uji_precision": 1.0, "uji_recall": 0.845, "uji_f1": 0.916, "uji_recall_null": 1.0, "uji_oracle_precision": 0.984, "uji_oracle_recall": 0.873, "uji_oracle_f1": 0.925, "uji_oracle_recall_null": 0.993, "ambang_oracle_uji": 0.85}
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+C:\Users\Rifqi\AppData\Local\Temp\cvm\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\Rifqi\.cache\huggingface\hub\models--BAAI--bge-m3. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 11772.70it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'BAAI/bge-m3'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 9447.12it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 8893.08it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'BAAI/bge-m3'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5931.94it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'BAAI/bge-m3'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 7161.95it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Could not reach the Hub ([WinError 10054] An existing connection was forcibly closed by the remote host). Using cached commit hash for 'BAAI/bge-m3'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 7174.55it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5269.94it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+{"metode": "MagnetoLLM (bge-m3 + Gemini)", "ambang_dev": 0.85, "detik": 4654.5, "llm_panggilan": 285, "llm_coba_ulang": 0, "dev_precision": 1.0, "dev_recall": 0.957, "dev_f1": 0.978, "dev_recall_null": 1.0, "uji_precision": 0.985, "uji_recall": 0.93, "uji_f1": 0.957, "uji_recall_null": 0.993, "uji_oracle_precision": 0.985, "uji_oracle_recall": 0.93, "uji_oracle_f1": 0.957, "uji_oracle_recall_null": 0.993, "ambang_oracle_uji": 0.85}
