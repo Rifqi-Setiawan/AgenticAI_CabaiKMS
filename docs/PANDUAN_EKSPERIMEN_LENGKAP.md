@@ -5,7 +5,7 @@ varietas untuk model visi D20, nama file berpasangan D23, model visi buta nama b
 **Bagian 6A**. Bagian 3-6 lainnya masih
 menjelaskan data dan hasil **paper draf v11 (4 November 2026)**, sebelum pembersihan level varietas; definisi metrik di
 Bagian 5 tetap berlaku. Ringkasan yang mudah dibaca: `docs/SKOR METRIKS EVALUASI.md`.
-Dokumen ini menggantikan `docs/HASIL_SEMENTARA_EKSPERIMEN.md` dan `data_evaluasi/STATUS_PROGRES.md` (versi 1 November, usang).
+Dokumen ini menggantikan ringkasan hasil dan protokol versi 1 November (sudah dihapus; tersedia di riwayat git).
 
 Daftar isi:
 1. Ringkasan satu halaman (hasil terbaru)
@@ -586,7 +586,6 @@ Hal terbuka:
 |---|---|
 | `docs/paper/paper_ieee_draft_v11.pdf` | paper terbaru (7 halaman; foto terkoreksi D18, gold foto Indonesia dan gold bagian dari peneliti) |
 | `docs/paper/DAFTAR_PERBAIKAN_PAPER.txt` | masukan dosen |
-| `docs/SKENARIO_EKSPERIMEN.md`, `docs/RENCANA_EVALUASI.md` | protokol dan definisi metrik awal |
 | `dataset_eksperimen/KETERANGAN_DATA.txt`, `DESKRIPSI_PEMBUATAN_DAN_TUJUAN_DATA.txt` | rincian semua data dan run |
 
 ### Hasil

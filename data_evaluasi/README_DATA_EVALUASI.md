@@ -165,7 +165,7 @@ Temuan penting untuk desain evaluasi:
 
 ## 6. Metrik evaluasi
 
-Rencana metrik inti dan skenario perbandingan ada di `../docs/RENCANA_EVALUASI.md`.
+Definisi metrik, skenario perbandingan, dan semua skor ada di `../docs/PANDUAN_EKSPERIMEN_LENGKAP.md` dan `../docs/SKOR METRIKS EVALUASI.md`.
 
 ## Berkas tambahan (1 November 2026)
 

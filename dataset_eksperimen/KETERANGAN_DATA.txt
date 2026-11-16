@@ -419,4 +419,4 @@ data_evaluasi/gambar/README_GAMBAR.md       desain dataset foto
 data_evaluasi/gambar_id/README_GAMBAR_ID.md foto Indonesia
 data_evaluasi/pilot_foto_pvt/LAPORAN_PILOT.md  pilot foto Berita Resmi PVT dan uji 40 foto
 data_evaluasi/hasil_eksperimen/             hasil mentah semua run (UI dan harness), RUNLOG
-docs/HASIL_SEMENTARA_EKSPERIMEN.md          ringkasan skor
+docs/SKOR METRIKS EVALUASI.md               ringkasan skor (semua metrik)

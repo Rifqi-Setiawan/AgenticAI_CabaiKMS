@@ -1,6 +1,6 @@
 # Rancangan: skema kanonik dinamis (fase 2)
 
-1 November 2026. Status: **tahap 1 sampai 3 diimplementasikan** (commit `b7b38e3`, `a5ebdb9`, `060b29f`; saklar `KMS_DYNAMIC_SCHEMA` mati bawaan); tahap 4 (eksperimen F2) berjalan, protokolnya di `SKENARIO_EKSPERIMEN.md` bagian 14. Menggantikan batasan fase 1 (katalog hanya di lapisan dokumen KMS). Dasar: pembacaan `canonical.py`, `indexing.py`, `output_builder.py`, `pipeline_runner.py`, `attribute_policy.py` pada commit `27e68bc`.
+1 November 2026. Status: **tahap 1 sampai 3 diimplementasikan** (commit `b7b38e3`, `a5ebdb9`, `060b29f`; saklar `KMS_DYNAMIC_SCHEMA` mati bawaan); tahap 4 (uji kelayakan F2) selesai, hasilnya di `SKOR METRIKS EVALUASI.md` bagian 6.10. Menggantikan batasan fase 1 (katalog hanya di lapisan dokumen KMS). Dasar: pembacaan `canonical.py`, `indexing.py`, `output_builder.py`, `pipeline_runner.py`, `attribute_policy.py` pada commit `27e68bc`.
 
 ## 1. Tujuan (dari peneliti)
 
