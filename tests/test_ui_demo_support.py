@@ -103,5 +103,5 @@ def test_readiness_shows_role_specific_ninerouter_models():
         },
         drive_requested=True,
     )
-    assert "ag/gemini-3.8-flash-medium" in readiness["Text provider"]
-    assert "ag/gemini-3.8-flash-high" in readiness["Vision"]
+    assert "gemini-3.8-flash" in readiness["Text provider"]
+    assert "gemini-3.8-flash" in readiness["Vision"]

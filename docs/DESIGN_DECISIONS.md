@@ -1,7 +1,7 @@
 # Design Decisions — CABAI-KMS Akuisisi
 
 > Keputusan desain tidak berarti semua fitur sudah selesai diimplementasikan.
-> Status kode per 23 September 2026 ada di [PROJECT_GUIDE.md](PROJECT_GUIDE.md).
+> Status kode terbaru ada di [PROJECT_GUIDE.md](PROJECT_GUIDE.md). Bila dua keputusan bertentangan, keputusan dengan nomor D lebih besar yang berlaku (mis. D28 menggantikan model dan gateway yang disebut di keputusan sebelumnya).
 
 Status legend: **[FINAL]** decided by the user, not up for debate.
 **[PROPOSED]** my inference from profiling, needs a yes/no.
@@ -451,4 +451,11 @@ mapping problems that sit above "which variant is this":
 - **Keputusan:** data kita dijalankan di Valentine (ICDE 2021) dan Magneto (PVLDB 2025, kode resmi), dengan target template kanonik tanpa alias, gold dan metrik yang sama, ambang dipilih di pengembangan. Magneto juga diuji di benchmark GDC miliknya untuk memastikan setup benar. Paket pembanding dipasang di venv terpisah `.venv-banding` (tidak di-commit); `.venv-kms` tidak berubah.
 - **Hasil** (`data_evaluasi/hasil_eksperimen/banding_skema_2026-11-14/LAPORAN_D27.md`): Magneto LLM (bge-m3 + Gemini 3.8 Flash) F1 0,957, selisih CABAI-KMS +0,043 [+0,013; +0,083]; Valentine terbaik 0,661; Magneto tanpa LLM 0,423-0,481. Reproduksi GDC: Recall@GT 0,371 (makalah 0,344), MRR 0,707 (makalah 0,591).
 - **Catatan:** varian LLM Magneto lewat gateway Octa dari PC (9router antigravity 403); 1 run.
+
+## (aa) D28: Satu model Gemini 3.8 Flash lewat gateway Octa (15 Nov 2026)
+
+- **Konteks:** akun antigravity di 9router (rute `ag/gemini-3.8-flash-medium` untuk teks dan `ag/gemini-3.8-flash-high` untuk visi) menolak semua permintaan (403) sejak 14 Nov 2026 dan tidak akan dipakai lagi.
+- **Keputusan:** teks dan visi memakai satu model, `gemini-3.8-flash`, lewat gateway OpenAI-compatible Octa Telkomsel (`https://octa.telkomsel.com/v1`). Nama variabel `NINEROUTER_*` dipertahankan untuk kompatibilitas; telemetri mencatat host gateway (`provider_route`), bukan label antigravity. Octa hanya bisa diakses dari IP Indonesia, sehingga sistem dan eksperimen yang memanggil LLM dijalankan dari PC (`scripts/jalankan_lokal_octa.sh`; API key dari berkas env lokal, tidak di-commit). VPS tetap untuk penyimpanan hasil, skor, dan pembanding tanpa LLM.
+- **Verifikasi:** preflight `scripts/ninerouter_preflight.py` dari PC lulus 5/5 (endpoint, model teks, model visi, keluaran terstruktur teks, multimodal). `tests/test_ninerouter_live.py` gagal bila dijalankan di VPS karena geoblok.
+- **Akibat:** hasil D20-D27 tercatat dengan model saat eksperimen (`ag/gemini-3.8-flash-medium` / `-high` lewat 9router). Run setelah D28 memakai `gemini-3.8-flash`; tingkat penalaran (reasoning effort) di Octa tidak diatur eksplisit.
 

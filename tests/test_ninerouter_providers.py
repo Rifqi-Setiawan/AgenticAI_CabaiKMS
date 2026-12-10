@@ -58,9 +58,10 @@ def test_live_image_fixture_is_a_safe_64px_png():
     assert struct.unpack(">II", raw[16:24]) == (64, 64)
 
 
-def test_configuration_uses_windows_loopback_and_role_specific_models(ninerouter_env):
+def test_configuration_uses_octa_gateway_and_one_gemini_model(ninerouter_env):
     config = NinerouterConfig.from_env()
-    assert config.base_url == "http://127.0.0.1:20128/v1"
+    assert config.base_url == "https://octa.telkomsel.com/v1"
+    assert NINEROUTER_REQUIRED_TEXT_MODEL == NINEROUTER_REQUIRED_VISION_MODEL == "gemini-3.8-flash"
     assert config.text_model == NINEROUTER_REQUIRED_TEXT_MODEL
     assert config.vision_model == NINEROUTER_REQUIRED_VISION_MODEL
 
@@ -116,8 +117,8 @@ def test_alternative_text_model_is_rejected(monkeypatch, ninerouter_env):
     assert NINEROUTER_REQUIRED_TEXT_MODEL in str(exc_info.value)
 
 
-def test_non_high_vision_model_is_rejected(monkeypatch, ninerouter_env):
-    monkeypatch.setenv("NINEROUTER_VISION_MODEL", NINEROUTER_REQUIRED_TEXT_MODEL)
+def test_old_antigravity_vision_model_is_rejected(monkeypatch, ninerouter_env):
+    monkeypatch.setenv("NINEROUTER_VISION_MODEL", "ag/gemini-3.8-flash-high")
     with pytest.raises(Exception) as exc_info:
         NinerouterConfig.from_env(require_role="vision")
     assert NINEROUTER_REQUIRED_VISION_MODEL in str(exc_info.value)

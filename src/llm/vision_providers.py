@@ -38,6 +38,7 @@ from src.llm.openai_compatible import (
     NINEROUTER_REQUIRED_VISION_MODEL,
     NinerouterConfig,
     effective_vision_model,
+    gateway_route,
     eval_vision_base_url,
     ninerouter_instructor_client,
     provider_mode,
@@ -134,7 +135,7 @@ def call_ninerouter_vision(
     model_id = effective_vision_model()
     base_record = {
         "gateway": "9router",
-        "provider_route": "eval_custom" if eval_vision_base_url() else ("antigravity" if model_id == NINEROUTER_REQUIRED_VISION_MODEL else model_id.split("/")[0]),
+        "provider_route": "eval_custom" if eval_vision_base_url() else (gateway_route() if model_id == NINEROUTER_REQUIRED_VISION_MODEL else model_id.split("/")[0]),
         "requested_model": model_id,
         "model_id": model_id,
         "role": "vision",

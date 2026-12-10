@@ -9,9 +9,12 @@ from urllib.parse import urlparse
 
 from src.reliability.provider_failures import ProviderCallError, ProviderFailureKind
 
-NINEROUTER_DEFAULT_BASE_URL = "http://127.0.0.1:20128/v1"
-NINEROUTER_REQUIRED_TEXT_MODEL = "ag/gemini-3.8-flash-medium"
-NINEROUTER_REQUIRED_VISION_MODEL = "ag/gemini-3.8-flash-high"
+# D28 (15 Nov 2026): akun antigravity di 9router tidak lagi tersedia. Teks dan visi memakai satu model,
+# gemini-3.8-flash, lewat gateway OpenAI-compatible Octa Telkomsel. Nama variabel NINEROUTER_* dipertahankan
+# untuk kompatibilitas; isinya sekarang gateway apa pun yang OpenAI-compatible.
+NINEROUTER_DEFAULT_BASE_URL = "https://octa.telkomsel.com/v1"
+NINEROUTER_REQUIRED_TEXT_MODEL = "gemini-3.8-flash"
+NINEROUTER_REQUIRED_VISION_MODEL = "gemini-3.8-flash"
 NINEROUTER_DEFAULT_TIMEOUT_SECONDS = 60.0
 # Evaluation only: compare other vision models on the same harness (D26). Production never sets it.
 EVAL_VISION_MODEL_VARIABLE = "CABAI_KMS_EVAL_VISION_MODEL"
@@ -38,6 +41,12 @@ def eval_vision_model_override(environ: Mapping[str, str] | None = None) -> str:
     """Return the evaluation-only vision model override, or an empty string."""
     source = os.environ if environ is None else environ
     return source.get(EVAL_VISION_MODEL_VARIABLE, "").strip()
+
+
+def gateway_route(environ: Mapping[str, str] | None = None) -> str:
+    """Host gateway yang dipakai (untuk telemetri), mis. octa.telkomsel.com."""
+    source = os.environ if environ is None else environ
+    return urlparse(source.get("NINEROUTER_BASE_URL", NINEROUTER_DEFAULT_BASE_URL).strip()).hostname or "unknown"
 
 
 def eval_vision_base_url(environ: Mapping[str, str] | None = None) -> str:

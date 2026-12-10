@@ -73,7 +73,7 @@ def runtime_readiness(environ: Mapping[str, str] | None = None, *, drive_request
     vision = "enabled for this run" if drive_requested else "skipped until a Drive folder is provided"
     if vision_mode == "9router":
         vision += (
-            f"; 9Router model={NINEROUTER_REQUIRED_VISION_MODEL}; "
+            f"; gateway model={NINEROUTER_REQUIRED_VISION_MODEL}; "
             "single-voter mode (secondary consensus disabled)"
         )
     else:

@@ -19,6 +19,7 @@ from src.reliability.provider_failures import (
 )
 from src.llm.openai_compatible import (
     NINEROUTER_REQUIRED_TEXT_MODEL,
+    gateway_route,
     NinerouterConfig,
     ninerouter_instructor_client,
     provider_mode,
@@ -115,7 +116,7 @@ def call_ninerouter_text(
     attempt = 1
     base_record = {
         "gateway": "9router",
-        "provider_route": "antigravity",
+        "provider_route": gateway_route(),
         "requested_model": NINEROUTER_REQUIRED_TEXT_MODEL,
         "model_id": NINEROUTER_REQUIRED_TEXT_MODEL,
         "role": "text",

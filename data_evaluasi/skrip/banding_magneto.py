@@ -80,7 +80,7 @@ def main():
     data = json.loads((d / "sumber.json").read_text(encoding="utf-8"))
     target = json.loads((d / "target.json").read_text(encoding="utf-8"))
     tdf, tkey = bv.target_frame(target, alias=False)
-    llm = {"llm_model": "openai/" + os.environ.get("NINEROUTER_TEXT_MODEL", "ag/gemini-3.8-flash-medium"),
+    llm = {"llm_model": "openai/" + os.environ.get("NINEROUTER_TEXT_MODEL", "gemini-3.8-flash"),
            "llm_model_kwargs": {"api_base": os.environ.get("NINEROUTER_BASE_URL", ""),
                                 "api_key": os.environ.get("NINEROUTER_API_KEY", "")}}
     hasil, per_butir = [], []
