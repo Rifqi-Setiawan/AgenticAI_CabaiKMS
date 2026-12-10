@@ -14,7 +14,7 @@ Dokumentasi diperbarui **10 Desember 2026** dan menggambarkan kondisi terbaru: i
 - Klasifikasi foto berjalan dua tahap (D24): model visi hanya menerima citra, daftar varietas run, dan deskripsi morfologi; nama berkas dicocokkan ke registri oleh kode lalu dibandingkan di tahap fusi.
 - Kontrol gambar dibatasi 1–20 (default 5). Ringkasan run, selective acceptance, review, hasil vision, unduhan, serta status tahap disajikan tanpa membuat jalur eksekusi selain LangGraph.
 - Identitas tanaman dan penulisan dokumen KMS difokuskan pada level varietas/kultivar terdaftar (D19, D20), mencegah peleburan varietas berbeda ke dalam satu dokumen jenis.
-- Suite pengujian otomatis mencakup 1.314 automated tests mencakup unit, kontrak Pydantic, regresi matriks penimpaan, integrasi PostgreSQL KMS, dan evaluasi pengenalan visi.
+- Suite pengujian otomatis berisi 1.342 tes, mencakup unit, kontrak Pydantic, regresi matriks penimpaan, integrasi PostgreSQL KMS, dan evaluasi pengenalan visi.
 
 ## Mulai menjalankan
 
