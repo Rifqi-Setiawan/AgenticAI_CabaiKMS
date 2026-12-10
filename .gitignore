@@ -52,3 +52,6 @@ data/review/kms_runs/
 
 # Arsip data yang dikeluarkan karena bukan level varietas (D19); hanya disimpan lokal
 _dikeluarkan_bukan_varietas/
+
+# venv pembanding Valentine/Magneto (D27)
+.venv-banding/

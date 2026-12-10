@@ -1,0 +1,1585 @@
+{
+ "per_workbook": {
+  "R02": {
+   "m1": {
+    "kandidat": 34,
+    "NEW_ROW": 25,
+    "NOT_CHARACTERISTIC": 9
+   },
+   "f1_beku": {
+    "n_target": 18,
+    "n_tanpa_target": 31,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_template": {
+    "n_target": 18,
+    "n_tanpa_target": 31,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_ketat": {
+    "n_target": 18,
+    "n_tanpa_target": 31,
+    "precision": 0.43902439024390244,
+    "recall": 1.0,
+    "f1": 0.6101694915254238,
+    "recall_atribut_baru": 0.25806451612903225
+   },
+   "n_atribut": 53
+  },
+  "N07": {
+   "m1": {
+    "kandidat": 15,
+    "NEW_ROW": 7,
+    "NOT_CHARACTERISTIC": 8
+   },
+   "f1_beku": {
+    "n_target": 20,
+    "n_tanpa_target": 44,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_template": {
+    "n_target": 20,
+    "n_tanpa_target": 44,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_ketat": {
+    "n_target": 20,
+    "n_tanpa_target": 44,
+    "precision": 0.35714285714285715,
+    "recall": 1.0,
+    "f1": 0.5263157894736842,
+    "recall_atribut_baru": 0.18181818181818182
+   },
+   "n_atribut": 69
+  },
+  "N08": {
+   "m1": {
+    "kandidat": 7,
+    "MERGED_baris_baru": 1,
+    "NEW_ROW": 5,
+    "NOT_CHARACTERISTIC": 1
+   },
+   "f1_beku": {
+    "n_target": 9,
+    "n_tanpa_target": 11,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_template": {
+    "n_target": 9,
+    "n_tanpa_target": 11,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_ketat": {
+    "n_target": 9,
+    "n_tanpa_target": 11,
+    "precision": 0.47368421052631576,
+    "recall": 1.0,
+    "f1": 0.6428571428571429,
+    "recall_atribut_baru": 0.09090909090909091
+   },
+   "n_atribut": 22
+  },
+  "N09": {
+   "m1": {
+    "kandidat": 8,
+    "NOT_CHARACTERISTIC": 8
+   },
+   "f1_beku": {
+    "n_target": 24,
+    "n_tanpa_target": 48,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_template": {
+    "n_target": 24,
+    "n_tanpa_target": 48,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_ketat": {
+    "n_target": 24,
+    "n_tanpa_target": 48,
+    "precision": 0.375,
+    "recall": 1.0,
+    "f1": 0.5454545454545454,
+    "recall_atribut_baru": 0.16666666666666666
+   },
+   "n_atribut": 80
+  },
+  "P01": {
+   "m1": {
+    "kandidat": 69,
+    "NEW_ROW": 35,
+    "FAILED": 12,
+    "MERGED_template": 4,
+    "MERGED_baris_baru": 11,
+    "NOT_CHARACTERISTIC": 7
+   },
+   "f1_beku": {
+    "n_target": 58,
+    "n_tanpa_target": 159,
+    "precision": 1.0,
+    "recall": 0.8620689655172413,
+    "f1": 0.9259259259259259,
+    "recall_atribut_baru": 1.0
+   },
+   "f1_adaptif_template": {
+    "n_target": 58,
+    "n_tanpa_target": 159,
+    "precision": 0.9795918367346939,
+    "recall": 0.8275862068965517,
+    "f1": 0.897196261682243,
+    "recall_atribut_baru": 0.9937106918238994
+   },
+   "f1_adaptif_ketat": {
+    "n_target": 58,
+    "n_tanpa_target": 159,
+    "precision": 0.24120603015075376,
+    "recall": 0.8275862068965517,
+    "f1": 0.37354085603112835,
+    "recall_atribut_baru": 0.0880503144654088
+   },
+   "n_atribut": 233
+  }
+ },
+ "merges": [
+  {
+   "ds": "N08",
+   "atribut": "Leaf size as recorded",
+   "ke": "ukuran_daun",
+   "tipe": "baris_baru",
+   "gold": "AMBIGUOUS",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Kelopak",
+   "ke": "kedudukan_kelopak_bunga",
+   "tipe": "template",
+   "gold": "AMBIGUOUS",
+   "gold_key": "",
+   "nilai": "ambigu/komposit"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Orientasi tanaman",
+   "ke": "habitus",
+   "tipe": "template",
+   "gold": "ONE_TO_ONE",
+   "gold_key": "habitus",
+   "nilai": "benar"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Pewarnaan antosianin pada buku",
+   "ke": "intensitas_pewarnaan_antosianin_buku",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Gelombang tepi daun",
+   "ke": "undulasi_tepi_daun",
+   "tipe": "baris_baru",
+   "gold": "ONE_TO_ONE",
+   "gold_key": "tepi_daun",
+   "nilai": "salah: seharusnya baris template tepi_daun"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna filamen",
+   "ke": "warna_tangkai_sari",
+   "tipe": "template",
+   "gold": "ONE_TO_ONE",
+   "gold_key": "warna_tangkai_sari",
+   "nilai": "benar"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Panjang tangkai buah (cm)",
+   "ke": "panjang_tangkai_buah_masak",
+   "tipe": "template",
+   "gold": "AMBIGUOUS",
+   "gold_key": "",
+   "nilai": "ambigu/komposit"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bunga: Pewarnaan antosianin pada Filamen",
+   "ke": "pewarnaan_antosianin_filamen",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Penampang melintang buah",
+   "ke": "bentuk_penampang_melintang_buah",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Sinuasi perikarp pada bagian basal",
+   "ke": "sinuasi_perikarp_bagian_basal",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Pangkal buah",
+   "ke": "bentuk_pangkal_buah",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Sinuasi pada perikap bagian basal",
+   "ke": "sinuasi_perikarp_bagian_basal",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ketebalan tangkai buah (cm)",
+   "ke": "diameter_tangkai_buah",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Sinuasi (kerutan) pangkal buah",
+   "ke": "sinuasi_perikarp_bagian_basal",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Jumlah lokul/rongga buah",
+   "ke": "jumlah_lokul",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ketebalan tangkai buah (mm)",
+   "ke": "diameter_tangkai_buah",
+   "tipe": "baris_baru",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "nilai": "perlu penilaian manusia"
+  }
+ ],
+ "new_row_on_target": [
+  {
+   "ds": "P01",
+   "atribut": "Bulu pada buku",
+   "baris_baru": "bulu_pada_buku_batang",
+   "gold_key": "batang"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Undulasi tepi daun",
+   "baris_baru": "undulasi_tepi_daun",
+   "gold_key": "tepi_daun"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Lepuhan daun",
+   "baris_baru": "lepuhan_daun",
+   "gold_key": "tekstur_daun"
+  }
+ ],
+ "template_writes_wrong": [
+  {
+   "ds": "P01",
+   "atribut": "Tekstur permukaan",
+   "ke": "tekstur_daun",
+   "gold": "NO_MATCH",
+   "gold_key": "",
+   "jalur": "matcher"
+  }
+ ],
+ "reuse": [
+  {
+   "ds": "N07",
+   "atribut": "kepala putik",
+   "ke": "warna_kepala_putik",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "benang sari",
+   "ke": "warna_benang_sari",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Tebal kulit buah",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Berat per buah",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Tinggi dikotomus",
+   "ke": "panjang_dikotomus",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Bentuk batang",
+   "ke": "bentuk_penampang_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Umur berbunga",
+   "ke": "umur_mulai_berbunga",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Umur panen",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Bobot per buah",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Umur daya simpan",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Produktivitas (Potensi hasil)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Daya simpan buah pada suhu 24-27°C",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Daya simpan buah pada suhu 25-31°C",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Bobot buah pertanaman",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Berat 1000 biji",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Warna benangsari",
+   "ke": "warna_benang_sari",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Populasi Tanaman per hektar",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Bentuk penampang batang",
+   "ke": "bentuk_penampang_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Diameter batang",
+   "ke": "diameter_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Warna batang",
+   "ke": "warna_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Umur mulai berbunga",
+   "ke": "umur_mulai_berbunga",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Umur mulai panen",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Rasa buah",
+   "ke": "rasa_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Bentuk biji",
+   "ke": "bentuk_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Jumlah buah per tanaman",
+   "ke": "jumlah_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Berat buah per tanaman",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Ketahanan terhadap penyakit",
+   "ke": "ketahanan_terhadap_penyakit",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Hasil buah per hektar",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Populasi per hektar",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Kebutuhan benih per hektar",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Warna kepala putik",
+   "ke": "warna_kepala_putik",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Diameter buah",
+   "ke": "diameter_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N07",
+   "atribut": "Tebal daging buah",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N08",
+   "atribut": "Crown diameter",
+   "ke": "lebar_tajuk",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N08",
+   "atribut": "Intermediate fruit colour",
+   "ke": "warna_buah_intermediat",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N08",
+   "atribut": "Fruit diameter",
+   "ke": "diameter_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N08",
+   "atribut": "Stem diameter",
+   "ke": "diameter_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N08",
+   "atribut": "Pericarp thickness",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N08",
+   "atribut": "Mature fruit weight",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Berat per buah",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Benang sari",
+   "ke": "warna_benang_sari",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Tebal kulit buah (cm)",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Kepala Putik",
+   "ke": "warna_kepala_putik",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Daya simpan buah pada suhu 25 - 27 oC",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Daya simpan buah pada suhu 27-31 oC",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Tebal kulit buah",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Daya simpan buah pada suhu 24-27 oC",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Ukuran buah Diameter",
+   "ke": "diameter_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Daya simpan buah pada suhu (25-30 oC)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Umur mulai berbunga (hari)",
+   "ke": "umur_mulai_berbunga",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Daya simpan buah pada suhu kamar (24-27 oC)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Kebutuhan benih per hektar (g)",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Daya simpan buah pada suhu (25-27 oC)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Profil potongan melintang",
+   "ke": "profil_penampang_melintang_daun",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Berat 1000 biji",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Populasi Tanaman per ha",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Diameter batang (cm)",
+   "ke": "diameter_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Umur mulai panen (hari)",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Bentuk penampang batang",
+   "ke": "bentuk_penampang_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Diameter batang",
+   "ke": "diameter_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Warna batang",
+   "ke": "warna_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Ukuran daun",
+   "ke": "ukuran_daun",
+   "gold": "COMPOSITE"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Warna kepala putik",
+   "ke": "warna_kepala_putik",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Warna benang sari",
+   "ke": "warna_benang_sari",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Umur mulai berbunga",
+   "ke": "umur_mulai_berbunga",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Umur mulai panen",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Ukuran buah",
+   "ke": "ukuran_buah",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Rasa buah",
+   "ke": "rasa_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Bentuk biji",
+   "ke": "bentuk_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Berat 1.000 biji",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Jumlah buah per tanaman",
+   "ke": "jumlah_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Berat buah per tanaman",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Ketahanan terhadap hama",
+   "ke": "ketahanan_terhadap_hama",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Ketahanan terhadap penyakit",
+   "ke": "ketahanan_terhadap_penyakit",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Hasil buah per hektar",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Populasi per hektar",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Kebutuhan benih per hektar",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Kebutuhan benih per ha",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Hasil buah per hektar (ton)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Populasi per hektar (tanaman)",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Panjang dikotomus",
+   "ke": "panjang_dikotomus",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Panjang ruas batang",
+   "ke": "panjang_ruas_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Orientasi pedunkulus",
+   "ke": "orientasi_pedunkulus",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "N09",
+   "atribut": "Diameter buah",
+   "ke": "diameter_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bobot per buah besar",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Tebal buah (cm)",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Lebar buah (cm)",
+   "ke": "diameter_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Diameter buah lebar",
+   "ke": "diameter_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Antosian pada percabangan/buku 1",
+   "ke": "intensitas_pewarnaan_antosianin_buku",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Antosianin pada buku",
+   "ke": "intensitas_pewarnaan_antosianin_buku",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Pemendekan ruas",
+   "ke": "pemendekan_ruas_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Panjang ruas (cm)",
+   "ke": "panjang_ruas_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Orientasi pedunkel bunga",
+   "ke": "orientasi_pedunkulus",
+   "gold": "ONE_TO_ONE"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Pemunculan stigma bunga",
+   "ke": "posisi_kepala_putik_terhadap_kepala_sari",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Tinggi dikotomus (cm)",
+   "ke": "panjang_dikotomus",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Umur panen (HST)",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bobot per buah (g)",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Potensi hasil (ton/ha)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daging buah tebal",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Potensi hasil (Ton Ha-1)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat per buah (g)",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Tebal kulit buah",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat per buah",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Tebal kulit buah (cm)",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat per buah (gr)",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Keunggulan varietas (ton/ ha)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Tebal kulit buah (mm)",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Umur panen",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bentuk batang",
+   "ke": "bentuk_penampang_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Posisi tangkai bunga",
+   "ke": "orientasi_pedunkulus",
+   "gold": "ONE_TO_ONE"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Antosian pada percabangan/buku",
+   "ke": "intensitas_pewarnaan_antosianin_buku",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna bunga: Benang Sari",
+   "ke": "warna_benang_sari",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Posisi putik",
+   "ke": "posisi_kepala_putik_terhadap_kepala_sari",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat per buah (gram)",
+   "ke": "bobot_buah_masak",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Lebar kanopi (cm)",
+   "ke": "lebar_tajuk",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Orientasi pedunkel",
+   "ke": "orientasi_pedunkulus",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Pemunculan stigma",
+   "ke": "posisi_kepala_putik_terhadap_kepala_sari",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah pada suhu 27-30°C (hari)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Panjang batang (cm)",
+   "ke": "panjang_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Umur berbunga (HST)",
+   "ke": "umur_mulai_berbunga",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna buah intermediet",
+   "ke": "warna_buah_intermediat",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Diameter buah (cm)",
+   "ke": "diameter_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Jumlah buah per tanaman (buah)",
+   "ke": "jumlah_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bobot buah per tanaman (g)",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah pada suhu ruang (HSP)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Populasi tanaman per hektar",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Jumlah buah per tanaman(buah)",
+   "ke": "jumlah_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Tebal daging buah (cm)",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ukuran daun (cm)",
+   "ke": "ukuran_daun",
+   "gold": "COMPOSITE"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Umur mulai berbunga (hst)",
+   "ke": "umur_mulai_berbunga",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ukuran buah (cm)",
+   "ke": "ukuran_buah",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat 1000 biji (g)",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat buah per tanaman (kg)",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah pada suhu 27-30 oC (hsp)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna benangsari",
+   "ke": "warna_benang_sari",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah pada suhu 25-31°C",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah 25 - 27°C (HSP)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat buah per tanaman (g)",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat buah pertanaman",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah pada suhu (25 – 30 °C)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Intensitas antosianin buku",
+   "ke": "intensitas_pewarnaan_antosianin_buku",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Produktivitas (Ton/Ha)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna bunga: Kepala Putik",
+   "ke": "warna_kepala_putik",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat buah per tanaman (gram)",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah pada suhu 25 - 27°C (HSP)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna buah antara",
+   "ke": "warna_buah_intermediat",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ketebalan daging (mm)",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Jumlah buah/tanaman",
+   "ke": "jumlah_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat buah / tanaman (kg)",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Hasil buah/ha (ton)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Populasi tanaman/Ha",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah (suhu 25 - 27°C)",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Daya simpan buah pada suhu 25 - 27°C",
+   "ke": "daya_simpan_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Diameter batang (cm)",
+   "ke": "diameter_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ketebalan daging buah",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Tebal daging buah (mm)",
+   "ke": "tebal_daging_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Hasil buah per hektar (ton/ha)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Kebutuhan benih per hektar (gr)",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Hasil buah per hektar (Ton Ha-1)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat 1,000 biji (gram)",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Populasi per hektar (tanaman/Ha)",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat buah per tanaman (gr)",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Populasi/Ha",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Intensitas pewarnaan antosianin pada buku",
+   "ke": "intensitas_pewarnaan_antosianin_buku",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Profil potongan melintang daun",
+   "ke": "profil_penampang_melintang_daun",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna buah intermediate",
+   "ke": "warna_buah_intermediat",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Diameter batang (mm)",
+   "ke": "diameter_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna batang",
+   "ke": "warna_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bentuk penampang batang",
+   "ke": "bentuk_penampang_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna kepala putik",
+   "ke": "warna_kepala_putik",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Rasa buah",
+   "ke": "rasa_buah",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bentuk biji",
+   "ke": "bentuk_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Bobot biji 1000 butir (g)",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Warna benang sari",
+   "ke": "warna_benang_sari",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Umur mulai panen (hst)",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ketahanan terhadap penyakit",
+   "ke": "ketahanan_terhadap_penyakit",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Populasi per hektar (tanaman)",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Kebutuhan benih per hektar (g)",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Diameter batang",
+   "ke": "diameter_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ukuran daun",
+   "ke": "ukuran_daun",
+   "gold": "COMPOSITE"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Umur mulai berbunga",
+   "ke": "umur_mulai_berbunga",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Umur mulai panen",
+   "ke": "umur_mulai_panen",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ukuran buah",
+   "ke": "ukuran_buah",
+   "gold": "AMBIGUOUS"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat 1.000 biji",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Jumlah buah per tanaman",
+   "ke": "jumlah_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat buah per tanaman",
+   "ke": "bobot_buah_per_tanaman",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Hasil buah per hektar",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Populasi per hektar",
+   "ke": "populasi_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Kebutuhan benih per hektar",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat 1.000 biji (gr)",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Ketahanan terhadap hama",
+   "ke": "ketahanan_terhadap_hama",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Hasil buah per hektar (ton)",
+   "ke": "hasil_buah_per_hektar",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Berat 1.000 biji (g)",
+   "ke": "bobot_1000_biji",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Lebar tajuk (cm)",
+   "ke": "lebar_tajuk",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Pemendekan ruas-internode",
+   "ke": "pemendekan_ruas_batang",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Posisi stigma terhadap anther",
+   "ke": "posisi_kepala_putik_terhadap_kepala_sari",
+   "gold": "NO_MATCH"
+  },
+  {
+   "ds": "P01",
+   "atribut": "Kebutuhan benih per hektar (gram/Ha)",
+   "ke": "kebutuhan_benih_per_hektar",
+   "gold": "NO_MATCH"
+  }
+ ],
+ "p01_misses": [
+  {
+   "atribut": "Orientasi",
+   "gold_key": "habitus",
+   "beku": "NULL",
+   "adaptif": "NULL",
+   "akuisisi": "FAILED"
+  },
+  {
+   "atribut": "Orientasi tanaman",
+   "gold_key": "habitus",
+   "beku": "NULL",
+   "adaptif": "habitus",
+   "akuisisi": "MERGED_TO:habitus"
+  },
+  {
+   "atribut": "Gelombang tepi daun",
+   "gold_key": "tepi_daun",
+   "beku": "NULL",
+   "adaptif": "undulasi_tepi_daun",
+   "akuisisi": "MERGED_TO:undulasi_tepi_daun"
+  },
+  {
+   "atribut": "Undulasi (gelombang) tepi daun",
+   "gold_key": "tepi_daun",
+   "beku": "NULL",
+   "adaptif": "NULL",
+   "akuisisi": "FAILED"
+  },
+  {
+   "atribut": "Undulasi pada tepi daun",
+   "gold_key": "tepi_daun",
+   "beku": "NULL",
+   "adaptif": "NULL",
+   "akuisisi": "FAILED"
+  },
+  {
+   "atribut": "Bulu pada buku",
+   "gold_key": "batang",
+   "beku": "NULL",
+   "adaptif": "bulu_pada_buku_batang",
+   "akuisisi": "NEW_ROW"
+  },
+  {
+   "atribut": "Undulasi tepi daun",
+   "gold_key": "tepi_daun",
+   "beku": "NULL",
+   "adaptif": "undulasi_tepi_daun",
+   "akuisisi": "NEW_ROW"
+  },
+  {
+   "atribut": "Lepuhan daun",
+   "gold_key": "tekstur_daun",
+   "beku": "NULL",
+   "adaptif": "lepuhan_daun",
+   "akuisisi": "NEW_ROW"
+  }
+ ]
+}

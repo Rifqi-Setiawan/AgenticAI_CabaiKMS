@@ -2,7 +2,7 @@
 
 Prototipe penelitian **Adaptive Knowledge Acquisition berbasis Agentic AI** untuk mengubah spreadsheet karakterisasi cabai dan foto tanaman dari Google Drive menjadi workbook Excel berstruktur kanonik.
 
-Dokumentasi diperbarui **November 2026**, berdasarkan implementasi di repositori: mencakup penegasan identitas tanaman level varietas/kultivar (D19 & D20), katalog atribut persisten & skema kanonik dinamis (D14–D17), eliminasi silent mock visi (D18), serta rangkaian 1.314 automated tests.
+Dokumentasi diperbarui **10 Desember 2026** dan menggambarkan kondisi terbaru: identitas tanaman level varietas/kultivar (D19, D20), embedding `BAAI/bge-m3` (D22), klasifikasi foto buta nama berkas (D24), dan gateway Octa dengan model `gemini-3.8-flash` (D28). Hasil evaluasi terbaru ada di [SKOR METRIKS EVALUASI](docs/SKOR%20METRIKS%20EVALUASI.md).
 
 ## Kondisi proyek saat ini
 
@@ -11,6 +11,7 @@ Dokumentasi diperbarui **November 2026**, berdasarkan implementasi di repositori
 - LangGraph adalah koordinator runtime nyata: ingestion deterministik, schema matching/tabular, routing Drive, vision, lalu finalization. Checkpoint SQLite memakai `run_id` sebagai thread ID.
 - Halaman **Hasil** menyediakan review untuk run aktif: approve usulan non-NULL, revise ke `canonical_key` aktif, atau `NO_MATCH`. Setelah seluruh item selesai, koreksi diterapkan deterministik dari output asli tanpa mengulang retrieval, LLM/reranker, verifier, atau vision; unduhan asli tetap tersedia dan event JSONL tetap append-only.
 - UI hanya menerima `.xlsx`, menjalankan preflight lokal, dan menyediakan pilihan worksheet untuk workbook multi-sheet.
+- Klasifikasi foto berjalan dua tahap (D24): model visi hanya menerima citra, daftar varietas run, dan deskripsi morfologi; nama berkas dicocokkan ke registri oleh kode lalu dibandingkan di tahap fusi.
 - Kontrol gambar dibatasi 1–20 (default 5). Ringkasan run, selective acceptance, review, hasil vision, unduhan, serta status tahap disajikan tanpa membuat jalur eksekusi selain LangGraph.
 - Identitas tanaman dan penulisan dokumen KMS difokuskan pada level varietas/kultivar terdaftar (D19, D20), mencegah peleburan varietas berbeda ke dalam satu dokumen jenis.
 - Suite pengujian otomatis mencakup 1.314 automated tests mencakup unit, kontrak Pydantic, regresi matriks penimpaan, integrasi PostgreSQL KMS, dan evaluasi pengenalan visi.
@@ -26,24 +27,24 @@ if (-not (Test-Path -LiteralPath .env)) { Copy-Item -LiteralPath .env.example -D
 .\.venv\Scripts\python.exe -m streamlit run src/ui/app.py
 ```
 
-## Provider 9Router (default)
+## Provider LLM: gateway Octa (default, D28)
 
-CABAI-KMS terhubung ke endpoint OpenAI-compatible 9Router. Endpoint dapat berupa instance lokal (`http://127.0.0.1:20128/v1`) atau VPS ber-HTTPS (`https://domain-9router.example/v1`). Salin `.env.example` menjadi `.env` tanpa menimpa berkas yang sudah ada, lalu isi `NINEROUTER_BASE_URL` dan `NINEROUTER_API_KEY`; `.env` sudah diabaikan Git dan key tidak boleh di-commit.
+CABAI-KMS memanggil LLM lewat endpoint OpenAI-compatible. Gateway aktif adalah Octa Telkomsel (`https://octa.telkomsel.com/v1`), dan **satu model, `gemini-3.8-flash`, dipakai untuk teks dan visi**. Nama variabel `NINEROUTER_*` dan selector `9router` dipertahankan untuk kompatibilitas; isinya adalah gateway OpenAI-compatible apa pun. Octa hanya bisa diakses dari IP Indonesia, jadi run yang memanggil LLM dijalankan dari PC (`scripts/jalankan_lokal_octa.sh`, API key dibaca dari berkas env lokal yang tidak di-commit). VPS dipakai untuk penyimpanan hasil, skor, dan pembanding tanpa LLM.
 
-Agent teks memakai `ag/gemini-3.8-flash-medium`, sedangkan agent vision untuk klasifikasi memakai `ag/gemini-3.8-flash-high`. Akun Antigravity, kuota, refresh autentikasi, dan account fallback sepenuhnya dikelola 9Router. CABAI-KMS melakukan satu panggilan vision tervalidasi: secondary consensus dinonaktifkan karena beberapa akun untuk model yang sama bukan consensus independen. Endpoint 9Router harus dapat dijangkau sebelum pipeline dimulai.
+Salin `.env.example` menjadi `.env` tanpa menimpa berkas yang sudah ada, lalu isi `NINEROUTER_API_KEY`; `.env` diabaikan Git dan key tidak boleh di-commit. Hasil eksperimen yang tercatat sebelum D28 (D20–D27) memakai model saat itu (`ag/gemini-3.8-flash-medium` untuk teks, `-high` untuk visi); model tercatat di `meta.json` tiap run.
 
 Model teks tidak dipanggil untuk semua kolom. Exact label/alias diselesaikan secara deterministik; hanya atribut unresolved yang melewati retrieval embedding dan reranker. Model vision hanya dipanggil bila folder Drive diberikan dan gambar ditemukan. Peta lengkap setiap flow, stack, logika, dan titik pemakaian model ada di [Tech Stack dan Alur Fitur](docs/TECH_STACK_AND_FLOWS.md).
 
 Periksa koneksi dan daftar model dari PowerShell tanpa menyimpan key ke skrip:
 
 ```powershell
-$env:NINEROUTER_API_KEY = Read-Host "Enter the 9Router API key"
+$env:NINEROUTER_API_KEY = Read-Host "Enter the gateway API key"
 Invoke-RestMethod `
-  -Uri "https://domain-9router.example/v1/models" `
+  -Uri "https://octa.telkomsel.com/v1/models" `
   -Headers @{ Authorization = "Bearer $env:NINEROUTER_API_KEY" }
 ```
 
-Untuk rollback eksplisit, set `CABAI_KMS_TEXT_PROVIDER=legacy` dan `CABAI_KMS_VISION_PROVIDER=legacy`. Mode tersebut mempertahankan Groq → Ollama untuk teks, Gemini untuk vision, dan voter kedua OpenRouter → Ollama bila dipanggil secara eksplisit. Tidak ada fallback dari mode 9Router ke provider legacy. Bila selector tidak diisi, kode memilih `9router`; `.env.example` juga menyatakannya eksplisit.
+Untuk rollback eksplisit, set `CABAI_KMS_TEXT_PROVIDER=legacy` dan `CABAI_KMS_VISION_PROVIDER=legacy`. Mode tersebut mempertahankan Groq → Ollama untuk teks, Gemini untuk vision, dan voter kedua OpenRouter → Ollama bila dipanggil secara eksplisit. Tidak ada fallback dari mode gateway ke provider legacy. Bila selector tidak diisi, kode memilih `9router`; `.env.example` juga menyatakannya eksplisit.
 
 Klasifikasi foto juga memerlukan kredensial service account Drive dan akses folder. Folder Drive boleh dikosongkan di UI untuk pemrosesan tabular saja.
 
@@ -57,7 +58,7 @@ Default maksimum yang terlihat aplikasi adalah tiga attempt untuk kegagalan tran
 satu attempt untuk kegagalan non-retryable, atau tiga pemanggilan verifier kontrak (satu awal +
 dua revisi) untuk output terstruktur yang invalid. Repair internal Instructor dan
 fallback Groq → Ollama hanya berlaku pada legacy mode. OpenAI SDK memakai `max_retries=0`
-untuk 9Router; repair Instructor tetap dibedakan dari retry transport aplikasi. Catatan normalisasi dan
+untuk gateway; repair Instructor tetap dibedakan dari retry transport aplikasi. Catatan normalisasi dan
 alasan vision tidak ditulis tersedia pada hasil/trace. Resume dari checkpoint setelah
 schema/tabular tidak mengulang pemanggilan schema-matching yang sudah selesai; replay
 human-review tetap merupakan alur deterministik terpisah.
@@ -70,7 +71,7 @@ human-review tetap merupakan alur deterministik terpisah.
 
 Perintah ini mengecualikan tes embedding dan koneksi fallback live; keberhasilannya bukan bukti API eksternal atau akurasi model sudah terverifikasi.
 
-Setelah `NINEROUTER_API_KEY` diisi dan 9Router aktif, jalankan preflight live yang memeriksa reachability, `/v1/models`, structured text, dan citra PNG minimal nyata:
+Setelah `NINEROUTER_API_KEY` diisi (dari jaringan Indonesia), jalankan preflight live yang memeriksa reachability, `/v1/models`, structured text, dan citra PNG minimal nyata:
 
 ```powershell
 .\.venv\Scripts\python.exe -B -m pytest -q -p no:cacheprovider -m ninerouter_live
@@ -130,6 +131,9 @@ KMS mengelola persistensi, proteksi kurasi manusia, dan integritas skema sebagai
 | [Runbook demo](docs/DEMO_RUNBOOK.md) | Checklist persiapan, alur demo langsung, dan fallback kegagalan |
 | [Penyiapan Google Drive](docs/DRIVE_SETUP.md) | Langkah service account dan akses folder |
 | [Keputusan desain](docs/DESIGN_DECISIONS.md) | Keputusan dan alasan; dibedakan dari implementasi yang sudah tersedia |
+| [Skor dan metrik evaluasi](docs/SKOR%20METRIKS%20EVALUASI.md) | Ringkasan semua hasil evaluasi terbaru (sesuai draf paper v28) |
+| [Panduan eksperimen](docs/PANDUAN_EKSPERIMEN_LENGKAP.md) | Data, gold, metrik, cara menjalankan dan menghitung ulang setiap eksperimen |
+| [Data evaluasi](data_evaluasi/README_DATA_EVALUASI.md) | Workbook input, gold anotasi, dan indeks hasil eksperimen |
 | [Profiling data](docs/PROFILING.md) | Catatan historis bentuk template dan contoh input |
 | [Konvensi kontribusi](CLAUDE.md) | Ringkasan aturan proyek untuk kontributor/asisten |
 
@@ -140,4 +144,4 @@ Jangan hapus template, sampel, label review, atau kredensial hanya karena tidak 
 Saklar lingkungan `KMS_DYNAMIC_SCHEMA=true` mengaktifkan akuisisi atribut: atribut sumber yang tidak menemukan padanan pada 60 baris kanonik template dinilai satu kali per run oleh model teks
 (karakter tanaman atau bukan, domain, label ringkas, kelompok sinonim, sama dengan baris yang ada atau tidak). Tiap kelompok sinonim menjadi paling banyak satu baris kanonik tambahan (`r_61` dan seterusnya, id mengikuti nomor urut tersimpan)
 melalui endpoint idempoten `POST /attributes/schema-rows`; label atau alias yang sudah dikenal tidak pernah dibuat ulang. Baris baru berstatus `provisional`, ikut ke keluaran Excel di bawah 60 baris template, dan dapat disetujui, digabung (menjadi alias), atau dibuang
-oleh kurator lewat panel di halaman KMS. Dengan saklar mati, keluaran sistem identik dengan versi tanpa fitur ini. Rancangan dan evaluasi: `docs/RANCANGAN_KANONIK_DINAMIS.md`; hasil uji kelayakan di `docs/SKOR METRIKS EVALUASI.md` bagian 6.10.
+oleh kurator lewat panel di halaman KMS. Dengan saklar mati, keluaran sistem identik dengan versi tanpa fitur ini. Rancangan: `docs/RANCANGAN_KANONIK_DINAMIS.md`. Evaluasi terbaru (satu lintasan R02 → N07 → N08 → N09 → P01 dari database kosong, 17 Nov 2026): 72 baris baru, 56 dari 70 yang dinilai lolos cek manual, F1 template P01 turun 0,926 → 0,897; rincian di `docs/SKOR METRIKS EVALUASI.md` bagian 6.10.

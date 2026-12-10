@@ -37,6 +37,7 @@ STRUKTUR FOLDER
    J_foto_ulang_D20_bge-m3/       run ulang foto (Commons 35, Indonesia 6 x S01-S03, PVT 40 x 2 kondisi) + P01 + gabungan
    K_nama_file_berpasangan/       foto sama dengan nama berkas netral / benar / salah_terdaftar (D23)
    L_visi_dua_tahap_D24/          semua set foto J_ dan K_ diulang dengan model visi buta nama berkas (D24) + ablasi fusi
+   M_ekstensi_skema_c0c866a/      skema kanonik dinamis, satu lintasan R02 -> N07 -> N08 -> N09 -> P01 (17 Nov 2026)
 KETERANGAN_DATA.txt       berkas ini
 DESKRIPSI_PEMBUATAN_DAN_TUJUAN_DATA.txt  cara pembuatan, tujuan uji, dan output yang diharapkan per input
 SHA256SUMS.txt            checksum semua berkas
@@ -272,7 +273,7 @@ F_rerun_kolom_varietas_ac4f2e4/ (4 Nov 2026, commit ac4f2e4, harness VPS harness
   ketat 1,000 untuk keduanya. Skor lengkap: data_evaluasi/hasil_eksperimen/akurasi_sel/akurasi_sel.md.
 H_koreksi_foto_commons_D18/ (4 Nov 2026, commit ac4f2e4 + perbaikan D18, skrip VPS uji_visi_commons_vps.py)
   F1-F8/klasifikasi_foto_terkoreksi.csv  hasil run UI C_foto_commons (1 Nov) dengan 19 baris diganti hasil rerun.
-                                         INI YANG DINILAI DI PAPER (v10) dan di analisis_paper.md.
+                                         INI YANG DINILAI DI PAPER (v10).
   daftar_baris_diganti.csv               19 foto: jawaban lama (mock) vs jawaban baru (model), tindakan baru.
   rerun_19_foto/                         klasifikasi_19_foto.csv (gabungan, 0 gagal), percobaan 1 (1 foto gagal:
                                          cabai-korea_buah_158, InstructorRetryException), percobaan 2 untuk foto itu,
@@ -353,6 +354,20 @@ Pembanding pemetaan atribut D27 (14-15 Nov 2026): atribut workbook yang sama dij
   Magneto (PVLDB 2025). Hasil di data_evaluasi/hasil_eksperimen/banding_skema_2026-11-14/ (LAPORAN_D27.md).
   F1 uji baru: CABAI-KMS 1,000; Magneto LLM 0,916-0,957; Valentine terbaik 0,661; Magneto tanpa LLM 0,423-0,481.
 
+M_ekstensi_skema_c0c866a/ (17 Nov 2026, kode c0c866a, KMS_DYNAMIC_SCHEMA=true, harness_vps.py lewat run_f2e.sh)
+  Database evaluasi terpisah cabai_kms_eval dibuat kosong di awal; DB produksi cabai_kms tidak disentuh (jumlah baris
+  kms.schema_rows_ext produksi dicek sebelum dan sesudah). Input = workbook evaluasi yang sama dengan I_ dan P01
+  (inputs_d22). Model teks ag/gemini-3.8-flash-medium. Satu lintasan, satu ulangan.
+  atribut/<ID>/: mapping.csv, canonical.csv, hasil_asli.xlsx, trace.json, meta.json per workbook. atribut/N08 hanya
+  meta.json: berkas N08 asli ditolak sesuai rancangan (kolom varietas tidak ditemukan); varian header Variety ada di
+  atribut_n08var/N08/ dan itulah yang dinilai.
+  rows_final.json: 72 baris akuisisi akhir (r_61 dst.) dengan alias dan asal workbook.
+  skor/: skor_f2d.md/.json (akuisisi per kandidat, F1 beku vs adaptif, penggabungan), skor_tambahan.md,
+  lembar_penilaian_baris_baru.csv (kosong) dan _terisi.csv (dinilai peneliti, pemisah titik koma).
+  Ringkas: 133 kandidat -> 72 baris baru, 16 digabung, 33 ditolak bukan karakter, 12 gagal validasi (satu batch P01);
+  197 atribut workbook berikutnya dipetakan ke baris akuisisi; 56 dari 70 baris yang dinilai lolos semua cek;
+  F1 template P01 0,926 (beku) -> 0,897 (adaptif). Skrip dan log: data_evaluasi/hasil_eksperimen/ekstensi_skema_2026-11-17/.
+
 Yang masuk ke basis data KMS (PostgreSQL): penulisan dokumen pengetahuan saat ini hanya untuk tata letak
 "Resume Data" (R01). Workbook lain berhenti di spreadsheet kanonik (hasil_kanonik.xlsx).
 
@@ -369,8 +384,7 @@ MASALAH YANG DIKETAHUI PADA HASIL
   Dampaknya diukur dengan akurasi sel: F1 sel ketat held-out 0,591 pada keluaran lama, 1,000 pada rerun.
 - C_foto_commons: 19 dari 160 klasifikasi adalah jawaban mock, bukan model (lihat H_koreksi_foto_commons_D18/).
   Gunakan klasifikasi_foto_terkoreksi.csv untuk penilaian; klasifikasi_foto.csv di C_ dibiarkan sebagai keluaran asli UI.
-- Foto: sebagian tautan otomatis salah (pada nama file netral sekitar 1 dari 3), lihat analisis di
-  data_evaluasi/hasil_eksperimen/analisis_paper.md.
+- Foto: sebagian tautan otomatis salah; angka terbaru (visi dua tahap D24) di docs/SKOR METRIKS EVALUASI.md.
 
 
 =====================================================================

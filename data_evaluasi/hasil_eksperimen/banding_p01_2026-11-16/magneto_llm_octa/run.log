@@ -1,0 +1,16 @@
+C:\Users\Rifqi\AppData\Local\Temp\cvm\Lib\site-packages\fuzzywuzzy\fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▉         | 18/199 [00:00<00:01, 178.03it/s]Loading weights:  18%|█▊        | 36/199 [00:00<00:01, 154.42it/s]Loading weights:  26%|██▌       | 52/199 [00:00<00:00, 147.91it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 479.05it/s]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   6%|▌         | 12/199 [00:00<00:01, 109.02it/s]Loading weights:  12%|█▏        | 23/199 [00:00<00:02, 79.45it/s] Loading weights:  16%|█▌        | 32/199 [00:00<00:02, 80.63it/s]Loading weights:  23%|██▎       | 45/199 [00:00<00:01, 86.05it/s]Loading weights:  32%|███▏      | 64/199 [00:00<00:01, 111.10it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 290.42it/s]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 23/199 [00:00<00:00, 227.57it/s]Loading weights:  34%|███▍      | 68/199 [00:00<00:00, 331.05it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 864.00it/s]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-mpnet-base-v2'.
+Loaded default model 'mpnet' on cpu
+Applying LLM reranker
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 23/199 [00:00<00:00, 215.05it/s]Loading weights:  23%|██▎       | 45/199 [00:00<00:00, 204.79it/s]Loading weights:  34%|███▎      | 67/199 [00:00<00:00, 205.28it/s]Loading weights:  44%|████▍     | 88/199 [00:00<00:00, 150.57it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 335.14it/s]

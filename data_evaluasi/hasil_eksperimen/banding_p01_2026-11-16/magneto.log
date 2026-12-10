@@ -1,0 +1,26 @@
+/srv/hermes-control/services/agentic-ai-cabai-kms/.venv-banding/lib/python3.12/site-packages/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6357.62it/s]
+Loaded default model 'mpnet' on cpu
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4918.57it/s]
+Loaded default model 'mpnet' on cpu
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9246.44it/s]
+Loaded default model 'mpnet' on cpu
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5104.34it/s]
+Loaded default model 'mpnet' on cpu
+{"metode": "MagnetoZS (mpnet)", "ambang_dev": 0.8117, "detik": 112.8, "llm_panggilan": 0, "llm_coba_ulang": 0, "dev_precision": 0.694, "dev_recall": 0.357, "dev_f1": 0.472, "dev_recall_null": 1.0, "uji_precision": 0.488, "uji_recall": 0.345, "uji_f1": 0.404, "uji_recall_null": 0.894, "uji_oracle_precision": 0.818, "uji_oracle_recall": 0.31, "uji_oracle_f1": 0.45, "uji_oracle_recall_null": 0.988, "ambang_oracle_uji": 0.9004}
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 19177.60it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 14113.00it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 11186.26it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 11964.58it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+{"metode": "MagnetoZS (bge-m3)", "ambang_dev": 0.7216, "detik": 307.7, "llm_panggilan": 0, "llm_coba_ulang": 0, "dev_precision": 0.718, "dev_recall": 0.729, "dev_f1": 0.723, "dev_recall_null": 0.571, "uji_precision": 0.4, "uji_recall": 0.414, "uji_f1": 0.407, "uji_recall_null": 0.844, "uji_oracle_precision": 0.913, "uji_oracle_recall": 0.362, "uji_oracle_f1": 0.519, "uji_oracle_recall_null": 0.994, "ambang_oracle_uji": 0.8647}
+EXIT 0

@@ -1,0 +1,107 @@
+{
+  "run": "N08",
+  "kind": "atribut_n08var",
+  "rep": 1,
+  "file": "E08_zenodo_capsicum_en_variety.xlsx",
+  "sheet": "Observed85_readable",
+  "format": "row-oriented",
+  "header_rows": 1,
+  "drive": null,
+  "max_images": 5,
+  "k": 8,
+  "commit": "unknown",
+  "sha256_berkas": "ecc69872a514842bf9221351eb30cd7ff81ce5364c2faa24b2b35a3ba12af80e",
+  "start": "2026-11-17 11:09:52",
+  "s2_keys": [
+    [
+      "Species",
+      "",
+      "r_14"
+    ],
+    [
+      "Crown diameter",
+      "",
+      "r_10"
+    ],
+    [
+      "Leaf shape",
+      "",
+      "r_14"
+    ],
+    [
+      "Fruit shape",
+      "",
+      "r_55"
+    ],
+    [
+      "Intermediate fruit colour",
+      "",
+      "r_92"
+    ],
+    [
+      "Leaf size as recorded",
+      "",
+      "r_10"
+    ],
+    [
+      "Fresh mass of seedless fruit tissue",
+      "",
+      "r_55"
+    ],
+    [
+      "Branching density",
+      "",
+      "r_22"
+    ],
+    [
+      "Corolla colour",
+      "",
+      "r_35"
+    ],
+    [
+      "Mature fruit colour",
+      "",
+      "r_55"
+    ],
+    [
+      "Dry mass of seedless fruit tissue",
+      "",
+      "r_63"
+    ],
+    [
+      "Stem length",
+      "",
+      "r_8"
+    ],
+    [
+      "Immature fruit colour",
+      "",
+      "r_55"
+    ],
+    [
+      "Corolla diameter",
+      "",
+      "r_61"
+    ],
+    [
+      "Mature fruit length",
+      "",
+      "r_64"
+    ],
+    [
+      "Plant growth habit",
+      "",
+      "r_1"
+    ]
+  ],
+  "images_discovered": 0,
+  "n_mapping": 22,
+  "n_vision": 0,
+  "fingerprint": "85ab83e654aa32abb090a0d05e0741a90d33f2c73d05740fbbb3bf18b96f0d83",
+  "errors": [
+    "atribut \"Species\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut 'Species' berisi informasi taksonomi ilmiah (contoh: C. frutescens) yang tidak cocok dengan kandidat baris kanonik yang tersedia, yang seluruhnya berupa karakter morfologi atau metadata lain.",
+    "akuisisi 'Species': NOT_CHARACTERISTIC Merupakan identitas taksonomi tanaman, bukan karakter fenotipik."
+  ],
+  "status": "ok",
+  "detik": 201.9
+}

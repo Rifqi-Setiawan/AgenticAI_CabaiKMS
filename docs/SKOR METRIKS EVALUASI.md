@@ -1,17 +1,16 @@
 # Ringkasan Eksperimen CABAI-KMS (versi mudah dibaca)
 
-Kondisi per **12 November 2026** (visi dua tahap D24). Angka di sini memakai sistem dan data terbaru:
-- data cabai sudah dibersihkan sampai **level varietas/kultivar** (D19): nama spesies, jenis umum, nama tipe, Gendot, Domba,
-  Bhut Jolokia, dan GRIN Poblano dikeluarkan;
-- model embedding **BAAI/bge-m3** (D22), menggantikan MiniLM;
-- model visi menerima **deskripsi morfologi varietas** dari spreadsheet run, bukan hanya nama (D20);
+Kondisi per **10 Desember 2026**, sama dengan angka di draf paper terbaru **v28 (23 November 2026)**. Sistem dan data yang dipakai:
+- data cabai sampai **level varietas/kultivar** (D19);
+- embedding **BAAI/bge-m3** (D22);
+- model visi menerima **deskripsi morfologi varietas** dari spreadsheet run (D20) dan **tidak menerima nama berkas** (visi dua tahap, D24);
 - uji **nama file berpasangan** (D23): foto yang sama diberi nama berkas berbeda;
-- **visi dua tahap** (D24): model visi **tidak lagi menerima nama berkas**; nama berkas dicocokkan oleh kode lalu dibandingkan
-  dengan jawaban visual di tahap fusi. Semua angka foto di bawah memakai sistem ini; angka D23 (7 Nov) ditulis sebagai
-  pembanding "lama".
+- workbook **P01** (Berita Resmi PVT) sebagai workbook evaluasi kelima, dijalankan sekali setelah sistem final;
+- pembanding sistem lain (Valentine, Magneto; D27) dan evaluasi **skema dinamis** satu lintasan (17 Nov 2026).
 
-Angka di draf paper v11 (4 Nov) masih memakai data dan sistem lama; lihat **Bagian 11**.
-Kalau cuma punya waktu 1 menit, baca **Bagian 0**. Rincian teknis: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md`.
+Run yang dicatat di sini memakai `ag/gemini-3.8-flash-medium` (teks) dan `-high` (visi) lewat 9Router, sesuai model saat
+eksperimen. Sejak D28 (15 Nov 2026) sistem memakai `gemini-3.8-flash` lewat gateway Octa.
+Kalau cuma punya waktu 1 menit, baca **Bagian 0**. Cara menjalankan dan menghitung ulang: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md`.
 
 ---
 
@@ -21,12 +20,16 @@ Sistem ini punya **dua pekerjaan**, dan keduanya diuji terpisah:
 
 | Pekerjaan | Pertanyaan ujinya | Skor utama | Artinya |
 |---|---|---|---|
-| **A. Merapikan atribut spreadsheet** | Apakah atribut spreadsheet dipindahkan ke baris template yang benar? | **F1 = 1,000** (data uji baru) | Semua benar di semua workbook. Tidak ada satu pun yang ditulis salah. |
+| **A. Merapikan atribut spreadsheet** | Apakah atribut spreadsheet dipindahkan ke baris template yang benar? | **121 dari 129** atribut bertarget ditulis, **0 salah tulis** (5 workbook evaluasi) | R02-N09 sempurna (F1 1,000); P01 F1 0,926, 8 atribut masuk review, bukan salah tulis. |
 | **B. Mengenali dan menautkan foto** | Apakah foto dikenali varietasnya, lalu ditautkan ke kolom varietas yang benar? | Lihat tabel di bawah | Bagus kalau varietasnya mudah dibedakan dari tampilan. Lemah untuk varietas Indonesia yang mirip; nama berkas tidak lagi bisa "menolong" atau "menyesatkan" model. |
 
 Kesimpulan paling jujur:
-- **Atribut:** setelah embedding diganti ke bge-m3, sistem penuh (S4) mendapat F1 1,000 di semua 7 workbook, dan isi sel
-  di workbook akhir juga 1,000. Pembanding sederhana jauh di bawah (0,621 / 0,420).
+- **Atribut:** sistem penuh (S4) tidak pernah menulis nilai salah di lima workbook evaluasi. Di R02-N09 semua 71 atribut
+  bertarget benar (F1 1,000); di P01, yang dijalankan sekali setelah sistem final, 50 dari 58 (F1 0,926). Pembanding terkuat,
+  Magneto LLM, menulis paling banyak 59 dari 71 sebelum salah pertama dan 8 salah di P01. R02-N09 ikut dipakai saat memilih
+  encoder, jadi angka sempurnanya optimistis.
+- **Skema dinamis:** satu lintasan menambah 72 baris; 56 dari 70 yang dinilai lolos cek manual; F1 template P01 turun
+  0,926 → 0,897 karena satu penggabungan salah dan beberapa baris menduplikasi template.
 - **Foto:** sampai D23, keputusan varietas pada foto PVT kartu tertutup datang dari nama berkas (model ikut nama berkas
   yang salah pada 30 dari 40 foto). Setelah D24 model tidak melihat nama berkas: ikut nama salah tinggal **2/40**, konflik
   tertangkap **7/40** (dulu 0), dan tautan otomatis salah di set berpasangan turun **17 → 8 dari 120**. Harganya, angka
@@ -38,11 +41,14 @@ Kesimpulan paling jujur:
 | Bagian | Metrik | Skor | Penjelasan |
 |---|---|---|---|
 | **Retrieval** (tanpa LLM, 109 butir semantik) | Hit@1 / Hit@8 / **MRR** | 0,826 / 1,000 / **0,883** (MiniLM: 0,376 / 0,789 / 0,517) | 6.1 |
-| **Atribut** (uji baru: R02, N07, N08, N09) | F1 pemetaan, sistem penuh S4 | **1,000** [1,000; 1,000] (MiniLM: 0,978) | 6.2 |
+| **Atribut** (evaluasi: R02, N07, N08, N09) | F1 pemetaan, sistem penuh S4 | **1,000** [1,000; 1,000] | 6.2 |
 | | Precision / Recall / Recall NULL | 1,000 / 1,000 / 1,000 | 6.2 |
 | | Pembanding S1 / S2 | 0,621 / 0,420 | 6.2 |
-| | Sistem lain pada data yang sama: Magneto LLM / Valentine terbaik | 0,957 / 0,661 (selisih +0,043 [+0,013; +0,083]) | 6.12 |
-| **Atribut** (pengembangan: S01-S03) | F1 S4 | 1,000 (MiniLM: 0,915) | 6.2 |
+| | Sistem lain pada data yang sama: Magneto LLM / Valentine terbaik | 0,957 / 0,661 (selisih cluster bootstrap +0,043 [+0,000; +0,185]) | 6.12 |
+| | Risk-coverage: coverage maksimum tanpa salah (ideal 0,341) | **0,341** (Magneto LLM 0,284; Similarity Flooding 0,096) | 6.13 |
+| **Atribut** (evaluasi: P01, 58 / 160) | P / R / F1 / Recall NULL | **1,000 / 0,862 / 0,926** / 1,000 (Magneto LLM 0,852, Cupid 0,667) | 6.2, 6.12 |
+| **Atribut** (gabungan 5 workbook) | Ditulis benar / salah dari 129 bertarget | **121 / 0** (precision 1,000, recall 0,938) | 6.2 |
+| **Atribut** (pengembangan: S01-S03) | F1 S4 | 1,000 | 6.2 |
 | | Ditulis otomatis benar / salah | 141 / 0 | 6.3 |
 | | Dikirim ke review | 139 dari 285 (49%), semuanya usulan NULL | 6.3 |
 | **Isi sel** (ketat) | Uji baru / pengembangan | 216/216 = **1,000** / 112/112 = **1,000** | 6.4 |
@@ -54,7 +60,7 @@ Kesimpulan paling jujur:
 | | Model ikut varietas di nama berkas / tautan salah (nama salah) | **2/40 / 2** di 3 ulangan (D23: 30/40 / 12) | 6.8 |
 | | Tautan otomatis salah, semua 120 keputusan | **7,67 ± 0,58** (7-8; D23: 17/120) | 6.8 |
 | **Workbook akhir** (atribut + foto) | F1 Indonesia S01-S03 | **0,980** di 3 ulangan (D23: 0,960) | 6.9 |
-| **Skema dinamis** | Baris baru / duplikat template / kemiripan antarpengulangan | 40 / 0 / 70-78% (data lama) | 6.10 |
+| **Skema dinamis** (1 lintasan, 5 workbook) | Baris baru / lolos cek manual / F1 template P01 beku → adaptif | 72 / 56 dari 70 / 0,926 → 0,897 | 6.10 |
 
 ---
 
@@ -124,14 +130,15 @@ dihapus, tetapi dipindah ke folder arsip `_dikeluarkan_bukan_varietas/` (rincian
 | N08 | Data *Capsicum* Zenodo (Brasil), Inggris | varietas per baris | **Uji baru** | Tabasco, Etna, Pirâmide | 23 |
 | N09 | Deskripsi varietas resmi | varietas per kolom | **Uji baru** | 6 varietas terdaftar | 80 |
 | S04 | Buatan, sengaja rusak (nama varietas kosong) | - | Uji penolakan | - | 8 |
-| P01 | Berita Resmi PVT, 24 varietas hasil pemuliaan | varietas per baris | Pasangan foto PVT (gold terverifikasi) | 24 | 234 |
+| P01 | Berita Resmi PVT, 24 varietas hasil pemuliaan | varietas per baris | **Evaluasi** (ditambahkan terakhir, dijalankan sekali) | 24 | 233 |
 
-R01 (data lapangan) dikeluarkan karena kolom Jenis Cabai hanya berisi spesies. Yang dinilai pada skor utama: 4 workbook uji
-baru (71 atribut berpasangan, 137 tanpa pasangan) dan 3 workbook pengembangan (70 berpasangan, 7 tanpa pasangan).
+R01 (data lapangan) dikeluarkan karena kolom Jenis Cabai hanya berisi spesies. Total 503 butir dinilai (199 bertarget, 304 tanpa
+pasangan). Evaluasi: R02, N07, N08, N09 (71 / 137) dan P01 (58 / 160); pengembangan: S01-S03 (70 / 7).
 19 atribut ambigu (mis. "Panjang buah" tanpa keterangan muda/matang) tidak masuk skor utama.
 
 **Kenapa ada "pengembangan" dan "uji baru"?** Selama membangun sistem, alias baris template disetel dengan melihat S01-S03.
-Supaya adil, skor utama dihitung pada workbook yang **tidak pernah dilihat** waktu pengembangan (R02, N07, N08, N09).
+Skor utama dihitung pada workbook evaluasi. R02-N09 sempat dipakai saat memilih encoder (D22), jadi hasilnya optimistis;
+P01 ditambahkan paling akhir dan dijalankan sekali, sehingga paling mendekati data baru.
 
 ### 2.2 Foto
 
@@ -182,7 +189,8 @@ Foto PVT berasal dari dokumen resmi pendaftaran varietas, jadi label varietasnya
 | Atribut | Harness VPS (`harness_vps.py`) yang memanggil `run_pipeline_ui()`, fungsi yang sama dengan tombol di website; skema dinamis mati; tanpa Commit ke KMS | **3x**; keputusan identik di ketiganya |
 | Foto | `uji_visi_commons_vps.py --mode two_stage`: langkah node visi produksi (registri, deskripsi, sinyal nama file, fusi) dengan modul produksi; foto dibaca dari disk, tanpa tulis KMS; input dan varietas DB dikunci sama dengan run 7 Nov | 1x (12 Nov, 271 foto, 0 gagal); pembanding D23 1x (7 Nov) |
 
-Model: teks `ag/gemini-3.8-flash-medium`, visi `ag/gemini-3.8-flash-high` (lewat gateway 9Router), embedding `BAAI/bge-m3`.
+Model saat eksperimen: teks `ag/gemini-3.8-flash-medium`, visi `ag/gemini-3.8-flash-high` (lewat 9Router), embedding
+`BAAI/bge-m3`. Sistem sekarang memakai `gemini-3.8-flash` lewat Octa (D28); run atribut dan foto belum diulang dengan model ini.
 Semua panggilan model sungguhan; kalau provider gagal, hasilnya tercatat FAILED, tidak diganti jawaban tiruan (D18).
 Jumlah baris semua tabel KMS sama sebelum dan sesudah run atribut (dibuktikan dengan `kms_sebelum.json` dan `kms_sesudah.json`).
 
@@ -192,15 +200,13 @@ Uji paritas lewat jalur produksi penuh belum dijalankan.
 
 ### Pembanding (varian)
 
-> **Jangan tertukar:** S1, S2, S3, S4 (satu digit) adalah **metode**. S01, S02, S03, S04 (dua digit) adalah **workbook
+> **Jangan tertukar:** S1, S2, S4 (satu digit) adalah **metode**. S01, S02, S03, S04 (dua digit) adalah **workbook
 > sintetis** (data input).
 
 | Kode | Cara kerja | Analogi |
 |---|---|---|
 | **S1** | Hanya nama persis sama | "Cari kata yang sama persis" |
 | **S2** | Ambil baris paling mirip menurut embedding, selalu menjawab | "Pilih yang paling mirip, tidak pernah bilang tidak tahu" |
-| **S2+τ** | Seperti S2, tapi NULL kalau kemiripan di bawah ambang | dihitung di data lama saja |
-| **S3** | LLM langsung melihat seluruh 60 baris tanpa retrieval | dihitung di data lama saja |
 | **S4** | **Sistem penuh** | yang diusulkan di paper |
 
 ---
@@ -258,39 +264,31 @@ instruksi tugas tidak memperbaiki model terbaik. Berkas: `hasil_eksperimen/hasil
 | Uji baru (R02, N07, N08, N09; 71 / 137) | S1 nama persis | 1,000 | 0,451 | 0,621 | 1,000 |
 | | S2 paling mirip | 0,283 | 0,817 | 0,420 | 0,022 |
 | | **S4 sistem penuh** | **1,000** | **1,000** | **1,000** | **1,000** |
+| P01 (58 / 160) | S1 | 1,000 | 0,276 | 0,432 | 1,000 |
+| | S2 | 0,212 | 0,793 | 0,335 | 0,006 |
+| | **S4** | **1,000** | **0,862** | **0,926** | **1,000** |
 | Pengembangan (S01-S03; 70 / 7) | S1 | 1,000 | 0,086 | 0,158 | 1,000 |
 | | S2 | 0,800 | 0,857 | 0,828 | 0,286 |
 | | **S4** | **1,000** | **1,000** | **1,000** | **1,000** |
 
-**Per workbook (F1 S4, bge-m3 | MiniLM):** R02 1,000 | 1,000 · N07 1,000 | 0,974 · N08 1,000 | 0,875 · N09 1,000 | 1,000 ·
-S01 1,000 | 0,974 · S02 1,000 | 1,000 · S03 1,000 | 0,783.
-
-**Dibanding MiniLM (uji berpasangan, rep1, butir yang sama):**
-
-| Himpunan | Selisih F1 S4 | CI 95% | p |
-|---|---|---|---|
-| Uji baru | +0,022 | +0,000; +0,050 | 0,095 |
-| Uji baru, input identik (R02, N07, N09) | +0,008 | +0,000; +0,027 | 0,735 |
-| Pengembangan | **+0,085** | +0,038; +0,140 | <0,001 |
+**Per workbook (F1 S4):** R02, N07, N08, N09, S01, S02, S03 semuanya 1,000; P01 0,926. Gabungan lima workbook evaluasi:
+121 dari 129 atribut bertarget ditulis, 0 salah (precision 1,000, recall 0,938). Delapan atribut P01 yang terlewat adalah
+deskriptor yang lebih rinci daripada baris template; semuanya masuk review sebagai usulan NULL.
 
 Cara membacanya:
-- **14 butir berubah, semuanya dari NULL menjadi benar.** Dengan MiniLM, baris yang benar tidak masuk 8 kandidat (contoh:
-  *Mahkota*, *Leaf shape*, *Mature fruit colour*), lalu LLM menjawab NULL. Dengan bge-m3, baris itu masuk kandidat dan dipilih
-  benar. Tidak ada butir yang memburuk.
-- **Recall NULL 1,000**: dari 137 atribut tanpa pasangan, semuanya dijawab NULL. Sistem tidak memaksakan pasangan.
-- **Klaim paling bersih ada di R02, N07, N09**, karena isinya identik di run lama dan run baru. Di sana MiniLM sudah hampir
-  sempurna, jadi kenaikannya kecil dan tidak signifikan. Kenaikan besar ada di data pengembangan, yang dulu dipakai menyetel
-  alias dan isinya berubah karena D19.
-- Keputusan identik di tiga pengulangan; yang bervariasi hanya nilai yakin.
+- **Recall NULL 1,000**: semua atribut tanpa pasangan dijawab NULL. Sistem tidak memaksakan pasangan.
+- Keputusan identik di tiga pengulangan R02-N09; yang bervariasi hanya nilai yakin. P01 dijalankan sekali.
+- "Aturan tiga" pada set sekecil ini masih mengizinkan sekitar 4% salah tulis dan 8% atribut terlewat.
 
-Berkas: `hasil_eksperimen/skor_atribut_e2e_bge-m3/skor_atribut_e2e.md`.
+Berkas: `hasil_eksperimen/skor_atribut_e2e_bge-m3/skor_atribut_e2e.md`; P01: `hasil_eksperimen/hasil_harness/2026-11-07_P01/`.
 
 ### 6.3 Penulisan otomatis dan beban review
 
 | Himpunan | Butir | Ditulis otomatis benar | Ditulis otomatis salah | Ke review (usulan NULL) |
 |---|---|---|---|---|
-| Uji baru | 208 | 71 (MiniLM 68) | 0 | 134 (MiniLM 137) |
-| Pengembangan | 77 | 70 (MiniLM 59) | 0 | 5 (MiniLM 16) |
+| Evaluasi R02-N09 | 208 | 71 | 0 | 134 |
+| P01 | 233 | 54 ditulis, termasuk 50 dari 58 butir bertarget yang dinilai | 0 pada butir yang dinilai | 179 |
+| Pengembangan | 77 | 70 | 0 | 5 |
 
 Tidak ada yang ditulis salah. Semua yang tidak ditulis dikirim ke manusia sebagai usulan NULL, dan karena recall 1,000,
 semua butir yang dikirim ke review itu memang atribut tanpa pasangan. Sisa 3 + 2 butir tidak dihasilkan sebagai baris
@@ -432,12 +430,29 @@ varietasnya benar, **dan** masuk ke baris Gambar yang benar.
 Hati-hati membacanya: sel atribut jauh lebih banyak daripada link foto (S01-S03: 112 sel vs 19 link), jadi atribut yang
 sempurna mengangkat angka total. Klaim utama tetap memakai skor terpisah: 6.2 untuk atribut, 6.6-6.8 untuk foto.
 
-### 6.10 Baris template baru (skema dinamis)
+### 6.10 Baris template baru (skema dinamis, 17 Nov 2026)
 
-Fitur tambahan: atribut tanpa pasangan bisa otomatis dijadikan **baris baru** di bawah 60 baris template. Diuji 3 kali
-(urutan R01 → N07 → N09 → R02, data dan sistem lama): 84-85 atribut tanpa pasangan menjadi **40 baris baru**, tidak ada yang
-menduplikasi baris template, dan kemiripan antarpengulangan 70-78%. Status: uji kelayakan, belum metode tervalidasi. Semua
-run di dokumen ini menonaktifkan fitur ini (`KMS_DYNAMIC_SCHEMA=0`).
+Fitur tambahan: atribut tanpa pasangan bisa otomatis dijadikan **baris baru** di bawah 60 baris template. Dievaluasi satu
+lintasan R02 → N07 → N08 → N09 → P01 dari database evaluasi kosong (kode `c0c866a`, DB produksi tidak disentuh).
+
+| Workbook | Kandidat | Baris baru | Digabung | Ditolak | Gagal | F1 template beku / adaptif |
+|---|---|---|---|---|---|---|
+| R02 | 34 | 25 | 0 | 9 | 0 | 1,000 / 1,000 |
+| N07 | 15 | 7 | 0 | 8 | 0 | 1,000 / 1,000 |
+| N08 | 7 | 5 | 1 | 1 | 0 | 1,000 / 1,000 |
+| N09 | 8 | 0 | 0 | 8 | 0 | 1,000 / 1,000 |
+| P01 | 69 | 35 | 15 | 7 | 12 | 0,926 / 0,897 |
+| **Total** | 133 | **72** | 16 | 33 | 12 | |
+
+- Workbook berikutnya memetakan **197 atribut** ke baris akuisisi.
+- Penilaian manual 70 baris (satu penilai): semuanya karakter, label tepat 65, satu makna 61, **lolos semua cek 56 (80%)**.
+- F1 P01 turun karena satu penggabungan ke baris akuisisi bertentangan dengan gold dan dua atribut `posisi_bunga` pindah ke
+  baris akuisisi `orientasi_pedunkulus`. Empat baris akuisisi menduplikasi baris template.
+- Satu lintasan dan satu penilai, jadi stabilitas antarlintasan belum diukur. Semua run lain di dokumen ini menonaktifkan
+  fitur ini (`KMS_DYNAMIC_SCHEMA=0`).
+
+Berkas: `hasil_eksperimen/ekstensi_skema_2026-11-17/` (`skor/skor_f2d.md`, `skor/skor_tambahan.md`,
+`skor/lembar_penilaian_baris_baru_terisi.csv`).
 
 ### 6.11 Perbandingan model visi (D26, 14 Nov 2026)
 
@@ -505,7 +520,30 @@ Uji baru (71 ONE_TO_ONE, 137 NO_MATCH):
   (data GDC di CABAI-KMS) tidak dijalankan (domain klinis kanker, perlu template baru). Distribution-based (Valentine)
   gagal teknis di solvernya.
 
-Berkas: `hasil_eksperimen/banding_skema_2026-11-14/` (`LAPORAN_D27.md`).
+**P01 (16 Nov 2026, 58 ONE_TO_ONE, 160 NO_MATCH; ambang dari pengembangan):** CABAI-KMS F1 0,926 (0 salah tulis);
+Magneto LLM bge-m3 0,852 (57 ditulis, 8 salah; semuanya NO_MATCH yang dipaksakan ke baris mirip, mis. `Umur mulai panen` ->
+`umur`); Cupid 0,667; COMA 0,521-0,561; Magneto ZS 0,404-0,407; Similarity Flooding 0,000 karena ambang skornya tidak
+berpindah dari workbook kecil ke workbook besar (pada ambang terbaiknya 0,750).
+
+Berkas: `hasil_eksperimen/banding_skema_2026-11-14/` (`LAPORAN_D27.md`) dan `hasil_eksperimen/banding_p01_2026-11-16/`
+(`LAPORAN_P01.md`).
+
+### 6.13 Risk-coverage penulisan otomatis (R02-N09)
+
+Dihitung dari log yang ada, tanpa panggilan LLM baru. Menulis = prediksi tidak kosong dan skor ≥ ambang. Coverage ideal
+71/208 = 0,341 (semua atribut bertarget ditulis, semua NULL tidak ditulis).
+
+| Sistem | Coverage maks @ risk 0 | @ risk ≤ 2% | @ risk ≤ 5% |
+|---|---|---|---|
+| **CABAI-KMS** | **0,341** | 0,341 | 0,341 |
+| Magneto LLM bge-m3 | 0,284 | 0,322 | 0,332 |
+| Similarity Flooding | 0,096 | 0,096 | 0,149 |
+
+Reranker menjawab NULL untuk semua atribut tanpa pasangan dan memberi keyakinan ≥ 0,8 untuk semua usulan lain, jadi ambang
+0,6 dan verifier tidak pernah mengubah keputusan: yang mencegah salah tulis adalah kemampuan menjawab NULL. Cluster bootstrap
+per workbook (hanya 35 komposisi berbeda, jadi CI eksploratif): S4 − Magneto LLM bge-m3 +0,043 [+0,000; +0,185].
+
+Berkas: `hasil_eksperimen/risk_coverage_2026-11-16/` (skrip `skrip/risk_coverage_cluster.py`).
 
 ---
 
@@ -537,8 +575,12 @@ Berkas: `hasil_eksperimen/banding_skema_2026-11-14/` (`LAPORAN_D27.md`).
 5. **Nama varietas tidak terdaftar di nama berkas belum dipakai** sebagai sinyal CANDIDATE (kasus 2 turun 17/21 → 3/21 setelah
    D24). Konflik nama terdaftar yang salah baru tertangkap 7/40, karena sebagian besar foto PVT berakhir REVIEW_UNCERTAIN.
 6. **Tidak ada penolakan otomatis untuk foto yang bukan cabai.** Foto seperti itu masuk ke review.
-7. **Retrieval belum terbukti perlu** untuk template 60 baris (S3 tanpa retrieval sama baiknya di data lama).
-8. **Evaluasi lewat harness**, bukan jalur produksi penuh (Drive + KMS); uji paritas belum dijalankan.
+7. **Evaluasi lewat harness**, bukan jalur produksi penuh: unduhan Drive, commit KMS, dan replay koreksi kurator belum dievaluasi.
+8. **R02-N09 ikut dipakai saat memilih encoder** dan ditinjau ulang selama pengembangan, jadi skor sempurnanya optimistis; P01
+   (sekali jalan) lebih mewakili data baru. Pembanding dan model visi alternatif hanya dijalankan sekali.
+9. **Skema dinamis** baru satu lintasan dan satu penilai; penggabungan oleh akuisisi melewati verifier, dan duplikat baris
+   template belum dideteksi.
+10. **Semua komponen LLM satu keluarga model** lewat gateway pihak ketiga; sejak D28 hanya bisa diakses dari Indonesia.
 
 ---
 
@@ -581,32 +623,11 @@ Berkas: `hasil_eksperimen/banding_skema_2026-11-14/` (`LAPORAN_D27.md`).
 | Skor atribut end-to-end | `data_evaluasi/hasil_eksperimen/skor_atribut_e2e_bge-m3/skor_atribut_e2e.md` |
 | Skor foto D24 + ablasi + laporan perbandingan | `data_evaluasi/hasil_eksperimen/foto_two_stage_2026-11-12/` (`LAPORAN_M2.md`) |
 | Perbandingan model visi D26 | `data_evaluasi/hasil_eksperimen/model_visi_2026-11-14/` (`LAPORAN_D26.md`) |
-| Pembanding pemetaan atribut eksternal D27 | `data_evaluasi/hasil_eksperimen/banding_skema_2026-11-14/` (`LAPORAN_D27.md`) |
+| Pembanding pemetaan atribut eksternal | `data_evaluasi/hasil_eksperimen/banding_skema_2026-11-14/`, `banding_p01_2026-11-16/` |
+| Risk-coverage dan cluster bootstrap | `data_evaluasi/hasil_eksperimen/risk_coverage_2026-11-16/` |
+| Skema dinamis (ekstensi) | `data_evaluasi/hasil_eksperimen/ekstensi_skema_2026-11-17/` |
 | Skor foto dan nama file berpasangan D23 | `data_evaluasi/hasil_eksperimen/foto_ulang_2026-11-07/skor/`, `foto_nama_berpasangan_2026-11-07/skor/` |
-| Keputusan desain (D19-D24) | `docs/DESIGN_DECISIONS.md` |
+| Keputusan desain (D1-D28) | `docs/DESIGN_DECISIONS.md` |
 | Klasifikasi level varietas | `data_evaluasi/KLASIFIKASI_LEVEL_VARIETAS.md` |
 | Lembar verifikasi bagian foto PVT | `data_evaluasi/gambar/manifest/lembar_gold_kanonik_foto_pvt.xlsx` |
-| Paper terbaru | `docs/paper/paper_ieee_draft_v11.pdf` (angka masih versi lama, lihat Bagian 11) |
-
----
-
-## 11. Riwayat: angka di draf paper v11 (4 November 2026)
-
-Angka ini memakai data sebelum pembersihan level varietas, embedding MiniLM, dan model visi yang hanya menerima nama
-varietas. Jangan dicampur dengan angka di atas.
-
-| Bagian | Metrik | Skor paper v11 |
-|---|---|---|
-| Atribut (uji baru) | F1 S4 / precision / recall / recall NULL | 0,978 [0,929; 1,000] / 1,000 / 0,958 / 1,000 |
-| | Pembanding S1 / S2 / S2+τ / S3 | 0,621 / 0,377 / 0,460 / 1,000 |
-| | Ditulis otomatis benar / ke review | 128/129 / 164 dari 293 |
-| Retrieval (104 butir semantik) | Hit@1 / Hit@8 / MRR | 0,404 / 0,779 / 0,534 |
-| Isi sel (uji baru) | F1 posisi / ketat | 0,946 / 0,591 (1,000 setelah perbaikan kolom varietas) |
-| Foto Commons (160) | Macro-F1 / Top-1 / tautan otomatis benar | 0,640 [0,531; 0,728] / 72/99 / 64/87 |
-| | Tautan benar: informatif / netral / menyesatkan | 35/36 / 29/45 / 0/6 |
-| | Bagian tanaman benar | 140/146 |
-| Foto Indonesia (12 x 3) | Macro-F1 / Top-1 / tautan otomatis benar | 0,706 / 0,773 / 15/24 |
-| Workbook akhir | F1 (Indonesia / Commons) | 0,820 (0,872 / 0,677) |
-
-Rincian versi lama: `data_evaluasi/hasil_eksperimen/analisis_paper.md`, `analisis_revisi_dosen.md`,
-`workbook_gabungan/hasil_skor.md`, `foto_indonesia/hasil_skor.md`, dan riwayat git berkas ini (sebelum commit perubahan ini).
+| Paper terbaru | v28 (23 Nov 2026): VPS `/srv/hermes-control/personal/paper-cabai-kms/build/`; salinan lokal `docs/paper/` (tidak di-push) |

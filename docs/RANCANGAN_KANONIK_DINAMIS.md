@@ -1,6 +1,6 @@
 # Rancangan: skema kanonik dinamis (fase 2)
 
-1 November 2026. Status: **tahap 1 sampai 3 diimplementasikan** (commit `b7b38e3`, `a5ebdb9`, `060b29f`; saklar `KMS_DYNAMIC_SCHEMA` mati bawaan); tahap 4 (uji kelayakan F2) selesai, hasilnya di `SKOR METRIKS EVALUASI.md` bagian 6.10. Menggantikan batasan fase 1 (katalog hanya di lapisan dokumen KMS). Dasar: pembacaan `canonical.py`, `indexing.py`, `output_builder.py`, `pipeline_runner.py`, `attribute_policy.py` pada commit `27e68bc`.
+Status (10 Desember 2026): **diimplementasikan** (migrasi 0007, akuisisi, penyatuan, panel kurator; saklar `KMS_DYNAMIC_SCHEMA` mati bawaan) dan dievaluasi pada 17 November 2026 (bagian 5). Keputusan: D17 di `DESIGN_DECISIONS.md`.
 
 ## 1. Tujuan (dari peneliti)
 
@@ -63,19 +63,23 @@ Katalog persisten fase 1 tetap menjadi sumber kebenaran atribut. Fase 2 menambah
 | Mapping F1, recall atribut baru, foto | tidak berubah (dijaga uji regresi identik) | berubah menurut isi ekstensi; **bukan** bagian skor inti, dilaporkan sebagai eksperimen terpisah |
 | Fingerprint | sama | memuat `extension_hash` |
 
-## 5. Evaluasi fitur (eksperimen baru)
+## 5. Hasil evaluasi (17 November 2026)
 
-Berurutan, tanpa gold baru untuk metrik inti:
+Satu lintasan R02 → N07 → N08 → N09 → P01 dari database evaluasi kosong (`cabai_kms_eval`, DB produksi tidak disentuh), kode `c0c866a`, model `ag/gemini-3.8-flash-medium`. Data: `data_evaluasi/hasil_eksperimen/ekstensi_skema_2026-11-17/`.
 
-| Uji | Cara | Ukuran |
-|---|---|---|
-| F2-1 Akuisisi | Jalankan N07 dengan skema ekstensi kosong; kandidat baru dibuat otomatis | jumlah baris baru; proporsi kandidat yang benar-benar karakter tanaman (periksa manual) |
-| F2-2 Penggunaan ulang | Jalankan N09 dan N08 sesudahnya | persentase atribut yang sebelumnya NULL sekarang terpetakan ke baris ekstensi; ketepatannya terhadap gold silang dataset |
-| F2-3 Anti duplikat | Pasangan atribut sinonim dari gold silang dataset | presisi dan recall penyatuan; jumlah baris duplikat yang lolos |
-| F2-4 Keutuhan Excel | Bandingkan keluaran saklar mati dengan keluaran lama | identik sel-per-sel |
-| F2-5 Stabilitas | Ulangi urutan run 3 kali | variasi jumlah baris baru dan penyatuan antar pengulangan |
+| Workbook | Kandidat | Baris baru | Digabung | Ditolak (bukan karakter) | Gagal | F1 template beku / adaptif |
+|---|---|---|---|---|---|---|
+| R02 | 34 | 25 | 0 | 9 | 0 | 1,000 / 1,000 |
+| N07 | 15 | 7 | 0 | 8 | 0 | 1,000 / 1,000 |
+| N08 | 7 | 5 | 1 | 1 | 0 | 1,000 / 1,000 |
+| N09 | 8 | 0 | 0 | 8 | 0 | 1,000 / 1,000 |
+| P01 | 69 | 35 | 15 | 7 | 12 | 0,926 / 0,897 |
+| Total | 133 | 72 | 16 | 33 | 12 | |
 
-Gold silang dataset (atribut mana yang sama makna lintas N07, N08, N09, R02) perlu disusun; daftar pendek, dapat diturunkan dari gold yang ada dan diverifikasi peneliti.
+- Workbook berikutnya memetakan 197 atribut ke baris akuisisi (penggunaan ulang).
+- Penilaian manual 70 baris (satu penilai): semua karakter, label tepat 65, satu makna 61, lolos semua cek 56 (80%).
+- Kesalahan utama: 4 baris akuisisi menduplikasi baris template (`undulasi_tepi_daun`, `orientasi_pedunkulus`, `bulu_pada_buku_batang`, `lepuhan_daun`); satu penggabungan ke baris akuisisi bertentangan dengan gold; satu batch 12 kandidat gagal validasi.
+- Akibat: penggabungan melewati verifier dan ambang, baris akuisisi dipakai sebelum disetujui kurator, dan duplikat template belum dideteksi. Perbaikan yang paling berdampak: cek kemiripan terhadap baris template sebelum baris baru dibuat.
 
 ## 6. Risiko
 
@@ -84,24 +88,6 @@ Gold silang dataset (atribut mana yang sama makna lintas N07, N08, N09, R02) per
 | Pencemaran skema oleh kolom bukan atribut | penjaga 3.3, status `provisional`, kurator dapat membuang atau menggabung |
 | Duplikat makna lolos | penyatuan tiga tahap, penilai LLM, penggabungan retroaktif lewat alias |
 | Perubahan skema mengganggu hasil lama | saklar mati bawaan, koleksi Chroma terpisah, fingerprint, uji regresi identik |
-| Urutan run memengaruhi skema (jalur bergantung data) | catat urutan; F2-5 mengukur variasi; reset skema ekstensi antar eksperimen |
+| Urutan run memengaruhi skema (jalur bergantung data) | catat urutan; reset skema ekstensi antar eksperimen; stabilitas antarlintasan belum diukur (baru satu lintasan) |
 | Biaya pemanggilan LLM bertambah (penilai kemiripan) | hanya untuk kandidat NULL, dengan cache keputusan per label |
 | Dampak ke dokumen KMS lama | hanya menambah atribut; id lama tetap; penggabungan memakai alias, bukan penghapusan |
-
-## 7. Tahapan dan perkiraan
-
-| Tahap | Isi | Perkiraan |
-|---|---|---|
-| 1 | Migrasi 0007 (kolom domain, contoh, alias, status, seq), `CanonicalSchema` dengan ekstensi, saklar, koleksi Chroma terpisah, uji keutuhan Excel | 1,5 hari |
-| 2 | Aliran kandidat baru di pemetaan, penjaga kualitas, penyatuan tiga tahap (penilai LLM), cache | 2 hari |
-| 3 | UI kurator: tinjau `provisional`, gabung, buang | 1 hari |
-| 4 | Uji regresi identik (saklar mati) pada R01, N09, S01; eksperimen F2-1 sampai F2-5; tabel hasil | 1,5 hari |
-| Total | | sekitar 6 hari kerja |
-
-## 8. Keputusan yang diperlukan
-
-1. **Persetujuan.** Baris baru langsung berstatus `provisional` dan ikut ke Excel pada run itu (otomatis), atau menunggu persetujuan kurator sebelum muncul di Excel? (Rancangan di atas: otomatis `provisional`, kurator dapat menggabung atau membuang; ini sesuai tujuan "atribut baru ikut menjadi kanonik".)
-2. **Posisi baris baru di Excel.** Ditambah di akhir (disarankan, menjaga id dan hasil lama), atau dikelompokkan menurut domain pada tampilan (hanya urutan tampilan, id tidak berubah)?
-3. **Aturan penyatuan.** Otomatis bila penilai LLM dan kemiripan embedding sepakat di atas ambang tertentu, sisanya diserahkan ke kurator? Atau semua penyatuan wajib disetujui kurator?
-4. **Cakupan data.** Akuisisi berlaku untuk semua format workbook pada tahap pemetaan (ya, karena pemetaan sudah berjalan untuk semuanya), sementara penulisan dokumen KMS tetap hanya Resume Data (opsi A).
-5. **Izin** mengubah kode produksi (migrasi 0007, restart) dengan pencatatan deviasi D9, dan eksperimen F2 dijalankan pada database terpisah.

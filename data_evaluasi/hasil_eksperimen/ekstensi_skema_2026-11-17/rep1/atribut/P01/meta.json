@@ -1,0 +1,995 @@
+{
+  "run": "P01",
+  "kind": "atribut",
+  "rep": 1,
+  "file": "P01_pvt_hasil_pemuliaan_24.xlsx",
+  "sheet": "Deskripsi Varietas",
+  "format": "row-oriented",
+  "header_rows": 1,
+  "drive": null,
+  "max_images": 5,
+  "k": 8,
+  "commit": "unknown",
+  "sha256_berkas": "ecb1168bbaab7959a0abf290743fc7b4fb51a120f0796d9a146f44f8719d1cce",
+  "start": "2026-11-17 11:35:21",
+  "s2_keys": [
+    [
+      "Nama Umum",
+      "",
+      "r_45"
+    ],
+    [
+      "Spesies",
+      "",
+      "r_14"
+    ],
+    [
+      "Golongan Varietas",
+      "",
+      "r_44"
+    ],
+    [
+      "Pewarnaan antosianin pada hipokotil",
+      "",
+      "r_86"
+    ],
+    [
+      "Orientasi tanaman",
+      "",
+      "r_32"
+    ],
+    [
+      "Panjang batang (cm)",
+      "",
+      "r_11"
+    ],
+    [
+      "Diameter batang (cm)",
+      "",
+      "r_62"
+    ],
+    [
+      "Pemendekan ruas",
+      "",
+      "r_90"
+    ],
+    [
+      "Jumlah ruas antara bunga pertama dan ruas yang memendek",
+      "",
+      "r_90"
+    ],
+    [
+      "Panjang ruas (cm)",
+      "",
+      "r_87"
+    ],
+    [
+      "Pewarnaan antosianin pada buku",
+      "",
+      "r_86"
+    ],
+    [
+      "Bulu pada buku",
+      "",
+      "r_5"
+    ],
+    [
+      "Tinggi tanaman (cm)",
+      "",
+      "r_2"
+    ],
+    [
+      "Panjang daun (cm)",
+      "",
+      "r_8"
+    ],
+    [
+      "Lebar daun (cm)",
+      "",
+      "r_9"
+    ],
+    [
+      "Intensitas warna hijau daun",
+      "",
+      "r_7"
+    ],
+    [
+      "Pewarnaan antosianin pada daun",
+      "",
+      "r_86"
+    ],
+    [
+      "Undulasi tepi daun",
+      "",
+      "r_14"
+    ],
+    [
+      "Lepuhan daun",
+      "",
+      "r_6"
+    ],
+    [
+      "Kilapan daun",
+      "",
+      "r_16"
+    ],
+    [
+      "Orientasi pedunkel bunga",
+      "",
+      "r_32"
+    ],
+    [
+      "Pemunculan stigma bunga",
+      "",
+      "r_32"
+    ],
+    [
+      "Pewarnaan antosianin pada antera",
+      "",
+      "r_86"
+    ],
+    [
+      "Warna antera sebelum pecah",
+      "",
+      "r_44"
+    ],
+    [
+      "Warna antera setelah pecah",
+      "",
+      "r_66"
+    ],
+    [
+      "Pewarnaan antosianin pada filamen",
+      "",
+      "r_86"
+    ],
+    [
+      "Warna sekunder pada mahkota",
+      "",
+      "r_19"
+    ],
+    [
+      "Pewarnaan antosianin pada buah",
+      "",
+      "r_86"
+    ],
+    [
+      "Posisi buah matang",
+      "",
+      "r_47"
+    ],
+    [
+      "Panjang buah (cm)",
+      "",
+      "r_88"
+    ],
+    [
+      "Lebar buah (cm)",
+      "",
+      "r_88"
+    ],
+    [
+      "Rasio panjang/diameter",
+      "",
+      "r_87"
+    ],
+    [
+      "Bentuk potongan membujur",
+      "",
+      "r_14"
+    ],
+    [
+      "Puntiran",
+      "",
+      "r_56"
+    ],
+    [
+      "Bentuk potongan melintang",
+      "",
+      "r_16"
+    ],
+    [
+      "Sinuasi pada pericarp bagian basal",
+      "",
+      "r_5"
+    ],
+    [
+      "Sinuasi pada pericarp selain bagian basal",
+      "",
+      "r_5"
+    ],
+    [
+      "Tekstur permukaan",
+      "",
+      "r_6"
+    ],
+    [
+      "Warna buah matang",
+      "",
+      "r_45"
+    ],
+    [
+      "Kilapan buah",
+      "",
+      "r_47"
+    ],
+    [
+      "Rongga tangkai buah",
+      "",
+      "r_90"
+    ],
+    [
+      "Kedalaman rongga tangkai buah",
+      "",
+      "r_63"
+    ],
+    [
+      "Kedalaman alur dalam lokul",
+      "",
+      "r_5"
+    ],
+    [
+      "Jumlah lokul",
+      "",
+      "r_31"
+    ],
+    [
+      "Ketebalan daging buah",
+      "",
+      "r_63"
+    ],
+    [
+      "Panjang tangkai buah",
+      "",
+      "r_48"
+    ],
+    [
+      "Ketebalan tangkai",
+      "",
+      "r_11"
+    ],
+    [
+      "Kelopak",
+      "",
+      "r_33"
+    ],
+    [
+      "Capsaisin dalam plasenta",
+      "",
+      "r_14"
+    ],
+    [
+      "Intensitas capsaisin pada plasenta",
+      "",
+      "r_86"
+    ],
+    [
+      "Keunggulan",
+      "",
+      "r_43"
+    ],
+    [
+      "Habitus tanaman",
+      "",
+      "r_1"
+    ],
+    [
+      "Tinggi dikotomus (cm)",
+      "",
+      "r_68"
+    ],
+    [
+      "Diameter batang (mm)",
+      "",
+      "r_9"
+    ],
+    [
+      "Gelombang tepi daun",
+      "",
+      "r_14"
+    ],
+    [
+      "Warna mahkota bunga",
+      "",
+      "r_19"
+    ],
+    [
+      "Warna kotak sari",
+      "",
+      "r_26"
+    ],
+    [
+      "Warna tangkai sari (2)",
+      "",
+      "r_27"
+    ],
+    [
+      "Umur berbunga (HST)",
+      "",
+      "r_73"
+    ],
+    [
+      "Umur panen (HST)",
+      "",
+      "r_74"
+    ],
+    [
+      "Bentuk pangkal buah",
+      "",
+      "r_43"
+    ],
+    [
+      "Penampang melintang buah",
+      "",
+      "r_43"
+    ],
+    [
+      "Warna buah intermediet",
+      "",
+      "r_92"
+    ],
+    [
+      "Warna buah tua",
+      "",
+      "r_45"
+    ],
+    [
+      "Diameter buah (cm)",
+      "",
+      "r_61"
+    ],
+    [
+      "Tebal daging buah (mm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Jumlah buah per tanaman (buah)",
+      "",
+      "r_78"
+    ],
+    [
+      "Bobot per buah (g)",
+      "",
+      "r_79"
+    ],
+    [
+      "Bobot buah per tanaman (g)",
+      "",
+      "r_79"
+    ],
+    [
+      "Potensi hasil (ton/ha)",
+      "",
+      "r_83"
+    ],
+    [
+      "Bobot biji 1000 butir (g)",
+      "",
+      "r_77"
+    ],
+    [
+      "Daya simpan buah pada suhu ruang (HSP)",
+      "",
+      "r_80"
+    ],
+    [
+      "Populasi tanaman per hektar",
+      "",
+      "r_84"
+    ],
+    [
+      "Bobot per buah besar",
+      "",
+      "r_79"
+    ],
+    [
+      "Daging buah tebal",
+      "",
+      "r_63"
+    ],
+    [
+      "Diameter buah lebar",
+      "",
+      "r_61"
+    ],
+    [
+      "Warna tangkai bunga",
+      "",
+      "r_24"
+    ],
+    [
+      "Potensi hasil (Ton Ha-1)",
+      "",
+      "r_83"
+    ],
+    [
+      "Kadar kepedasan (SHU)",
+      "",
+      "r_79"
+    ],
+    [
+      "Wilayah adaptasi",
+      "",
+      "r_4"
+    ],
+    [
+      "Penciri utama",
+      "",
+      "r_45"
+    ],
+    [
+      "Keunggulan varietas",
+      "",
+      "r_79"
+    ],
+    [
+      "Jumlah buah per tanaman(buah)",
+      "",
+      "r_78"
+    ],
+    [
+      "Bentuk buah (2)",
+      "",
+      "r_43"
+    ],
+    [
+      "Tebal daging buah (cm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Asal",
+      "",
+      "r_56"
+    ],
+    [
+      "Silsilah",
+      "",
+      "r_66"
+    ],
+    [
+      "Ukuran daun (cm)",
+      "",
+      "r_87"
+    ],
+    [
+      "Bunga: Pewarnaan antosianin pada Filamen",
+      "",
+      "r_86"
+    ],
+    [
+      "Umur mulai berbunga (hst)",
+      "",
+      "r_73"
+    ],
+    [
+      "Umur mulai panen (hst)",
+      "",
+      "r_74"
+    ],
+    [
+      "Ukuran buah (cm)",
+      "",
+      "r_88"
+    ],
+    [
+      "Berat 1000 biji (g)",
+      "",
+      "r_77"
+    ],
+    [
+      "Berat per buah (g)",
+      "",
+      "r_79"
+    ],
+    [
+      "Berat buah per tanaman (kg)",
+      "",
+      "r_79"
+    ],
+    [
+      "Daya simpan buah pada suhu 27-30 oC (hsp)",
+      "",
+      "r_80"
+    ],
+    [
+      "Hasil buah per petak (kg)",
+      "",
+      "r_83"
+    ],
+    [
+      "Hasil buah per hektar (ton/ha)",
+      "",
+      "r_83"
+    ],
+    [
+      "Populasi per hektar (tanaman)",
+      "",
+      "r_84"
+    ],
+    [
+      "Kebutuhan benih per hektar (g)",
+      "",
+      "r_85"
+    ],
+    [
+      "Warna benangsari",
+      "",
+      "r_66"
+    ],
+    [
+      "Tebal kulit buah",
+      "",
+      "r_63"
+    ],
+    [
+      "Berat per buah",
+      "",
+      "r_79"
+    ],
+    [
+      "Daya simpan buah pada suhu 25-31°C",
+      "",
+      "r_80"
+    ],
+    [
+      "Warna kelopak",
+      "",
+      "r_35"
+    ],
+    [
+      "Warna serbuk Sari",
+      "",
+      "r_27"
+    ],
+    [
+      "Sinuasi perikarp pada bagian basal",
+      "",
+      "r_5"
+    ],
+    [
+      "Tebal kulit buah (cm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Berat 1.000 biji (gr)",
+      "",
+      "r_77"
+    ],
+    [
+      "Berat per buah (gr)",
+      "",
+      "r_79"
+    ],
+    [
+      "Daya simpan buah 25 - 27°C (HSP)",
+      "",
+      "r_80"
+    ],
+    [
+      "Hasil buah per hektar (ton)",
+      "",
+      "r_83"
+    ],
+    [
+      "Kebutuhan benih per hektar (gr)",
+      "",
+      "r_85"
+    ],
+    [
+      "Keunggulan varietas (ton/ ha)",
+      "",
+      "r_83"
+    ],
+    [
+      "Bentuk ujung helaian mahkota bunga",
+      "",
+      "r_14"
+    ],
+    [
+      "Tebal kulit buah (mm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Berat 1.000 biji (g)",
+      "",
+      "r_77"
+    ],
+    [
+      "Berat buah per tanaman (g)",
+      "",
+      "r_79"
+    ],
+    [
+      "Hasil buah per hektar (Ton Ha-1)",
+      "",
+      "r_83"
+    ],
+    [
+      "Warna anther",
+      "",
+      "r_71"
+    ],
+    [
+      "Umur panen",
+      "",
+      "r_74"
+    ],
+    [
+      "Tekstur permukaan buah",
+      "",
+      "r_43"
+    ],
+    [
+      "Bentuk potongan buah membujur",
+      "",
+      "r_43"
+    ],
+    [
+      "Berat buah pertanaman",
+      "",
+      "r_79"
+    ],
+    [
+      "Daya simpan buah pada suhu (25 – 30 °C)",
+      "",
+      "r_80"
+    ],
+    [
+      "Lebar tajuk (cm)",
+      "",
+      "r_87"
+    ],
+    [
+      "Tipe tumbuh tanaman",
+      "",
+      "r_1"
+    ],
+    [
+      "Antosianin pada buku",
+      "",
+      "r_86"
+    ],
+    [
+      "Intensitas antosianin buku",
+      "",
+      "r_86"
+    ],
+    [
+      "Bentuk batang",
+      "",
+      "r_67"
+    ],
+    [
+      "Posisi tangkai bunga",
+      "",
+      "r_32"
+    ],
+    [
+      "Bentuk mahkota bunga",
+      "",
+      "r_23"
+    ],
+    [
+      "Warna filamen",
+      "",
+      "r_24"
+    ],
+    [
+      "Panjang tangkai buah (cm)",
+      "",
+      "r_39"
+    ],
+    [
+      "Tebal buah (cm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Pangkal buah",
+      "",
+      "r_14"
+    ],
+    [
+      "Ujung buah",
+      "",
+      "r_53"
+    ],
+    [
+      "Lekuk keriting buah",
+      "",
+      "r_59"
+    ],
+    [
+      "Produktivitas (Ton/Ha)",
+      "",
+      "r_83"
+    ],
+    [
+      "Antosian pada percabangan/buku",
+      "",
+      "r_94"
+    ],
+    [
+      "Undulasi (gelombang) tepi daun",
+      "",
+      "r_16"
+    ],
+    [
+      "Orientasi bunga",
+      "",
+      "r_32"
+    ],
+    [
+      "Warna bunga: Kelopak Bunga",
+      "",
+      "r_35"
+    ],
+    [
+      "Warna bunga: Mahkota Bunga",
+      "",
+      "r_19"
+    ],
+    [
+      "Warna bunga: Kepala Putik",
+      "",
+      "r_70"
+    ],
+    [
+      "Warna bunga: Benang Sari",
+      "",
+      "r_71"
+    ],
+    [
+      "Posisi putik",
+      "",
+      "r_32"
+    ],
+    [
+      "Bentuk potongan membujur buah",
+      "",
+      "r_43"
+    ],
+    [
+      "Bentuk potongan melintang buah",
+      "",
+      "r_43"
+    ],
+    [
+      "Posisi buah",
+      "",
+      "r_47"
+    ],
+    [
+      "Kelopak buah (calyx)",
+      "",
+      "r_43"
+    ],
+    [
+      "Berat 1,000 biji (gram)",
+      "",
+      "r_77"
+    ],
+    [
+      "Berat per buah (gram)",
+      "",
+      "r_79"
+    ],
+    [
+      "Berat buah per tanaman (gram)",
+      "",
+      "r_79"
+    ],
+    [
+      "Daya simpan buah pada suhu 25 - 27°C (HSP)",
+      "",
+      "r_80"
+    ],
+    [
+      "Populasi per hektar (tanaman/Ha)",
+      "",
+      "r_84"
+    ],
+    [
+      "Kebutuhan benih per hektar (gram/Ha)",
+      "",
+      "r_85"
+    ],
+    [
+      "Orientasi",
+      "",
+      "r_32"
+    ],
+    [
+      "Lebar kanopi (cm)",
+      "",
+      "r_87"
+    ],
+    [
+      "Panjang helai daun (cm)",
+      "",
+      "r_8"
+    ],
+    [
+      "Lebar helai daun (cm)",
+      "",
+      "r_9"
+    ],
+    [
+      "Panjang tangkai daun (cm)",
+      "",
+      "r_11"
+    ],
+    [
+      "Intensitas warna hijau",
+      "",
+      "r_66"
+    ],
+    [
+      "Pewarnaan antosianin daun",
+      "",
+      "r_86"
+    ],
+    [
+      "Undulasi pada tepi daun",
+      "",
+      "r_14"
+    ],
+    [
+      "Warna daun atas",
+      "",
+      "r_12"
+    ],
+    [
+      "Warna daun bawah",
+      "",
+      "r_13"
+    ],
+    [
+      "Warna tangkai daun",
+      "",
+      "r_12"
+    ],
+    [
+      "Orientasi pedunkel",
+      "",
+      "r_32"
+    ],
+    [
+      "Pemunculan stigma",
+      "",
+      "r_5"
+    ],
+    [
+      "Warna buah antara",
+      "",
+      "r_92"
+    ],
+    [
+      "Pewarnaan antosianin",
+      "",
+      "r_86"
+    ],
+    [
+      "Sinuasi pada perikap bagian basal",
+      "",
+      "r_5"
+    ],
+    [
+      "Intensitas warna buah matang",
+      "",
+      "r_47"
+    ],
+    [
+      "Ketebalan daging (mm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Ketebalan tangkai buah (cm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Kelopak buah",
+      "",
+      "r_42"
+    ],
+    [
+      "Jumlah buah/tanaman",
+      "",
+      "r_78"
+    ],
+    [
+      "Berat buah / tanaman (kg)",
+      "",
+      "r_79"
+    ],
+    [
+      "Hasil buah/ha (ton)",
+      "",
+      "r_83"
+    ],
+    [
+      "Daya simpan buah pada suhu 27-30°C (hari)",
+      "",
+      "r_80"
+    ],
+    [
+      "Populasi tanaman/Ha",
+      "",
+      "r_84"
+    ],
+    [
+      "Antosian pada percabangan/buku 1",
+      "",
+      "r_94"
+    ],
+    [
+      "Antosianin tangkai bunga",
+      "",
+      "r_24"
+    ],
+    [
+      "Garis melintang pada buah muda",
+      "",
+      "r_46"
+    ],
+    [
+      "Sinuasi (kerutan) pangkal buah",
+      "",
+      "r_15"
+    ],
+    [
+      "Jumlah lokul/rongga buah",
+      "",
+      "r_31"
+    ],
+    [
+      "Daya simpan buah (suhu 25 - 27°C)",
+      "",
+      "r_80"
+    ],
+    [
+      "Berat buah per tanaman (gr)",
+      "",
+      "r_79"
+    ],
+    [
+      "Ketebalan tangkai buah (mm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Populasi/Ha",
+      "",
+      "r_84"
+    ],
+    [
+      "Warna bunga: Tangkai sari",
+      "",
+      "r_27"
+    ],
+    [
+      "Daya simpan buah pada suhu 25 - 27°C",
+      "",
+      "r_80"
+    ]
+  ],
+  "images_discovered": 0,
+  "n_mapping": 233,
+  "n_vision": 0,
+  "fingerprint": "535fed0c17a3813ec54e4c2602cc232184ecd2cddea9450d656661a9e27d009c",
+  "errors": [
+    "akuisisi 'Warna daun bawah': FAILED penilai akuisisi gagal: LLMCallError: 9router: InstructorRetryException",
+    "atribut \"Warna tangkai daun\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut sumber mengacu pada warna tangkai daun secara umum, sedangkan kandidat yang tersedia spesifik pada bagian pangkal atas (r_12) atau pangkal bawah (r_13). Memetakan ke salah satunya akan menimbulkan asumsi yang tidak berdasar.",
+    "akuisisi 'Warna tangkai daun': FAILED penilai akuisisi gagal: LLMCallError: 9router: InstructorRetryException",
+    "atribut \"Pewarnaan antosianin\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut sumber 'Pewarnaan antosianin' tidak menyebutkan organ tanaman secara spesifik (misalnya hipokotil, buku, batang, atau bagian bunga). Menghubungkannya ke r_86 (intensitas pewarnaan antosianin buku) merupakan tebakan tanpa konteks organ yang jelas.",
+    "akuisisi 'Pewarnaan antosianin': FAILED penilai akuisisi gagal: LLMCallError: 9router: InstructorRetryException"
+  ],
+  "status": "ok",
+  "detik": 3217.2
+}

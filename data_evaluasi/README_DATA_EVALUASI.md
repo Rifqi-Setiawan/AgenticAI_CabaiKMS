@@ -4,6 +4,10 @@ Disusun 29 Oktober 2026, status diperbarui 1 November 2026. Folder ini berisi se
 (`inputs/`) dan anotasi gold untuk seluruh atributnya (`gold/`). File di `data_input_dummy/` tidak diubah;
 semuanya disalin ke `inputs/` dengan isi yang sama (SHA-256 identik).
 
+> **Ringkas (10 Desember 2026).** Workbook evaluasi yang dinilai: R02, N07, N08 (varian header Variety), N09, P01;
+> pengembangan: S01-S03. Hasil eksperimen: `hasil_eksperimen/README.md`; skor: `docs/SKOR METRIKS EVALUASI.md`; cara
+> menjalankan: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md`. Inventaris bagian 1 di bawah menggambarkan data sebelum pembersihan D19.
+
 > **Status gold (diperbarui 12 November 2026).** **Gold yang dipakai untuk skor** adalah
 > `gold/final/gold_semua_dataset_final.csv` (312 butir, sumber `terverifikasi_v1`), diverifikasi langsung oleh penulis butir per butir.
 > Foto: `gambar/manifest/gold_gambar_manifest_final.csv` (Commons, 35 foto) serta `gambar/manifest/gold_foto_pvt_317.csv` dan

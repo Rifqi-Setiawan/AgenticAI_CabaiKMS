@@ -1,8 +1,8 @@
 # Klasifikasi Citra Tanaman, Fusi Tiga Sinyal, dan Antrean Kandidat (KMS V2)
 
-**Tanggal:** 28 Oktober 2026  
-**Status:** Implementasi Aktif (Ronde 3)  
-**Dokumen Terkait:** [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) (D10–D13), [PROJECT_GUIDE.md](PROJECT_GUIDE.md)
+**Diperbarui:** 10 Desember 2026  
+**Status:** Implementasi aktif; mode visi `two_stage` (D24) adalah bawaan  
+**Dokumen Terkait:** [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) (D10–D13, D20, D24), [PROJECT_GUIDE.md](PROJECT_GUIDE.md)
 
 ---
 
@@ -10,8 +10,9 @@
 
 Proses penautan foto Google Drive ke varietas tanaman dan dokumen pengetahuan mengevaluasi tiga sinyal independen:
 
-1. **Sinyal 1 (Nama File & Caption):**
-   - Diekstrak melalui `extract_photo_context_signal()`.
+1. **Sinyal 1 (Nama File & Caption), dihitung oleh kode, bukan oleh model:**
+   - Diekstrak melalui `extract_photo_context_signal()` dan dicocokkan deterministik ke registri (tahap 2).
+   - Nama varietas bernomor dicocokkan dengan token berurutan ("Rikub 1" ≠ "Rikub 2", "Carabrina 01" = "Carabrina 1").
    - Mendeteksi bagian organ tanaman (`habitus`, `daun`, `batang`, `bunga`, `buah`, `biji`) berdasarkan kata kunci morfologi.
    - Menyaring stop-words non-diskriminatif (`cabai`, `cabe`, `chili`, `tanaman`, `foto`, `sample`, dll).
 
@@ -19,7 +20,8 @@ Proses penautan foto Google Drive ke varietas tanaman dan dokumen pengetahuan me
    - Menggabungkan varietas yang terdeteksi pada spreadsheet aktif dan varietas terdaftar pada database pengetahuan (`kms.knowledge_documents`).
    - Menyediakan pencocokan deterministik berbasis nama kanonik, alias daerah, dan token morfologi.
 
-3. **Sinyal 3 (Inferensi Model Visi Multimodal):**
+3. **Sinyal 3 (Inferensi Model Visi Multimodal, tahap 1):**
+   - Model hanya menerima citra, daftar varietas run, dan deskripsi morfologinya dari sheet kanonik run; nama file dan caption **tidak** dikirim (D24), sehingga sinyal 1 dan 3 independen.
    - Menghasilkan `VisionClassificationResult` dengan status klasifikasi:
      * `KNOWN`: Varietas dikenali dengan keyakinan visual tinggi.
      * `OTHER`: Varietas baru yang tidak cocok dengan daftar opsi yang dievaluasi.
@@ -35,10 +37,10 @@ Keputusan klasifikasi foto dikendalikan oleh fungsi deterministik `fuse_photo_si
 Hasil evaluasi fusi sinyal memetakan citra ke salah satu dari empat aksi:
 
 - **`AUTO_LINK`**:
-  * Syarat: Status visual `KNOWN`, keyakinan $\ge 0.85$, varietas terdaftar pada registri, dan nama file tidak bertentangan.
+  * Syarat: Status visual `KNOWN`, varietas terdaftar pada registri, nama file tidak bertentangan, dan keyakinan $\ge 0.85$ (atau $\ge 0.60$ bila nama file menyebut varietas yang sama).
   * Tindakan: Tautan foto ditulis otomatis ke sel worksheet kanonik.
 - **`REVIEW_MISMATCH`**:
-  * Syarat: Nama file bertentangan dengan bukti visual (contoh: nama file "cabai_rawit.jpg" namun model mendeteksi Cabai Keriting), ATAU status `KNOWN` namun varietas berada di luar registri aktif.
+  * Syarat: Nama file menyebut varietas terdaftar yang berbeda dari jawaban visual, berapa pun keyakinan visualnya, ATAU status `KNOWN` namun varietas berada di luar registri aktif.
   * Tindakan: Membentuk item review pemblokir `PHOTO_VARIETY_MISMATCH` untuk diputuskan kurator.
 - **`CANDIDATE`**:
   * Syarat: Status visual `OTHER` dengan keyakinan $\ge 0.80$, dan nama file tidak mengklaim varietas terdaftar yang bertentangan.

@@ -1,0 +1,240 @@
+{
+  "run": "N07",
+  "kind": "atribut",
+  "rep": 1,
+  "file": "E07_kementan_deskripsi_ext.xlsx",
+  "sheet": "Deskripsi Varietas",
+  "format": "row-oriented",
+  "header_rows": 1,
+  "drive": null,
+  "max_images": 5,
+  "k": 8,
+  "commit": "unknown",
+  "sha256_berkas": "c51a666839233718b301617aa03bd069acaf3aab20305aa8129a1475c246d320",
+  "start": "2026-11-17 11:02:53",
+  "s2_keys": [
+    [
+      "Asal",
+      "",
+      "r_56"
+    ],
+    [
+      "Silsilah",
+      "",
+      "r_56"
+    ],
+    [
+      "Golongan varietas",
+      "",
+      "r_67"
+    ],
+    [
+      "Bentuk habitus tanaman",
+      "",
+      "r_1"
+    ],
+    [
+      "Intensitas pewarnaan antosianin pada buku",
+      "",
+      "r_7"
+    ],
+    [
+      "Ukuran daun",
+      "",
+      "r_8"
+    ],
+    [
+      "Warna bunga kelopak",
+      "",
+      "r_70"
+    ],
+    [
+      "Mahkota",
+      "",
+      "r_19"
+    ],
+    [
+      "kepala putik",
+      "",
+      "r_70"
+    ],
+    [
+      "benang sari",
+      "",
+      "r_71"
+    ],
+    [
+      "Ukuran buah",
+      "",
+      "r_61"
+    ],
+    [
+      "Warna buah tua",
+      "",
+      "r_45"
+    ],
+    [
+      "Tebal kulit buah",
+      "",
+      "r_63"
+    ],
+    [
+      "Berat 1000 biji",
+      "",
+      "r_77"
+    ],
+    [
+      "Berat per buah",
+      "",
+      "r_79"
+    ],
+    [
+      "Daya simpan buah pada suhu 24-27°C",
+      "",
+      "r_80"
+    ],
+    [
+      "Penciri utama",
+      "",
+      "r_44"
+    ],
+    [
+      "Keunggulan varietas",
+      "",
+      "r_83"
+    ],
+    [
+      "Wilayah adaptasi",
+      "",
+      "r_4"
+    ],
+    [
+      "Warna mahkota bunga",
+      "",
+      "r_19"
+    ],
+    [
+      "Warna benangsari",
+      "",
+      "r_71"
+    ],
+    [
+      "Daya simpan buah pada suhu 25-31°C",
+      "",
+      "r_80"
+    ],
+    [
+      "Pemohon",
+      "",
+      "r_56"
+    ],
+    [
+      "Pemulia",
+      "",
+      "r_56"
+    ],
+    [
+      "Peneliti",
+      "",
+      "r_56"
+    ],
+    [
+      "Tinggi dikotomus",
+      "",
+      "r_68"
+    ],
+    [
+      "Lebar tajuk",
+      "",
+      "r_10"
+    ],
+    [
+      "Tipe tumbuh tanaman",
+      "",
+      "r_1"
+    ],
+    [
+      "Bentuk batang",
+      "",
+      "r_67"
+    ],
+    [
+      "Pemendekan ruas-internode",
+      "",
+      "r_5"
+    ],
+    [
+      "Umur berbunga",
+      "",
+      "r_73"
+    ],
+    [
+      "Warna kotak sari",
+      "",
+      "r_27"
+    ],
+    [
+      "Posisi stigma terhadap anther",
+      "",
+      "r_32"
+    ],
+    [
+      "Umur panen",
+      "",
+      "r_74"
+    ],
+    [
+      "Panjang buah",
+      "",
+      "r_61"
+    ],
+    [
+      "Ujung buah",
+      "",
+      "r_14"
+    ],
+    [
+      "Warna buah intermediate",
+      "",
+      "r_66"
+    ],
+    [
+      "Bobot per buah",
+      "",
+      "r_79"
+    ],
+    [
+      "Bobot buah pertanaman",
+      "",
+      "r_79"
+    ],
+    [
+      "Umur daya simpan",
+      "",
+      "r_80"
+    ],
+    [
+      "Produktivitas (Potensi hasil)",
+      "",
+      "r_83"
+    ],
+    [
+      "Populasi Tanaman per hektar",
+      "",
+      "r_84"
+    ]
+  ],
+  "images_discovered": 0,
+  "n_mapping": 69,
+  "n_vision": 0,
+  "fingerprint": "de26db610f884b0cd2effd749604c70488715b9fac6fd44e91a867d549475be1",
+  "errors": [
+    "akuisisi 'Pemohon': NOT_CHARACTERISTIC Identitas pemohon pendaftaran varietas, bukan karakter tanaman.",
+    "atribut \"Pemulia\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut 'Pemulia' mengacu pada nama pemulia tanaman (plant breeders). Tidak ada baris kanonik yang mewakili metadata pemulia di antara kandidat yang tersedia.",
+    "akuisisi 'Pemulia': NOT_CHARACTERISTIC Identitas pemulia tanaman, bukan karakter fenotipik tanaman.",
+    "atribut \"Peneliti\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut 'Peneliti' berisi nama-nama peneliti atau pemulia varietas, dan tidak ada kandidat baris kanonik yang mewakili metadata peneliti pada daftar yang diberikan.",
+    "akuisisi 'Peneliti': NOT_CHARACTERISTIC Identitas peneliti varietas, bukan karakter fenotipik tanaman."
+  ],
+  "status": "ok",
+  "detik": 418.5
+}

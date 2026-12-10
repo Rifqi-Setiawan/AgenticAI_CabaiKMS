@@ -1,0 +1,219 @@
+metode,dataset,atribut,gold_status,gold_key,top1,skor,pred_dengan_ambang_dev
+MagnetoLLM (bge-m3 + Gemini),P01,Varietas Cabai,NO_MATCH,,habitus,0.05,
+MagnetoLLM (bge-m3 + Gemini),P01,Nama Umum,NO_MATCH,,bentuk_kelopak_bunga,0.05,
+MagnetoLLM (bge-m3 + Gemini),P01,Spesies,NO_MATCH,,habitus,0.04,
+MagnetoLLM (bge-m3 + Gemini),P01,Golongan Varietas,NO_MATCH,,habitus,0.15,
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin pada hipokotil,NO_MATCH,,batang,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Orientasi tanaman,ONE_TO_ONE,habitus,habitus,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Panjang batang (cm),NO_MATCH,,tinggi_tanaman,0.85,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),P01,Diameter batang (cm),NO_MATCH,,keliling_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Pemendekan ruas,NO_MATCH,,batang,0.5,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah ruas antara bunga pertama dan ruas yang memendek,NO_MATCH,,jumlah_gagang_bunga_ruas,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Panjang ruas (cm),NO_MATCH,,panjang_daun,0.48,
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin pada buku,NO_MATCH,,batang,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Intensitas pewarnaan antosianin pada buku,NO_MATCH,,batang,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Bulu pada buku,ONE_TO_ONE,batang,batang,0.7,
+MagnetoLLM (bge-m3 + Gemini),P01,Tinggi tanaman (cm),ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.98,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),P01,Panjang daun (cm),ONE_TO_ONE,panjang_daun,panjang_daun,0.98,panjang_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Lebar daun (cm),ONE_TO_ONE,lebar_daun,lebar_daun,0.98,lebar_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Intensitas warna hijau daun,ONE_TO_ONE,warna_daun,warna_daun,0.92,warna_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin pada daun,NO_MATCH,,warna_pangkal_tangkai_daun_bag_atas,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk daun,ONE_TO_ONE,bentuk_daun,bentuk_daun,1.0,bentuk_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk pangkal daun,ONE_TO_ONE,bentuk_pangkal_daun,bentuk_pangkal_daun,1.0,bentuk_pangkal_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Undulasi tepi daun,ONE_TO_ONE,tepi_daun,tepi_daun,0.85,tepi_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Lepuhan daun,ONE_TO_ONE,tekstur_daun,tekstur_daun,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Profil potongan melintang daun,NO_MATCH,,bentuk_daun,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Kilapan daun,NO_MATCH,,tekstur_daun,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Orientasi pedunkel bunga,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.92,posisi_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Pemunculan stigma bunga,NO_MATCH,,posisi_bunga,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin pada antera,NO_MATCH,,warna_kepala_sari,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna antera sebelum pecah,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.9,warna_kepala_sari
+MagnetoLLM (bge-m3 + Gemini),P01,Warna antera setelah pecah,NO_MATCH,,warna_kepala_sari,0.88,warna_kepala_sari
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin pada filamen,NO_MATCH,,warna_kepala_sari,0.55,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna mahkota,ONE_TO_ONE,warna_mahkota,warna_mahkota,1.0,warna_mahkota
+MagnetoLLM (bge-m3 + Gemini),P01,Warna sekunder pada mahkota,NO_MATCH,,warna_mahkota,0.82,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna buah muda,ONE_TO_ONE,warna_buah_muda,warna_buah_muda,0.98,warna_buah_muda
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin pada buah,NO_MATCH,,warna_buah_masak,0.55,
+MagnetoLLM (bge-m3 + Gemini),P01,Posisi buah muda,ONE_TO_ONE,posisi_buah_muda,posisi_buah_muda,1.0,posisi_buah_muda
+MagnetoLLM (bge-m3 + Gemini),P01,Posisi buah matang,ONE_TO_ONE,posisi_buah_masak,posisi_buah_masak,0.98,posisi_buah_masak
+MagnetoLLM (bge-m3 + Gemini),P01,Lebar buah (cm),NO_MATCH,,lebar_daun,0.6,
+MagnetoLLM (bge-m3 + Gemini),P01,Rasio panjang/diameter,NO_MATCH,,panjang_kelopak_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk potongan membujur,ONE_TO_ONE,bentuk_buah,bentuk_ujung_buah,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Puntiran,NO_MATCH,,bentuk_ujung_buah,0.18,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk potongan melintang,NO_MATCH,,bentuk_buah,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Sinuasi pada pericarp bagian basal,NO_MATCH,,bentuk_kelopak_buah_muda,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Sinuasi pada pericarp selain bagian basal,NO_MATCH,,bentuk_ujung_buah,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Tekstur permukaan,NO_MATCH,,tekstur_daun,0.88,tekstur_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Warna buah intermediate,NO_MATCH,,warna_buah_masak,0.7,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna buah matang,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.98,warna_buah_masak
+MagnetoLLM (bge-m3 + Gemini),P01,Kilapan buah,NO_MATCH,,bentuk_ujung_buah,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Rongga tangkai buah,NO_MATCH,,bentuk_ujung_buah,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Kedalaman rongga tangkai buah,NO_MATCH,,bentuk_kelopak_buah_muda,0.32,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk ujung buah,ONE_TO_ONE,bentuk_ujung_buah,bentuk_ujung_buah,1.0,bentuk_ujung_buah
+MagnetoLLM (bge-m3 + Gemini),P01,Kedalaman alur dalam lokul,NO_MATCH,,bentuk_ujung_buah,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah lokul,NO_MATCH,,jumlah_biji_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Ketebalan daging buah,NO_MATCH,,panjang_kelopak_buah_masak,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Ketebalan tangkai,NO_MATCH,,batang,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Capsaisin dalam plasenta,NO_MATCH,,warna_biji,0.12,
+MagnetoLLM (bge-m3 + Gemini),P01,Intensitas capsaisin pada plasenta,NO_MATCH,,bentuk_kelopak_bunga,0.05,
+MagnetoLLM (bge-m3 + Gemini),P01,Keunggulan,NO_MATCH,,bentuk_ujung_buah,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Habitus tanaman,ONE_TO_ONE,habitus,habitus,0.88,habitus
+MagnetoLLM (bge-m3 + Gemini),P01,Tinggi dikotomus (cm),NO_MATCH,,tinggi_tanaman,0.85,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),P01,Diameter batang (mm),NO_MATCH,,tinggi_tanaman,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna batang,NO_MATCH,,batang,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk penampang batang,NO_MATCH,,batang,0.55,
+MagnetoLLM (bge-m3 + Gemini),P01,Gelombang tepi daun,ONE_TO_ONE,tepi_daun,tepi_daun,0.85,tepi_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,1.0,warna_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Posisi bunga,ONE_TO_ONE,posisi_bunga,posisi_bunga,1.0,posisi_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,1.0,bentuk_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.98,warna_mahkota
+MagnetoLLM (bge-m3 + Gemini),P01,Warna kelopak bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,1.0,warna_kelopak_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Warna kepala putik,NO_MATCH,,warna_tangkai_putik,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna kotak sari,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.95,warna_kepala_sari
+MagnetoLLM (bge-m3 + Gemini),P01,Warna tangkai sari,ONE_TO_ONE,warna_tangkai_sari,warna_tangkai_sari,1.0,warna_tangkai_sari
+MagnetoLLM (bge-m3 + Gemini),P01,Warna tangkai sari (2),ONE_TO_ONE,warna_tangkai_sari,warna_tangkai_sari,1.0,warna_tangkai_sari
+MagnetoLLM (bge-m3 + Gemini),P01,Umur berbunga (HST),NO_MATCH,,umur,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Umur panen (HST),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk buah,ONE_TO_ONE,bentuk_buah,bentuk_buah,0.95,bentuk_buah
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk pangkal buah,NO_MATCH,,bentuk_ujung_buah,0.5,
+MagnetoLLM (bge-m3 + Gemini),P01,Penampang melintang buah,NO_MATCH,,bentuk_buah,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna buah intermediet,NO_MATCH,,warna_buah_masak,0.7,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna buah tua,ONE_TO_ONE,warna_buah_masak,warna_buah_masak,0.92,warna_buah_masak
+MagnetoLLM (bge-m3 + Gemini),P01,Diameter buah (cm),NO_MATCH,,keliling_buah_masak,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,Tebal daging buah (mm),NO_MATCH,,keliling_buah_masak,0.32,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah buah per tanaman (buah),NO_MATCH,,jumlah_biji_buah_masak,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Bobot per buah (g),NO_MATCH,,keliling_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Bobot buah per tanaman (g),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Potensi hasil (ton/ha),NO_MATCH,,jumlah_biji_buah_masak,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Rasa buah,NO_MATCH,,warna_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna biji,ONE_TO_ONE,warna_biji,warna_biji,0.98,warna_biji
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk biji,NO_MATCH,,warna_biji,0.58,
+MagnetoLLM (bge-m3 + Gemini),P01,Bobot biji 1000 butir (g),NO_MATCH,,jumlah_biji_buah_masak,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah pada suhu ruang (HSP),NO_MATCH,,keliling_buah_masak,0.12,
+MagnetoLLM (bge-m3 + Gemini),P01,Populasi tanaman per hektar,NO_MATCH,,tinggi_tanaman,0.18,
+MagnetoLLM (bge-m3 + Gemini),P01,Bobot per buah besar,NO_MATCH,,jumlah_biji_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Daging buah tebal,NO_MATCH,,bentuk_buah,0.05,
+MagnetoLLM (bge-m3 + Gemini),P01,Diameter buah lebar,NO_MATCH,,keliling_buah_muda,0.5,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna tangkai bunga,ONE_TO_ONE,warna_gagang_bunga,warna_gagang_bunga,0.9,warna_gagang_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Potensi hasil (Ton Ha-1),NO_MATCH,,jumlah_biji_buah_masak,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Kadar kepedasan (SHU),NO_MATCH,,panjang_putik,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Wilayah adaptasi,ONE_TO_ONE,adaptasi_ekologi,adaptasi_ekologi,0.92,adaptasi_ekologi
+MagnetoLLM (bge-m3 + Gemini),P01,Penciri utama,NO_MATCH,,bentuk_buah,0.42,
+MagnetoLLM (bge-m3 + Gemini),P01,Keunggulan varietas,NO_MATCH,,jumlah_biji_buah_masak,0.1,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah buah per tanaman(buah),NO_MATCH,,jumlah_biji_buah_masak,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk buah (2),ONE_TO_ONE,bentuk_buah,bentuk_buah,0.95,bentuk_buah
+MagnetoLLM (bge-m3 + Gemini),P01,Tebal daging buah (cm),NO_MATCH,,keliling_buah_masak,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk ujung daun,ONE_TO_ONE,bentuk_ujung_daun,bentuk_ujung_daun,0.98,bentuk_ujung_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Asal,NO_MATCH,,umur,0.02,
+MagnetoLLM (bge-m3 + Gemini),P01,Silsilah,NO_MATCH,,warna_kepala_sari,0.05,
+MagnetoLLM (bge-m3 + Gemini),P01,Bunga: Pewarnaan antosianin pada Filamen,NO_MATCH,,warna_kepala_sari,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah mahkota bunga,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,1.0,jumlah_mahkota_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Umur mulai berbunga (hst),NO_MATCH,,umur,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Umur mulai panen (hst),NO_MATCH,,umur,0.9,umur
+MagnetoLLM (bge-m3 + Gemini),P01,Berat 1000 biji (g),NO_MATCH,,jumlah_biji_buah_masak,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat per buah (g),NO_MATCH,,keliling_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat buah per tanaman (kg),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Ketahanan terhadap penyakit,NO_MATCH,,adaptasi_ekologi,0.08,
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah pada suhu 27-30 oC (hsp),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Hasil buah per petak (kg),NO_MATCH,,jumlah_biji_buah_masak,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Hasil buah per hektar (ton/ha),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Populasi per hektar (tanaman),NO_MATCH,,jumlah_biji_buah_masak,0.1,
+MagnetoLLM (bge-m3 + Gemini),P01,Kebutuhan benih per hektar (g),NO_MATCH,,jumlah_biji_buah_masak,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Tinggi tanaman,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,1.0,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),P01,Diameter batang,NO_MATCH,,keliling_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Umur mulai berbunga,NO_MATCH,,umur,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Umur mulai panen,NO_MATCH,,umur,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Tebal kulit buah,NO_MATCH,,keliling_buah_masak,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat 1.000 biji,NO_MATCH,,jumlah_biji_buah_masak,0.42,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat per buah,NO_MATCH,,keliling_buah_masak,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah buah per tanaman,NO_MATCH,,jumlah_biji_buah_masak,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat buah per tanaman,NO_MATCH,,keliling_buah_masak,0.28,
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah pada suhu 25-31°C,NO_MATCH,,warna_buah_masak,0.18,
+MagnetoLLM (bge-m3 + Gemini),P01,Hasil buah per hektar,NO_MATCH,,jumlah_biji_buah_masak,0.1,
+MagnetoLLM (bge-m3 + Gemini),P01,Populasi per hektar,NO_MATCH,,tinggi_tanaman,0.12,
+MagnetoLLM (bge-m3 + Gemini),P01,Kebutuhan benih per hektar,NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna kelopak,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,0.95,warna_kelopak_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Warna serbuk Sari,NO_MATCH,,warna_kepala_sari,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Sinuasi perikarp pada bagian basal,NO_MATCH,,bentuk_ujung_buah,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Tebal kulit buah (cm),NO_MATCH,,keliling_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat 1.000 biji (gr),NO_MATCH,,jumlah_biji_buah_masak,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat per buah (gr),NO_MATCH,,keliling_buah_masak,0.42,
+MagnetoLLM (bge-m3 + Gemini),P01,Ketahanan terhadap hama,NO_MATCH,,adaptasi_ekologi,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah 25 - 27°C (HSP),NO_MATCH,,panjang_kelopak_buah_masak,0.1,
+MagnetoLLM (bge-m3 + Gemini),P01,Hasil buah per hektar (ton),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Kebutuhan benih per hektar (gr),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Keunggulan varietas (ton/ ha),NO_MATCH,,adaptasi_ekologi,0.08,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk ujung helaian mahkota bunga,NO_MATCH,,bentuk_bunga,0.5,
+MagnetoLLM (bge-m3 + Gemini),P01,Tebal kulit buah (mm),NO_MATCH,,keliling_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat 1.000 biji (g),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat buah per tanaman (g),NO_MATCH,,jumlah_biji_buah_masak,0.3,
+MagnetoLLM (bge-m3 + Gemini),P01,Hasil buah per hektar (Ton Ha-1),NO_MATCH,,jumlah_biji_buah_masak,0.05,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna anther,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,0.85,warna_kepala_sari
+MagnetoLLM (bge-m3 + Gemini),P01,Umur panen,NO_MATCH,,umur,0.7,
+MagnetoLLM (bge-m3 + Gemini),P01,Tekstur permukaan buah,NO_MATCH,,bentuk_buah,0.6,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk potongan buah membujur,ONE_TO_ONE,bentuk_buah,bentuk_buah,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat buah pertanaman,NO_MATCH,,panjang_buah_masak,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah pada suhu (25 – 30 °C),NO_MATCH,,umur,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Lebar tajuk (cm),NO_MATCH,,lebar_mahkota_bunga,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Tipe tumbuh tanaman,ONE_TO_ONE,habitus,habitus,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,Antosianin pada buku,NO_MATCH,,batang,0.42,
+MagnetoLLM (bge-m3 + Gemini),P01,Intensitas antosianin buku,NO_MATCH,,batang,0.2,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk batang,NO_MATCH,,batang,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Pemendekan ruas-internode,NO_MATCH,,batang,0.55,
+MagnetoLLM (bge-m3 + Gemini),P01,Posisi tangkai bunga,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.85,posisi_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk mahkota bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,0.85,bentuk_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Warna filamen,ONE_TO_ONE,warna_tangkai_sari,warna_tangkai_putik,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Posisi stigma terhadap anther,NO_MATCH,,posisi_bunga,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Tebal buah (cm),NO_MATCH,,panjang_buah_muda,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Pangkal buah,NO_MATCH,,bentuk_ujung_buah,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Ujung buah,ONE_TO_ONE,bentuk_ujung_buah,bentuk_ujung_buah,0.95,bentuk_ujung_buah
+MagnetoLLM (bge-m3 + Gemini),P01,Lekuk keriting buah,NO_MATCH,,bentuk_buah,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Produktivitas (Ton/Ha),NO_MATCH,,umur,0.15,
+MagnetoLLM (bge-m3 + Gemini),P01,Antosian pada percabangan/buku,NO_MATCH,,batang,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Undulasi (gelombang) tepi daun,ONE_TO_ONE,tepi_daun,tepi_daun,0.95,tepi_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Orientasi bunga,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.95,posisi_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Warna bunga: Kelopak Bunga,ONE_TO_ONE,warna_kelopak_bunga,warna_kelopak_bunga,0.95,warna_kelopak_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Warna bunga: Mahkota Bunga,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.98,warna_mahkota
+MagnetoLLM (bge-m3 + Gemini),P01,Warna bunga: Kepala Putik,NO_MATCH,,warna_tangkai_putik,0.8,
+MagnetoLLM (bge-m3 + Gemini),P01,Posisi putik,NO_MATCH,,panjang_putik,0.55,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk potongan membujur buah,ONE_TO_ONE,bentuk_buah,bentuk_buah,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Bentuk potongan melintang buah,NO_MATCH,,bentuk_buah,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,"Berat 1,000 biji (gram)",NO_MATCH,,jumlah_biji_buah_masak,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat per buah (gram),NO_MATCH,,jumlah_biji_buah_masak,0.4,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat buah per tanaman (gram),NO_MATCH,,jumlah_biji_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah pada suhu 25 - 27°C (HSP),NO_MATCH,,jumlah_biji_buah_masak,0.22,
+MagnetoLLM (bge-m3 + Gemini),P01,Populasi per hektar (tanaman/Ha),NO_MATCH,,adaptasi_ekologi,0.12,
+MagnetoLLM (bge-m3 + Gemini),P01,Kebutuhan benih per hektar (gram/Ha),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Orientasi,ONE_TO_ONE,habitus,posisi_bunga,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,Lebar kanopi (cm),NO_MATCH,,lebar_mahkota_bunga,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Panjang helai daun (cm),ONE_TO_ONE,panjang_daun,panjang_daun,0.95,panjang_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Lebar helai daun (cm),ONE_TO_ONE,lebar_daun,lebar_daun,0.95,lebar_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Panjang tangkai daun (cm),ONE_TO_ONE,panjang_tangkai_daun,panjang_tangkai_daun,0.98,panjang_tangkai_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Intensitas warna hijau,NO_MATCH,,warna_daun,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin daun,NO_MATCH,,warna_daun,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Undulasi pada tepi daun,ONE_TO_ONE,tepi_daun,tepi_daun,0.85,tepi_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Warna daun atas,ONE_TO_ONE,warna_daun,warna_daun,0.88,warna_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Warna daun bawah,NO_MATCH,,warna_daun,0.85,warna_daun
+MagnetoLLM (bge-m3 + Gemini),P01,Pemunculan stigma,NO_MATCH,,posisi_bunga,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna buah antara,NO_MATCH,,warna_buah_masak,0.75,
+MagnetoLLM (bge-m3 + Gemini),P01,Pewarnaan antosianin,NO_MATCH,,warna_kepala_sari,0.32,
+MagnetoLLM (bge-m3 + Gemini),P01,Sinuasi pada perikap bagian basal,NO_MATCH,,bentuk_ujung_buah,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Intensitas warna buah matang,NO_MATCH,,warna_buah_masak,0.82,
+MagnetoLLM (bge-m3 + Gemini),P01,Ketebalan daging (mm),NO_MATCH,,panjang_benangsari,0.15,
+MagnetoLLM (bge-m3 + Gemini),P01,Ketebalan tangkai buah (cm),NO_MATCH,,panjang_tangkai_buah_muda,0.5,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah buah/tanaman,NO_MATCH,,jumlah_biji_buah_masak,0.55,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat buah / tanaman (kg),NO_MATCH,,jumlah_biji_buah_masak,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Hasil buah/ha (ton),NO_MATCH,,jumlah_biji_buah_masak,0.25,
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah pada suhu 27-30°C (hari),NO_MATCH,,panjang_buah_masak,0.09,
+MagnetoLLM (bge-m3 + Gemini),P01,Populasi tanaman/Ha,NO_MATCH,,tinggi_tanaman,0.1,
+MagnetoLLM (bge-m3 + Gemini),P01,Antosian pada percabangan/buku 1,NO_MATCH,,batang,0.55,
+MagnetoLLM (bge-m3 + Gemini),P01,Antosianin tangkai bunga,NO_MATCH,,warna_gagang_bunga,0.85,warna_gagang_bunga
+MagnetoLLM (bge-m3 + Gemini),P01,Garis melintang pada buah muda,NO_MATCH,,posisi_buah_muda,0.35,
+MagnetoLLM (bge-m3 + Gemini),P01,Sinuasi (kerutan) pangkal buah,NO_MATCH,,bentuk_buah,0.45,
+MagnetoLLM (bge-m3 + Gemini),P01,Jumlah lokul/rongga buah,NO_MATCH,,jumlah_gagang_bunga_ruas,0.85,jumlah_gagang_bunga_ruas
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah (suhu 25 - 27°C),NO_MATCH,,jumlah_biji_buah_masak,0.18,
+MagnetoLLM (bge-m3 + Gemini),P01,Berat buah per tanaman (gr),NO_MATCH,,jumlah_biji_buah_masak,0.3,
+MagnetoLLM (bge-m3 + Gemini),P01,Ketebalan tangkai buah (mm),NO_MATCH,,panjang_tangkai_buah_muda,0.65,
+MagnetoLLM (bge-m3 + Gemini),P01,Populasi/Ha,NO_MATCH,,adaptasi_ekologi,0.12,
+MagnetoLLM (bge-m3 + Gemini),P01,Warna bunga: Tangkai sari,ONE_TO_ONE,warna_tangkai_sari,warna_tangkai_sari,0.98,warna_tangkai_sari
+MagnetoLLM (bge-m3 + Gemini),P01,Daya simpan buah pada suhu 25 - 27°C,NO_MATCH,,warna_buah_masak,0.09,

@@ -1,18 +1,37 @@
-# Arsip hasil eksperimen
+# Hasil eksperimen
 
-Salinan lokal semua keluaran eksperimen, ditarik dari VPS oleh `skrip/arsipkan_hasil.sh` ke `hasil_eksperimen/`.
-Tidak ada berkas yang diubah setelah ditarik; `SHA256SUMS_lokal.txt` mencatat hash tiap berkas.
+Keluaran mentah dan skor semua eksperimen. Angka ringkas dan pembahasannya: `docs/SKOR METRIKS EVALUASI.md`.
+Cara menjalankan ulang: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md` bagian 5. Checksum: `SHA256SUMS_lokal.txt`.
 
-| Folder | Isi | Pembuat |
+## Hasil yang dipakai di paper v28
+
+| Folder | Isi | Bagian SKOR METRIKS |
 |---|---|---|
-| `hasil_ui/<tanggal>/atribut`, `atribut_n08var`, `kombinasi`, `gambar` | Per run UI: `mapping.csv`, `vision.csv`, `hasil_asli.xlsx`, `ringkasan.png`, `download_events.txt`; `RUNLOG.csv`, laporan, catatan kandidat | Jarvis (UI) |
-| `hasil_ui/<tanggal>/kombinasi_323f1e4_pra_D6` | Run foto sebelum perbaikan D6 (disimpan, tidak dipakai sebagai hasil) | Jarvis |
-| `hasil_harness/<tanggal>/rep<n>/<jenis>/<ID>` | Per run harness: `mapping.csv`, `vision.csv`, `hasil_asli.xlsx`, `canonical.csv`, `trace.json`, `meta.json`; `RUNLOG_harness.csv`, `SHA256SUMS.txt`, log | harness_vps.py |
-| `hasil_harness/2026-11-01_bc3c21b/rep0_format_lama` | Run harness pertama tanpa `trace.json`/`hasil_asli.xlsx` (data inti sama, commit sama) | harness |
-| `hasil_dinamis/urutan_B`, `urutan_C` | F2 versi 2 (5 dari 12 run tidak sah karena penilai kehabisan waktu) dan versi 3 (dipakai untuk klaim; 0 kegagalan) | harness_vps.py, run_f2b.sh, run_f2c.sh |
-| `hasil_harness/2026-11-01_regresi_D9d`, `_D9e`, `2026-11-02_regresi_D10` | Regresi saklar mati setelah D9d, D9e, D10 (R01) | harness_vps.py |
-| `hasil_harness/2026-11-02_S3` | Baseline S3 (aproksimasi, `--s3`): penilai melihat seluruh 60 baris; atribut R01, R02, N07, N08, N09, 3 pengulangan, 18 run (2 penolakan sah N08 asli) | harness_vps.py |
-| `hasil_ui/2026-11-02` | Uji UI produksi dengan skema dinamis, tiga run (lihat `LAPORAN_UJI_UI_SKEMA_DINAMIS.md`) | Jarvis (UI) |
-| `analisis_lanjut.md`, `analisis_s3.md`, `analisis_rq4.md`, `tabel_kasus_l3.md`, `analisis_kanonik_dinamis*.md` (v1 sampai v3) | Keluaran analisis dari `skrip/` (statistik, S3, RQ4, tabel L3, F2) | skrip analisis |
+| `hasil_retrieval/banding_embedding/`, `banding_embedding_putaran1/` | perbandingan encoder retrieval (D22) | 6.1 |
+| `hasil_harness/2026-11-07_bge-m3/` | run atribut R02-N09 dan S01-S03, 3 pengulangan | 6.2-6.4 |
+| `hasil_harness/2026-11-07_P01/` | run atribut P01 (sekali jalan) | 6.2 |
+| `skor_atribut_e2e_bge-m3/` | skor pemetaan atribut S1/S2/S4 | 6.2-6.3 |
+| `akurasi_sel/` | isi spreadsheet per sel | 6.4 |
+| `foto_two_stage_2026-11-12/` | visi dua tahap D24, 3 ulangan, ablasi fusi | 6.5-6.9 |
+| `foto_ulang_2026-11-07/`, `foto_nama_berpasangan_2026-11-07/` | pembanding mode visi lama `single_call` (D23) | 6.7 |
+| `model_visi_2026-11-14/` | perbandingan model visi (D26) | 6.11 |
+| `banding_skema_2026-11-14/` | Valentine dan Magneto pada R02-N09 + reproduksi GDC (D27) | 6.12 |
+| `banding_p01_2026-11-16/` | Valentine dan Magneto pada P01 | 6.12 |
+| `risk_coverage_2026-11-16/` | risk-coverage dan cluster bootstrap | 6.13 |
+| `ekstensi_skema_2026-11-17/` | skema dinamis satu lintasan | 6.10 |
 
-Setiap run punya commit dan fingerprint konfigurasi (`meta.json` atau RUNLOG). Lihat bagian 12 `docs/SKENARIO_EKSPERIMEN.md` untuk deviasi.
+## Run lama yang masih dibaca skrip
+
+Disimpan karena skrip pembanding/arsip membacanya; angkanya tidak dipakai lagi (sebelum D19/D22).
+
+| Folder | Dibaca oleh |
+|---|---|
+| `hasil_harness/2026-10-31`, `2026-11-01_bc3c21b`, `2026-11-02_S3` | `analisis_lanjut.py`, `analisis_paper.py`, `kumpulkan_dataset_eksperimen.py` |
+| `hasil_harness/2026-11-04_sel_ac4f2e4` | `akurasi_sel.py`, `kumpulkan_dataset_eksperimen.py` |
+| `hasil_ui/` | `konversi_ui.py`, `skor_foto_grin.py`, `koreksi_foto_mock.py`, `kumpulkan_dataset_eksperimen.py` |
+| `hasil_retrieval/2026-11-02` | `analisis_paper.py` |
+| `ulang_foto_mock/` | `koreksi_foto_mock.py`, `kumpulkan_dataset_eksperimen.py` |
+| `bagian_foto/`, `workbook_gabungan/` | `skor_bagian_foto_commons.py`, `skor_workbook_gabungan.py` |
+
+Struktur run harness: `hasil_harness/<tanggal>/rep<n>/<jenis>/<ID>/` berisi `mapping.csv`, `vision.csv`, `hasil_asli.xlsx`,
+`canonical.csv`, `trace.json`, `meta.json`; `RUNLOG_harness.csv` dan `SHA256SUMS.txt` per tanggal.

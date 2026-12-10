@@ -1,0 +1,260 @@
+{
+  "run": "N09",
+  "kind": "atribut",
+  "rep": 1,
+  "file": "dataset_cabai_deskripsi_varietas.xlsx",
+  "sheet": "transposed",
+  "format": "transposed",
+  "header_rows": null,
+  "drive": null,
+  "max_images": 5,
+  "k": 8,
+  "commit": "unknown",
+  "sha256_berkas": "bd7875dd13fa2350105334a40f46ad209a6d7c1ec672c25f21f1e7e6c0913612",
+  "start": "2026-11-17 11:13:14",
+  "s2_keys": [
+    [
+      "Asal",
+      "",
+      "r_5"
+    ],
+    [
+      "Silsilah",
+      "",
+      "r_44"
+    ],
+    [
+      "Golongan varietas",
+      "",
+      "r_16"
+    ],
+    [
+      "Warna mahkota bunga",
+      "",
+      "r_19"
+    ],
+    [
+      "Warna buah tua",
+      "",
+      "r_45"
+    ],
+    [
+      "Tebal kulit buah",
+      "",
+      "r_63"
+    ],
+    [
+      "Berat per buah",
+      "",
+      "r_79"
+    ],
+    [
+      "Daya simpan buah pada suhu 24-27 oC",
+      "",
+      "r_80"
+    ],
+    [
+      "Penciri utama",
+      "",
+      "r_92"
+    ],
+    [
+      "Keunggulan varietas",
+      "",
+      "r_82"
+    ],
+    [
+      "Wilayah adaptasi",
+      "",
+      "r_4"
+    ],
+    [
+      "Ukuran daun Panjang",
+      "",
+      "r_8"
+    ],
+    [
+      "Ukuran daun Lebar",
+      "",
+      "r_87"
+    ],
+    [
+      "Ukuran buah Panjang",
+      "",
+      "r_88"
+    ],
+    [
+      "Ukuran buah Diameter",
+      "",
+      "r_61"
+    ],
+    [
+      "Berat 1000 biji",
+      "",
+      "r_77"
+    ],
+    [
+      "Daya simpan buah pada suhu (25-30 oC)",
+      "",
+      "r_80"
+    ],
+    [
+      "Populasi Tanaman per ha",
+      "",
+      "r_84"
+    ],
+    [
+      "Kebutuhan benih per ha",
+      "",
+      "r_85"
+    ],
+    [
+      "Tinggi tanaman (cm)",
+      "",
+      "r_2"
+    ],
+    [
+      "Habitus tanaman",
+      "",
+      "r_1"
+    ],
+    [
+      "Diameter batang (cm)",
+      "",
+      "r_62"
+    ],
+    [
+      "Warna bunga",
+      "",
+      "r_24"
+    ],
+    [
+      "Kelopak",
+      "",
+      "r_35"
+    ],
+    [
+      "Mahkota",
+      "",
+      "r_19"
+    ],
+    [
+      "Benang sari",
+      "",
+      "r_71"
+    ],
+    [
+      "Umur mulai berbunga (hari)",
+      "",
+      "r_73"
+    ],
+    [
+      "Umur mulai panen (hari)",
+      "",
+      "r_74"
+    ],
+    [
+      "Tebal kulit buah (cm)",
+      "",
+      "r_63"
+    ],
+    [
+      "Daya simpan buah pada suhu kamar (24-27 oC)",
+      "",
+      "r_80"
+    ],
+    [
+      "Hasil buah per hektar (ton)",
+      "",
+      "r_83"
+    ],
+    [
+      "Populasi per hektar (tanaman)",
+      "",
+      "r_84"
+    ],
+    [
+      "Kebutuhan benih per hektar (g)",
+      "",
+      "r_85"
+    ],
+    [
+      "Kelopak Bunga",
+      "",
+      "r_35"
+    ],
+    [
+      "Mahkota Bunga",
+      "",
+      "r_19"
+    ],
+    [
+      "Kepala Putik",
+      "",
+      "r_24"
+    ],
+    [
+      "Kotak Sari",
+      "",
+      "r_66"
+    ],
+    [
+      "Tipe Berbuah",
+      "",
+      "r_32"
+    ],
+    [
+      "Daya simpan buah pada suhu (25-27 oC)",
+      "",
+      "r_80"
+    ],
+    [
+      "Pemohon",
+      "",
+      "r_56"
+    ],
+    [
+      "Pemulia",
+      "",
+      "r_56"
+    ],
+    [
+      "Peneliti",
+      "",
+      "r_56"
+    ],
+    [
+      "Daya simpan buah pada suhu 25 - 27 oC",
+      "",
+      "r_80"
+    ],
+    [
+      "Profil potongan melintang",
+      "",
+      "r_65"
+    ],
+    [
+      "Panjang buah",
+      "",
+      "r_88"
+    ],
+    [
+      "Daya simpan buah pada suhu 27-31 oC",
+      "",
+      "r_80"
+    ]
+  ],
+  "images_discovered": 0,
+  "n_mapping": 80,
+  "n_vision": 0,
+  "fingerprint": "85ab83e654aa32abb090a0d05e0741a90d33f2c73d05740fbbb3bf18b96f0d83",
+  "errors": [
+    "akuisisi 'Pemohon': NOT_CHARACTERISTIC Pemohon adalah data administratif institusi pendaftar, bukan karakter tanaman.",
+    "atribut \"Pemulia\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut 'Pemulia' mengacu pada pemulia tanaman (breeder), yang merupakan metadata varietas/orang. Tidak ada kandidat kanonik yang mewakili pemulia dalam daftar kandidat yang tersedia.",
+    "akuisisi 'Pemulia': NOT_CHARACTERISTIC Pemulia adalah data nama personil pemulia, bukan karakter tanaman.",
+    "atribut \"Peneliti\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut 'Peneliti' berisi nama-nama orang/peneliti pengumpul data, yang merupakan metadata penelitian dan tidak cocok dengan kandidat baris kanonik morfologi atau lokasi yang tersedia.",
+    "akuisisi 'Peneliti': NOT_CHARACTERISTIC Peneliti adalah identitas peneliti yang terlibat, bukan karakter tanaman."
+  ],
+  "status": "ok",
+  "detik": 1326.9
+}

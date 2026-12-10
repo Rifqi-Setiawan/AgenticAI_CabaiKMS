@@ -1,6 +1,6 @@
 # Tech Stack dan Alur Fitur CABAI-KMS
 
-**Audit implementasi: 23 September 2026.** Dokumen ini mengikuti jalur kode yang aktif saat ini. Ia membedakan model generatif, model embedding, dan proses deterministik agar istilah "AI" tidak dipakai untuk semua tahap.
+**Diperbarui 10 Desember 2026.** Dokumen ini mengikuti jalur kode yang aktif saat ini. Ia membedakan model generatif, model embedding, dan proses deterministik agar istilah "AI" tidak dipakai untuk semua tahap.
 
 ## Ringkasan runtime default
 
@@ -13,15 +13,15 @@ Runtime yang dipakai UI saat ini adalah:
 | Parser spreadsheet | `openpyxl`; `pandas` untuk tabel hasil |
 | Backend ingestion | `legacy` |
 | Backend retrieval | ChromaDB HNSW cosine |
-| Model embedding | `BAAI/bge-m3` (sejak D22; sebelumnya `paraphrase-multilingual-MiniLM-L12-v2`) |
-| Gateway model generatif | 9Router melalui API OpenAI-compatible |
-| Model teks | `ag/gemini-3.8-flash-medium` |
-| Model vision | `ag/gemini-3.8-flash-high` |
+| Model embedding | `BAAI/bge-m3` (D22) |
+| Gateway model generatif | Octa Telkomsel melalui API OpenAI-compatible (D28) |
+| Model teks | `gemini-3.8-flash` |
+| Model vision | `gemini-3.8-flash` (mode `two_stage`, D24) |
 | Output terstruktur | Instructor + Pydantic |
 | Akses citra | Google Drive API dengan service account read-only |
 | Reliability | Tenacity, aiolimiter, verifier deterministik, dan trace tersanitasi |
 
-9Router adalah gateway, bukan model. Aplikasi meminta ID model tertentu kepada 9Router; pemilihan akun Antigravity, kuota, dan pergantian akun ditangani oleh 9Router di luar aplikasi.
+Gateway bukan model. Aplikasi meminta ID model `gemini-3.8-flash` kepada gateway OpenAI-compatible yang ditunjuk `NINEROUTER_BASE_URL` (nama variabel dipertahankan untuk kompatibilitas). Octa hanya bisa diakses dari IP Indonesia, sehingga run yang memanggil LLM dijalankan dari PC dengan `scripts/jalankan_lokal_octa.sh`.
 
 ## Alur end-to-end
 
@@ -55,19 +55,19 @@ Upload .xlsx
 | Orkestrasi | LangGraph, `src/orchestrator/graph.py` | Menjalankan node `source_ingestion -> schema_matching_tabular -> drive_crawler? -> vision_classification? -> finalization`. Node bertanda `?` dilewati bila tidak diperlukan. | Tidak ada pada orkestratornya |
 | Checkpoint dan resume | LangGraph SQLite saver, `sqlite3` | Menyimpan state antarnode memakai `run_id` sebagai thread ID. Resume menolak sumber atau konfigurasi yang fingerprint-nya berbeda. | Tidak ada |
 | Parsing default | `openpyxl`, `src/agents/schema_matching/source_parsing.py`, `src/ingestion/runtime_source.py` | Mendukung row-oriented dengan 1/2 header dan transposed dengan anchor `Karakter`. Menjaga posisi nilai terhadap varietas. | Tidak ada |
-| Pemahaman struktur opt-in | Profiler `openpyxl`, Pydantic, `src/ingestion/*` | `source-ir-gated` atau shadow membangun fakta sel, meminta proposal struktur, memverifikasinya secara geometrik, lalu mempromosikan Source IR hanya jika parity terhadap parser legacy tepat `MATCH`. | Model teks 9Router; hanya ketika backend/flag ini diaktifkan |
+| Pemahaman struktur opt-in | Profiler `openpyxl`, Pydantic, `src/ingestion/*` | `source-ir-gated` atau shadow membangun fakta sel, meminta proposal struktur, memverifikasinya secara geometrik, lalu mempromosikan Source IR hanya jika parity terhadap parser legacy tepat `MATCH`. | Model teks gateway; hanya ketika backend/flag ini diaktifkan |
 | Deteksi kolom varietas | sentence-transformers, cosine similarity, `anchor.py` | Membandingkan embedding nama header dengan frasa konsep varietas; kandidat terbaik harus melewati threshold `0.7`. | Model embedding; bukan LLM generatif |
 | Memuat skema kanonik | `openpyxl`, YAML, Pydantic, `canonical.py` | Membaca baris kanonik dari template, domain, stable `canonical_key`, contoh nilai, dan alias. | Tidak ada |
 | Exact-name resolution | Normalisasi string Python, `exact_match.py` | Label atau alias yang sama setelah trim, normalisasi whitespace, dan casefold serta hanya dimiliki satu row langsung dipetakan dengan confidence `1.0`. Retrieval dan LLM dilewati. Konflik alias masuk jalur semantik. | Tidak ada |
 | Retrieval kandidat | sentence-transformers, ChromaDB; opsi exact memakai NumPy | Mengambil kandidat berdasarkan cosine distance. Backend default adalah ANN Chroma; backend `exact` menghitung cosine terhadap semua row di memori. | Model embedding; bukan LLM generatif |
 | Header-only retrieval fallback | `pipeline_runner._retrieve_with_header_fallback()` | Query utama memakai nama, konteks, contoh nilai, dan tipe. Bila contoh nilai tersedia dan top-k lengkap, query kedua memakai header/konteks tanpa contoh nilai dengan `k=10`. Kandidat digabung per row memakai distance terbaik lalu diurutkan kembali. | Model embedding; bukan LLM generatif |
-| Reranking schema | Instructor, Pydantic `SchemaMapping`, OpenAI SDK, `reranking.py`, `providers.py` | Hanya menerima kandidat hasil retrieval, lalu memilih satu row atau `NULL`, confidence, reasoning, dan flag normalisasi. Output divalidasi terhadap kontrak Pydantic. | `ag/gemini-3.8-flash-medium` via 9Router |
+| Reranking schema | Instructor, Pydantic `SchemaMapping`, OpenAI SDK, `reranking.py`, `providers.py` | Hanya menerima kandidat hasil retrieval, lalu memilih satu row atau `NULL`, confidence, reasoning, dan flag normalisasi. Output divalidasi terhadap kontrak Pydantic. | `gemini-3.8-flash` via gateway |
 | Mapping verifier | Python deterministik, `mapping_verifier.py` | Memeriksa target berada di skema/candidate set, candidate unik dan terurut, format konsisten, serta invariants exact-name. Hard violation menjadi `REJECT`/`NO_WRITE`; warning tidak otomatis membatalkan mapping. | Tidak ada |
 | Selective acceptance | `review_queue.py` | `AUTO_ACCEPT` hanya untuk mapping non-NULL, confidence minimal `0.6`, dan tanpa `error_trace`. `NULL` atau confidence rendah menjadi `REVIEW`; mapping hilang/hard reject menjadi `NO_WRITE`. Telemetri sukses di `provider_trace` tidak memicu review. | Tidak ada |
 | Normalisasi nilai | Regex dan rule Python, `normalize.py` | Merapikan token kosong, desimal koma, dash rentang, separator multi-value, whitespace, dan exact vocabulary matching. Nilai yang tidak aman dikonversi dipertahankan dengan catatan. | Tidak ada |
 | Penulisan workbook | `openpyxl`, `output_builder.py` | Menyalin template, membuat kolom varietas input, dan hanya menulis mapping `AUTO_ACCEPT`. Beberapa observasi untuk varietas/atribut sama digabung dengan `; `. | Tidak ada |
 | Drive crawler | Google Drive API v3, service account, `drive_crawler.py` | Melakukan listing flat pada anak langsung folder, pagination, dan filter MIME `image/*`; tidak menelusuri subfolder. | Tidak ada |
-| Klasifikasi citra | Instructor, Pydantic `VisionResult`, OpenAI-compatible multimodal request | Mengirim bytes foto, nama file, dan deskripsi varietas dari template. Nama file hanya petunjuk. Model mengembalikan bagian tanaman, varietas, status, confidence, dan bukti visual. | `ag/gemini-3.8-flash-high` via 9Router |
+| Klasifikasi citra | Instructor, Pydantic `VisionResult`, OpenAI-compatible multimodal request | Tahap 1 mengirim bytes foto, daftar varietas run, dan deskripsi morfologinya, tanpa nama file. Model mengembalikan bagian tanaman, varietas, status, confidence, dan bukti visual. Tahap 2 mencocokkan nama file ke registri secara deterministik; fusi menandai kontradiksi sebagai REVIEW_MISMATCH. | `gemini-3.8-flash` via gateway |
 | Penulisan hasil vision | `tabular_update.py` | URL Drive ditulis hanya untuk status `KNOWN`, varietas yang ada di output, dan row `Gambar Daun/Batang/Buah/Bunga` yang ditemukan. `OTHER`, `UNCERTAIN`, atau hasil gagal tidak ditulis. | Tidak ada setelah hasil model diterima |
 | Manual review | Streamlit, JSONL append-only, `review_queue.py`, `3_Hasil.py` | Reviewer dapat approve, revise ke `canonical_key`, atau `NO_MATCH`. Koreksi direplay dari workbook asli setelah semua item selesai. | Tidak ada; retrieval, LLM, verifier, dan vision tidak diulang |
 | Evaluasi | pandas/openpyxl, kontrak anotasi dan kalibrasi di `eval/` dan `src/schema/` | Membuat tabel untuk label manusia, stable mapping ID, validasi anotasi, split workbook, dan analisis selective risk. Belum menghasilkan klaim akurasi final. | Pipeline pembentuk prediksi dapat memakai LLM; penilaian gold harus dilakukan manusia |
@@ -120,15 +120,15 @@ Pada format transposed, baris tanpa label atribut di kolom pertama dilewati. Pos
 
 ## Model yang dipakai dan pada step apa
 
-### Runtime 9Router yang aktif
+### Runtime gateway yang aktif
 
 | Model | Jenis | Dipakai pada step | Kapan tidak dipanggil |
 |---|---|---|---|
-| `ag/gemini-3.8-flash-medium` | LLM teks | Reranking atribut yang tidak selesai melalui exact-name; juga Structure Understanding bila `source-ir-gated` atau structure shadow diaktifkan | Exact-name unik; parser legacy biasa; normalisasi; verifier; review/replay |
-| `ag/gemini-3.8-flash-high` | Model vision/multimodal | Klasifikasi setiap foto yang ditemukan Drive | Folder Drive kosong, tidak ada gambar, atau tahap vision dilewati |
+| `gemini-3.8-flash` | LLM teks | Reranking atribut yang tidak selesai melalui exact-name; juga Structure Understanding bila `source-ir-gated` atau structure shadow diaktifkan | Exact-name unik; parser legacy biasa; normalisasi; verifier; review/replay |
+| `gemini-3.8-flash` | Model vision/multimodal | Klasifikasi setiap foto yang ditemukan Drive | Folder Drive kosong, tidak ada gambar, atau tahap vision dilewati |
 | `BAAI/bge-m3` (D22) | Model embedding lokal | Deteksi anchor varietas, embedding skema kanonik, retrieval profil lengkap, dan retrieval header-only | Bukan model generatif; tidak menghasilkan keputusan akhir mapping |
 
-Mode 9Router tidak otomatis jatuh ke provider legacy. Bila request 9Router gagal, reliability layer mengklasifikasikan error, melakukan retry hanya untuk kegagalan transien, lalu fail closed ke review/no-write sesuai konteks.
+Mode gateway tidak otomatis jatuh ke provider legacy. Bila request gateway gagal, reliability layer mengklasifikasikan error, melakukan retry hanya untuk kegagalan transien, lalu fail closed ke review/no-write sesuai konteks.
 
 ### Provider legacy yang masih tersedia untuk rollback eksplisit
 
@@ -140,21 +140,21 @@ Mode 9Router tidak otomatis jatuh ke provider legacy. Bila request 9Router gagal
 | Vision second voter, opsional | OpenRouter `qwen/qwen2.5-vl-72b-instruct` | Consensus hanya bila diminta melalui API Python dalam mode legacy |
 | Vision second-voter fallback | Ollama `qwen2.5-vl:7b` | Fallback untuk second voter OpenRouter |
 
-Legacy hanya aktif bila `CABAI_KMS_TEXT_PROVIDER=legacy` dan/atau `CABAI_KMS_VISION_PROVIDER=legacy` dipilih eksplisit. UI default tidak meminta consensus. Dalam mode 9Router, consensus selalu dinonaktifkan karena memanggil model yang sama melalui akun berbeda bukan voting model independen.
+Legacy hanya aktif bila `CABAI_KMS_TEXT_PROVIDER=legacy` dan/atau `CABAI_KMS_VISION_PROVIDER=legacy` dipilih eksplisit. UI default tidak meminta consensus. Dalam mode gateway, consensus selalu dinonaktifkan.
 
 ## Data yang keluar dari mesin
 
 | Tujuan | Data yang dikirim |
 |---|---|
-| 9Router text | Nama atribut, konteks header, contoh nilai terbatas, tipe data, dan daftar kandidat kanonik; pada Structure Understanding opt-in, compact worksheet evidence dan range tambahan yang dibatasi |
-| 9Router vision | Bytes citra, MIME type, nama file, serta deskripsi varietas yang dibaca dari template |
+| Gateway text | Nama atribut, konteks header, contoh nilai terbatas, tipe data, dan daftar kandidat kanonik; pada Structure Understanding opt-in, compact worksheet evidence dan range tambahan yang dibatasi |
+| Gateway vision | Bytes citra, MIME type, daftar varietas run, dan deskripsi morfologinya; nama file tidak dikirim (D24) |
 | Google Drive API | Kredensial service account pada proses autentikasi dan permintaan metadata/download file sesuai folder yang diberikan |
 
 Model embedding berjalan melalui sentence-transformers pada runtime lokal setelah model tersedia di cache. Workbook penuh tidak dikirim ke reranker schema; model menerima profil per atribut dan kandidat yang sudah dibatasi. API key tidak disimpan dalam checkpoint LangGraph atau output workbook.
 
 ## Reliability dan observability
 
-- OpenAI SDK untuk 9Router memakai `max_retries=0`; retry transport dikendalikan aplikasi.
+- OpenAI SDK untuk gateway memakai `max_retries=0`; retry transport dikendalikan aplikasi.
 - Tenacity mengulang timeout/koneksi, 408/409/429, dan 5xx hingga maksimum tiga attempt dengan exponential backoff. Error autentikasi, konfigurasi, model tidak ditemukan, atau request permanen berhenti cepat.
 - Provider helper meneruskan `max_retries=2` kepada Instructor untuk repair output terstruktur. Di luar itu, verifier aplikasi dapat mengulang pemanggilan kontrak maksimal dua kali lagi setelah `ValidationError`. Keduanya berbeda dari retry transport.
 - `CABAI_KMS_TEXT_RPM` dan `CABAI_KMS_VISION_RPM` mengaktifkan limiter attempt per proses; nilai kosong berarti tidak dibatasi oleh aplikasi.
@@ -171,12 +171,12 @@ Model embedding berjalan melalui sentence-transformers pada runtime lokal setela
 | Parsing dan posisi data | `src/agents/schema_matching/source_parsing.py`, `src/ingestion/runtime_source.py` |
 | Exact/retrieval/reranking | `src/agents/schema_matching/exact_match.py`, `retrieval.py`, `reranking.py` |
 | Verifier dan acceptance | `src/agents/schema_matching/mapping_verifier.py`, `review_queue.py` |
-| Provider 9Router/legacy | `src/llm/openai_compatible.py`, `providers.py`, `vision_providers.py` |
+| Provider gateway/legacy | `src/llm/openai_compatible.py`, `providers.py`, `vision_providers.py` |
 | Vision dan Drive | `src/agents/vision_classification.py`, `drive_crawler.py`, `tabular_update.py` |
 | Normalisasi/output | `src/agents/schema_matching/normalize.py`, `src/ui/output_builder.py` |
 | Kontrak data | `src/schema/contracts.py`, `src/schema/state.py` |
 
-Untuk konfigurasi, batas input, cara menjalankan UI, review, evaluasi, dan troubleshooting, lanjutkan ke [PROJECT_GUIDE.md](PROJECT_GUIDE.md). Untuk operasi demo 9Router, lihat [DEMO_RUNBOOK.md](DEMO_RUNBOOK.md).
+Untuk konfigurasi, batas input, cara menjalankan UI, review, evaluasi, dan troubleshooting, lanjutkan ke [PROJECT_GUIDE.md](PROJECT_GUIDE.md). Untuk operasi demo, lihat [DEMO_RUNBOOK.md](DEMO_RUNBOOK.md).
 
 ## Skema kanonik dinamis dan katalog atribut (opsional)
 

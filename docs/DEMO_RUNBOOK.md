@@ -3,15 +3,15 @@
 ## Pre-demo
 
 1. Buat/aktifkan environment dan instal `requirements.txt`.
-2. Pastikan instance 9Router lokal atau VPS aktif dan endpoint OpenAI-compatible-nya dapat dijangkau.
-3. Buat `.env` dari `.env.example` hanya bila belum ada. Isi `NINEROUTER_BASE_URL` dengan endpoint yang berakhiran `/v1` dan `NINEROUTER_API_KEY` secara manual; jangan commit `.env`. Pertahankan model teks `ag/gemini-3.8-flash-medium` dan model vision `ag/gemini-3.8-flash-high`.
+2. Jalankan demo dari jaringan Indonesia: gateway Octa (`https://octa.telkomsel.com/v1`) menolak akses dari luar Indonesia, termasuk dari VPS.
+3. Buat `.env` dari `.env.example` hanya bila belum ada. Isi `NINEROUTER_BASE_URL` dengan endpoint yang berakhiran `/v1` dan `NINEROUTER_API_KEY` secara manual; jangan commit `.env`. Model teks dan vision sama-sama `gemini-3.8-flash` (D28).
 4. Jalankan `.\.venv\Scripts\python.exe -B -m scripts.ninerouter_preflight`. Preflight harus lulus untuk reachability, `/v1/models`, structured text, dan multimodal vision.
 5. Siapkan service-account Drive read-only dan bagikan folder kepada service account sebagai Viewer.
 6. Gunakan sampel `.xlsx` yang telah diperiksa, misalnya `data/samples/sample_transposed_sintetis.xlsx`.
-7. Opsional: siapkan folder datar berisi beberapa citra tanaman yang nama/varietasnya sesuai skenario demo.
+7. Opsional: siapkan folder datar berisi beberapa citra tanaman dari varietas di workbook demo.
 8. Jalankan `streamlit run src/ui/app.py` dan periksa panel **Runtime readiness**. Panel tidak melakukan network health check.
 
-9Router mengelola routing, kuota, dan account fallback untuk tiga akun Antigravity. CABAI-KMS tidak memilih akun. Secondary vision consensus dinonaktifkan dalam mode 9Router karena semua akun melayani model yang sama; hasil tetap melewati validasi, abstention, dan manual review.
+Secondary vision consensus dinonaktifkan dalam mode gateway; hasil tetap melewati validasi, abstention, dan manual review. Model visi tidak menerima nama file (D24); nama file hanya dicocokkan ke registri oleh kode.
 
 ## Live demo
 
@@ -34,6 +34,6 @@
 - Runtime/API menyediakan `resume_pipeline_ui()`, tetapi Streamlit tidak memiliki tombol Resume dan tidak otomatis melanjutkan setelah browser/proses restart.
 - Jangan mengganti model ketika preflight gagal. Laporkan kategori tersanitasi dan perbaiki connectivity, auth, model availability, request format, structured-output, rate-limit, timeout, atau dukungan multimodal.
 
-Rollback legacy harus eksplisit: set `CABAI_KMS_TEXT_PROVIDER=legacy` dan `CABAI_KMS_VISION_PROVIDER=legacy`, lalu isi key provider lama yang relevan. Mode 9Router tidak pernah otomatis memanggil Groq, Gemini langsung, OpenRouter, atau Ollama.
+Rollback legacy harus eksplisit: set `CABAI_KMS_TEXT_PROVIDER=legacy` dan `CABAI_KMS_VISION_PROVIDER=legacy`, lalu isi key provider lama yang relevan. Mode gateway tidak pernah otomatis memanggil Groq, Gemini langsung, OpenRouter, atau Ollama.
 
-Runbook ini tidak menyatakan metrik akurasi model. Evaluasi manusia/Phase 7C2B tetap ditunda.
+Runbook ini tidak menyatakan metrik akurasi model; hasil evaluasi ada di `docs/SKOR METRIKS EVALUASI.md`.

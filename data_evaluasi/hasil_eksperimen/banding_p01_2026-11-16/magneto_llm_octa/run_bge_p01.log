@@ -1,0 +1,8 @@
+C:\Users\Rifqi\AppData\Local\Temp\cvm\Lib\site-packages\fuzzywuzzy\fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-m3: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-m3'.
+Attempting to load HuggingFace model 'BAAI/bge-m3'...
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 10893.64it/s]
+Successfully loaded HuggingFace model 'BAAI/bge-m3' on cpu
+Applying LLM reranker
+{"metode": "MagnetoLLM (bge-m3 + Gemini)", "ambang_dev_d27": 0.85, "detik": 4219.4, "llm_panggilan": 218, "llm_coba_ulang": 0, "uji_precision": 0.86, "uji_recall": 0.845, "uji_f1": 0.852, "uji_recall_null": 0.95, "uji_oracle_precision": 0.86, "uji_oracle_recall": 0.845, "uji_oracle_f1": 0.852, "uji_oracle_recall_null": 0.95, "ambang_oracle_uji": 0.85}

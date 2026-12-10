@@ -1,0 +1,13 @@
+=== mulai: Tue Nov 17 10:54:03 WIB 2026  kode: c0c866a (ekspor)
+produksi schema_rows_ext SEBELUM: approved:8 provisional:31 
+migrasi: ['0001', '0002', '0003', '0004', '0005', '0006', '0007']
+api eval siap
+R02 rep 1 ok 522.0 s
+N07 rep 1 ok 418.5 s
+N08 rep 1 gagal 0.6 s
+N08 rep 1 ok 201.9 s
+N09 rep 1 ok 1326.9 s
+P01 rep 1 ok 3217.2 s
+baris akhir: 72
+produksi schema_rows_ext SESUDAH: approved:8 provisional:31 
+=== SELESAI: Tue Nov 17 12:29:03 WIB 2026

@@ -1,6 +1,6 @@
 # Panduan Lengkap CABAI-KMS Akuisisi
 
-**Audit implementasi: 23 September 2026.** Dokumen ini menjelaskan apa yang benar-benar tersedia pada kode saat audit. Nama model dan nilai default di sini adalah konfigurasi kode, bukan jaminan ketersediaan layanan eksternal. Catatan eksperimen Juli 2026 tetap disimpan sebagai riwayat. Ringkasan per fitur tersedia di [TECH_STACK_AND_FLOWS.md](TECH_STACK_AND_FLOWS.md).
+**Diperbarui 10 Desember 2026.** Dokumen ini menjelaskan apa yang tersedia pada kode saat ini. Nama model dan nilai default di sini adalah konfigurasi kode, bukan jaminan ketersediaan layanan eksternal. Hasil evaluasi terbaru ada di [SKOR METRIKS EVALUASI.md](SKOR%20METRIKS%20EVALUASI.md). Ringkasan per fitur tersedia di [TECH_STACK_AND_FLOWS.md](TECH_STACK_AND_FLOWS.md).
 
 ## Daftar isi
 
@@ -39,11 +39,11 @@ Ini adalah **prototipe penelitian**, bukan sistem produksi, API backend, atau pl
 | Anchor varietas | Aktif, embedding header, ambang similarity `0.7` |
 | Exact-name resolution | Label/alias eksplisit yang unik diselesaikan sebelum retrieval; konflik nama bersifat `AMBIGUOUS` dan jatuh ke jalur semantik |
 | Retrieval | Chroma HNSW cosine tetap default; exact exhaustive cosine tersedia sebagai opt-in; diinisialisasi lazy; default top-k `8`; profil lengkap digabung dengan header-only fallback `k=10` |
-| Reranking | Aktif melalui 9Router dengan model teks `ag/gemini-3.8-flash-medium`; output Instructor/Pydantic; legacy Groq → Ollama hanya rollback eksplisit |
+| Reranking | Aktif melalui gateway OpenAI-compatible (Octa, D28) dengan model teks `gemini-3.8-flash`; output Instructor/Pydantic; legacy Groq → Ollama hanya rollback eksplisit |
 | Mapping Verifier | Phase 7C1 aktif; deterministik, tanpa LLM, mengumpulkan evidence dan memblokir hanya pelanggaran hard invariant |
 | Normalisasi | Aktif, deterministik; bukan ekstraksi/penalaran bebas oleh LLM |
 | Google Drive | Aktif, service account read-only, daftar foto anak langsung folder |
-| Vision | Aktif melalui 9Router dengan `ag/gemini-3.8-flash-high`; single-voter tervalidasi; consensus hanya tersedia pada API Python dalam mode legacy |
+| Vision | Aktif melalui gateway yang sama dengan `gemini-3.8-flash`; mode `two_stage` (D24): model tidak menerima nama file, nama file dicocokkan ke registri oleh kode lalu dibandingkan di fusi; single-voter tervalidasi; consensus hanya tersedia pada API Python dalam mode legacy |
 | Penulisan Excel | Aktif, varietas dari input, URL citra untuk hasil `KNOWN` |
 | Retry dan validasi ulang | Dipakai runner UI melalui reliability wrappers |
 | Rate limiter | Terintegrasi opsional pada runner UI; limiter teks dan vision terpisah per run |
@@ -212,7 +212,7 @@ project/
 | `agents/schema_matching/normalize.py` | Pembersihan notasi dan pencocokan vocabulary konservatif |
 | `agents/schema_matching/review_queue.py` | Event log enqueue/approve/revise serta patch error trace |
 | `agents/drive_crawler.py` | Autentikasi service account, normalisasi folder ID, pagination dan filter MIME |
-| `agents/vision_classification.py` | Deskripsi varietas, petunjuk filename, download citra, klasifikasi/consensus |
+| `agents/vision_classification.py` | Deskripsi varietas, klasifikasi visual buta nama file (D24), sinyal nama file deterministik, download citra |
 | `agents/tabular_update.py` | Penulisan URL citra tanpa menambah kolom varietas |
 | `llm/providers.py`, `llm/vision_providers.py` | Klien provider melalui instructor dan penanganan fallback |
 | `reliability/retry.py`, `rate_limit.py` | Backoff dan pembatas permintaan opsional |
@@ -365,16 +365,16 @@ Jika environment sudah tersedia, gunakan terlebih dahulu; jangan membuat ulang a
 |---|---|---|
 | `CABAI_KMS_TEXT_PROVIDER` | Pilihan provider teks | `9router`; gunakan `legacy` hanya untuk rollback eksplisit |
 | `CABAI_KMS_VISION_PROVIDER` | Pilihan provider vision | `9router`; secondary consensus dinonaktifkan |
-| `NINEROUTER_BASE_URL` | Endpoint OpenAI-compatible lokal atau VPS | Default `http://127.0.0.1:20128/v1`; VPS HTTPS didukung; wajib berakhiran `/v1` |
-| `NINEROUTER_API_KEY` | API key 9Router | Wajib di mode 9Router; jangan commit `.env` |
-| `NINEROUTER_TEXT_MODEL` | Model teks 9Router | Wajib persis `ag/gemini-3.8-flash-medium` |
-| `NINEROUTER_VISION_MODEL` | Model vision 9Router untuk klasifikasi citra | Wajib persis `ag/gemini-3.8-flash-high` |
-| `NINEROUTER_TIMEOUT_SECONDS` | Timeout request 9Router | `60`; wajib positif |
+| `NINEROUTER_BASE_URL` | Endpoint gateway OpenAI-compatible | Default `https://octa.telkomsel.com/v1` (hanya dari IP Indonesia); wajib berakhiran `/v1` |
+| `NINEROUTER_API_KEY` | API key gateway | Wajib di mode `9router`; jangan commit `.env` |
+| `NINEROUTER_TEXT_MODEL` | Model teks | Wajib persis `gemini-3.8-flash` |
+| `NINEROUTER_VISION_MODEL` | Model vision untuk klasifikasi citra | Wajib persis `gemini-3.8-flash` |
+| `NINEROUTER_TIMEOUT_SECONDS` | Timeout request gateway | `60`; wajib positif |
 | `GROQ_API_KEY` | Provider teks legacy utama | Hanya `legacy`; jika kosong/gagal, mencoba Ollama |
 | `OLLAMA_BASE_URL` | Endpoint fallback teks dan vision | `http://localhost:11434/v1` |
 | `GOOGLE_API_KEY` | Gemini vision legacy | Hanya dibutuhkan dalam mode `legacy` |
 | `GEMINI_MODEL_NAME` | Nama model vision Gemini | `gemini-flash-latest`, dibaca saat import |
-| `OPENROUTER_API_KEY` | Voter kedua consensus legacy | Tidak pernah dipakai dalam mode 9Router |
+| `OPENROUTER_API_KEY` | Voter kedua consensus legacy | Tidak pernah dipakai dalam mode `9router` |
 | `GOOGLE_DRIVE_CREDENTIALS_PATH` | JSON service account Drive | Wajib untuk akses Drive; bukan OAuth client JSON |
 | `GOOGLE_DRIVE_FOLDER_ID` | Folder default bagi `list_images()` | Boleh ID/URL; UI tetap perlu input folder secara eksplisit |
 | `CABAI_KMS_TEXT_RPM` | Batas attempt provider schema-matching per menit | Kosong/tidak ada: disabled; wajib angka positif bila diisi |
@@ -454,7 +454,7 @@ dapat mengubah keputusan legacy `REVIEW` menjadi `AUTO_ACCEPT`. Soft verifier
 acceptance lama. Dataset kalibrasi dapat dibangun melalui
 `eval/mapping_verifier_dataset.py`; gold hanya dimasukkan bila diberikan eksplisit.
 
-Runtime default memakai model teks 9Router `ag/gemini-3.8-flash-medium` untuk reranking dan pemahaman struktur opt-in, serta model vision 9Router `ag/gemini-3.8-flash-high` untuk klasifikasi foto. Nama model legacy yang menjadi konstanta kode adalah teks Groq `openai/gpt-oss-120b`, teks Ollama `llama3.1:8b`, voter kedua OpenRouter `qwen/qwen2.5-vl-72b-instruct`, dan fallback vision Ollama `qwen2.5-vl:7b`; vision utama legacy memakai `GEMINI_MODEL_NAME` dengan default `gemini-flash-latest`. Embedding lokal menggunakan `BAAI/bge-m3` (D22; sebelumnya `paraphrase-multilingual-MiniLM-L12-v2`) dan bukan LLM generatif.
+Runtime default memakai satu model, `gemini-3.8-flash` lewat gateway Octa (D28), untuk reranking, pemahaman struktur opt-in, dan klasifikasi foto. Nama model legacy yang menjadi konstanta kode adalah teks Groq `openai/gpt-oss-120b`, teks Ollama `llama3.1:8b`, voter kedua OpenRouter `qwen/qwen2.5-vl-72b-instruct`, dan fallback vision Ollama `qwen2.5-vl:7b`; vision utama legacy memakai `GEMINI_MODEL_NAME` dengan default `gemini-flash-latest`. Embedding lokal menggunakan `BAAI/bge-m3` (D22) dan bukan LLM generatif.
 
 `.env` dimuat ketika modul provider/crawler diimpor. Restart aplikasi setelah mengganti konfigurasi. Lihat [DRIVE_SETUP.md](DRIVE_SETUP.md) untuk pengaturan akun dan akses folder.
 
@@ -636,10 +636,10 @@ Tidak ada klaim precision/recall/F1 atau akurasi vision berdasarkan keberadaan f
 - Retry tenacity hanya mengulang provider error yang eksplisit transien, default maksimum tiga attempt aplikasi, dengan backoff dasar 1 detik dan maksimum 10 detik. Error konfigurasi/request permanen berhenti pada attempt pertama tanpa backoff.
 - Transport dan revisi kontrak terpisah. Provider transien yang habis setelah tiga attempt langsung masuk safe no-write dengan `provider_retry_exhausted`; konfigurasi/request permanen memakai `provider_configuration_error`/`provider_request_error`. Ketiganya tidak memasuki loop revisi kontrak.
 - `ValidationError`/output terstruktur invalid tetap dapat memakai verifier aplikasi: satu pemanggilan awal ditambah maksimum dua revisi (`contract_revision_exhausted` bila semuanya gagal). Di dalam satu pemanggilan tersebut provider juga meneruskan `max_retries=2` kepada Instructor untuk repair kontrak; mekanisme ini terpisah dari retry transport.
-- Angka tersebut adalah attempt yang dikontrol aplikasi. Pada mode 9Router tidak ada fallback ke provider legacy. Dalam satu attempt teks mode legacy, fallback Groq ke Ollama dapat dijalankan. Instructor dapat melakukan revisi kontrak yang dicatat terpisah dari retry transport aplikasi.
+- Angka tersebut adalah attempt yang dikontrol aplikasi. Pada mode gateway tidak ada fallback ke provider legacy. Dalam satu attempt teks mode legacy, fallback Groq ke Ollama dapat dijalankan. Instructor dapat melakukan revisi kontrak yang dicatat terpisah dari retry transport aplikasi.
 - `safe_rerank()` menangani mapping gagal/NULL/low-confidence. `safe_classify_image()` mencoba download, klasifikasi, dan mencatat kegagalan/`UNCERTAIN`.
 - `RateLimiter` teks/vision dibuat per run dari konfigurasi RPM environment bila diaktifkan, dipakai ulang untuk semua attempt yang sesuai, dan tetap process-local. Limiter injeksi caller tidak ditutup runner.
-- Pada mode 9Router, vision memakai satu model tervalidasi tanpa fallback legacy atau second voter. Pada mode legacy, Gemini utama tidak memiliki fallback sendiri; OpenRouter → Ollama hanya jalur voter kedua ketika consensus diminta eksplisit.
+- Pada mode gateway, vision memakai satu model tervalidasi tanpa fallback legacy atau second voter. Pada mode legacy, Gemini utama tidak memiliki fallback sendiri; OpenRouter → Ollama hanya jalur voter kedua ketika consensus diminta eksplisit.
 
 Graf runtime berurutan `source_ingestion -> schema_matching_tabular -> drive_crawler? -> vision_classification? -> finalization`. Ingestion, Drive, tabular write, dan finalization adalah node workflow deterministik; AI hanya dipakai oleh struktur ketika backend terkait diaktifkan, reranker untuk atribut unresolved, dan klasifikasi vision. Tanpa folder Drive, dua node multimodal dilewati sepenuhnya.
 
@@ -673,7 +673,7 @@ Seluruh suite, termasuk percobaan koneksi localhost untuk fallback:
 
 Marker `llm_fallback_live` menguji koneksi fallback nyata yang diharapkan gagal saat server Ollama tidak berjalan. Baca tes sebelum menjalankannya pada mesin dengan Ollama aktif. Sebagian besar tes agen memakai klien mock/injeksi; `test_ui.py` memakai `Streamlit AppTest`, bukan browser end-to-end dengan API produksi.
 
-Marker `ninerouter_live` bersifat opt-in dan memeriksa endpoint, daftar model, structured text, serta request vision multimodal nyata. Jalankan hanya ketika 9Router dapat dijangkau dan key tersedia.
+Marker `ninerouter_live` bersifat opt-in dan memeriksa endpoint, daftar model, structured text, serta request vision multimodal nyata. Jalankan hanya dari jaringan Indonesia ketika gateway dapat dijangkau dan key tersedia.
 
 Kelompok tes mencakup skema/kontrak, indexing/retrieval/anchor, reranking/normalisasi/review, Drive/vision/provider, penulisan output, retry/limiter/verifier/wrappers, graf/resume, dan halaman UI. `test_source_parsing.py` menguji header satu/dua baris serta sampel lama. `test_pipeline_runner.py` memeriksa alur parsing sampai bytes Excel dan kesamaan preview dengan workbook yang dibaca ulang, dengan provider/index/checkpoint mock; ini belum membuktikan akurasi model atau integrasi seluruh layanan nyata.
 
@@ -693,7 +693,7 @@ Perintah di atas memverifikasi kode lokal sesuai marker yang dipilih. Bukti laya
 | Foto tidak ditulis | Periksa `KNOWN`, kecocokan nama varietas output, label baris Gambar, dan log alasan penolakan |
 | Folder `.env` terisi tetapi vision dilewati | UI tidak memakai folder env sebagai fallback; isi URL/ID pada form |
 | Kredensial/Drive 404 | Periksa path JSON service account, ID folder, dan sharing Viewer; jangan tempel isi private key pada log |
-| 9Router connectivity/auth/model error | Jalankan `python -B -m scripts.ninerouter_preflight`; periksa endpoint `/v1`, key, model wajib, kuota/account di 9Router, timeout, dan dukungan multimodal |
+| Gateway connectivity/auth/model error | Jalankan `python -B -m scripts.ninerouter_preflight` dari jaringan Indonesia; periksa endpoint `/v1`, key, model wajib, timeout, dan dukungan multimodal. Dari VPS preflight gagal karena geoblok Octa |
 | Groq/Gemini/Ollama error | Hanya relevan pada rollback `legacy`; periksa key, endpoint lokal, model, dan kuota provider terkait |
 | Embedding lambat/gagal di awal | Periksa cache model, akses unduhan, dan kompatibilitas dependensi embedding |
 | Mengubah alias/domain tidak mengubah retrieval | Restart aplikasi; fingerprint representasi akan memicu rebuild indeks. Gunakan `ensure_indexed(force=True)` jika indeks berasal dari versi lama |
@@ -701,7 +701,7 @@ Perintah di atas memverifikasi kode lokal sesuai marker yang dipilih. Bukti laya
 
 ## 12. Keterbatasan dan pekerjaan lanjutan
 
-Temuan berikut adalah batas implementasi, **bukan fitur yang diperbaiki dalam audit dokumentasi ini**:
+Batas implementasi saat ini:
 
 1. **Review dan replay kini interaktif untuk run aktif.** `REVIEW` dan `NO_WRITE` tetap tidak menulis pada run awal; keputusan manusia pada item `REVIEW` dapat diterapkan deterministik ke salinan output asli. Persistensi snapshot run lintas restart dan review historis belum tersedia.
 2. **CSV belum didukung dan tidak ditawarkan UI.** Runner dan uploader hanya menerima `.xlsx`. Phase 4 dapat merepresentasikan judul sebelum tabel, header bertingkat, merge, dan layout transposed setelah verifikasi; jalur itu sudah terintegrasi melalui `source_ingestion` untuk shadow dan `source-ir-gated`, tetapi gate produksi saat ini hanya mempromosikan hasil yang tepat setara dengan referensi legacy. Coverage Source IR tetap perlu diverifikasi ulang ketika fixture atau parser berubah.
@@ -710,12 +710,12 @@ Temuan berikut adalah batas implementasi, **bukan fitur yang diperbaiki dalam au
 5. **Resume masih coarse-grained dan lokal.** LangGraph sudah mengoordinasikan runtime nyata, tetapi checkpoint hanya tersedia antarnode; crash di tengah schema matching atau loop vision dapat mengulang node yang belum selesai. SQLite lokal belum memberi layanan resume multi-user.
 6. **Rate limiter runner bersifat opsional dan process-local.** Ia membatasi attempt provider yang terlihat aplikasi, bukan seluruh request internal SDK atau kuota global lintas worker. Klasifikasi kegagalan memakai status/tipe terstruktur yang tersedia, tetapi tidak dapat menjamin klasifikasi sempurna ketika SDK hanya memberi error generik.
 7. **Observability tetap lokal dan sederhana.** Trace mencakup terminal provider failure, note normalisasi, dan alasan vision non-write, tetapi belum merupakan distributed tracing atau event system persisten.
-8. **Vision berlandaskan varietas template.** Nama input bisa berbeda dari referensi; belum ada crosswalk spesies/varietas, dan tidak ada numeric confidence gate tambahan pada penulisan foto `KNOWN`.
+8. **Pengenalan varietas dari foto masih lemah untuk varietas yang mirip.** Pada foto PVT kecil dengan kartu nama tertutup Top-1 hanya 0,175; ambang AUTO_LINK 0,85 belum aman untuk foto seperti itu. Nama file yang menyebut varietas tidak terdaftar belum dipakai sebagai sinyal CANDIDATE.
 9. **Lokasi belum disusun sesuai rancangan komposit.** Pemetaan beberapa atribut ke `Lokasi` baru menggabungkan nilai, belum merakit nama/koordinat/elevasi dengan semantik khusus.
-10. **Deteksi perubahan model embedding masih manual.** Fingerprint indeks sudah mencakup representasi baris, termasuk contoh nilai, alias, dan domain, sehingga perubahan data tersebut memicu rebuild otomatis. Namun, penggantian nama/versi model embedding masih perlu diikuti force reindex atau direktori indeks baru.
-11. **Fondasi evaluasi sudah ada, anotasi nyata belum tersedia.** Phase 7C2A menyediakan kontrak gold, split holdout, dan metrik selektif, tetapi belum menghasilkan klaim performa. Macro-F1 per domain, gold vision, anotasi dua manusia, serta analisis error lapangan tetap perlu dibangun; sampel sintetis tidak menggantikan validasi lapangan.
+10. **Skema dinamis belum aman sepenuhnya.** Penggabungan oleh akuisisi melewati verifier dan ambang, baris akuisisi dipakai sebelum disetujui kurator, dan duplikat baris template belum dideteksi (lihat evaluasi 17 Nov 2026).
+11. **Gold diverifikasi oleh satu penulis.** Anotasi ulang buta mengukur konsistensi intra-anotator (kappa 0,97), bukan validitas independen; anotator pakar independen belum ada. Evaluasi memakai harness yang memanggil fungsi pipeline produksi, sehingga unduhan Drive, commit KMS, dan replay koreksi kurator belum dievaluasi.
 12. **Belum siap produksi.** Belum tersedia lockfile dependensi, autentikasi aplikasi, job queue, isolation per pengguna untuk review/checkpoint, kebijakan retensi, deployment teruji, dan monitoring layanan.
-13. **Data evaluasi sedang dibersihkan ke level varietas (D19).** Sejak 4-5 Nov 2026 data yang hanya sampai spesies atau tipe buah sudah dikeluarkan, tetapi gold, skor, dan daftar varietas terdaftar untuk run foto belum disesuaikan. Angka di draf paper masih mencerminkan data lama. Gendot, Domba, Bhut Jolokia, dan GRIN Poblano dikeluarkan pada tahap 4 (5 Nov 2026). Lihat `data_evaluasi/KLASIFIKASI_LEVEL_VARIETAS.md`.
+13. **Gateway LLM hanya bisa diakses dari Indonesia (D28).** Run yang memanggil LLM harus dijalankan dari PC; dari VPS hanya skor dan pembanding tanpa LLM.
 
 Prioritas lanjutan yang masuk akal adalah kampanye anotasi nyata dan evaluasi terukur, perluasan parser yang tervalidasi di luar parity legacy, persistensi review/checkpoint multi-user, serta hardening deployment dan monitoring. Perubahan semantik penelitian tetap perlu keputusan pemilik proyek.
 
@@ -734,7 +734,7 @@ Prioritas lanjutan yang masuk akal adalah kampanye anotasi nyata dan evaluasi te
 
 - Jangan commit `.env`, JSON private key, isi upload sensitif, atau token provider.
 - Share folder Drive minimum Viewer kepada service account; program tidak membuat folder publik.
-- Provider teks menerima nama/konteks/contoh nilai; provider vision menerima bytes foto, filename, dan deskripsi template. Pastikan data memang boleh dikirim ke layanan tersebut.
+- Provider teks menerima nama/konteks/contoh nilai; provider vision menerima bytes foto, daftar varietas run, dan deskripsi morfologinya (tanpa nama file). Pastikan data memang boleh dikirim ke layanan tersebut.
 - Queue dan checkpoint dapat memuat input/path/reasoning. Jangan membagikannya sebagai log publik tanpa pemeriksaan.
 - `data/gold/` dapat mengandung anotasi manusia; jangan jalankan harness dengan output menimpa file tersebut secara tidak sengaja.
 - Output baru dapat ditempatkan di `data/outputs/` (diabaikan Git); folder ini dibuat ketika diperlukan oleh harness.

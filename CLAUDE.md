@@ -1,6 +1,6 @@
 # CLAUDE.md — cabai-kms-akuisisi
 
-Current implementation reference (audited 2026-09-23):
+Current implementation reference (updated 2026-12-10):
 [`README.md`](README.md) and [`docs/PROJECT_GUIDE.md`](docs/PROJECT_GUIDE.md).
 This file states project conventions, not a claim that the proposal is complete.
 
@@ -15,6 +15,7 @@ using LLM agents rather than hand-written per-format parsers, with human
 review in the loop.
 
 Detailed data profiling: [`docs/PROFILING.md`](docs/PROFILING.md).
+Latest evaluation results: [`docs/SKOR METRIKS EVALUASI.md`](docs/SKOR%20METRIKS%20EVALUASI.md).
 Design decisions and their rationale: [`docs/DESIGN_DECISIONS.md`](docs/DESIGN_DECISIONS.md).
 Full project reference (flow, tech stack, role of every folder/file):
 [`docs/PROJECT_GUIDE.md`](docs/PROJECT_GUIDE.md).
@@ -43,7 +44,7 @@ Per-feature runtime map: [`docs/TECH_STACK_AND_FLOWS.md`](docs/TECH_STACK_AND_FL
    deterministik tersedia untuk run aktif. `eval/` menyediakan kampanye
    anotasi dan analisis kalibrasi; klaim metrik final belum tersedia.
 
-`src/llm/` is a cross-cutting provider abstraction (9Router by default; Groq / Gemini / Ollama / OpenRouter in explicit legacy mode)
+`src/llm/` is a cross-cutting provider abstraction (OpenAI-compatible gateway by default — Octa Telkomsel, one model `gemini-3.8-flash` for text and vision, D28; variable names stay `NINEROUTER_*`; Groq / Gemini / Ollama / OpenRouter only in explicit legacy mode)
 used by layers 3 and 4 — not a layer of its own.
 
 Inter-agent contracts (Fase 1, `src/schema/contracts.py`): `SchemaMapping`
