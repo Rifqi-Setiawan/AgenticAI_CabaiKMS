@@ -2,7 +2,7 @@
 
 Prototipe penelitian **Adaptive Knowledge Acquisition berbasis Agentic AI** untuk mengubah spreadsheet karakterisasi cabai dan foto tanaman dari Google Drive menjadi workbook Excel berstruktur kanonik.
 
-Dokumentasi diperbarui **10 Desember 2026** dan menggambarkan kondisi terbaru: identitas tanaman level varietas/kultivar (D19, D20), embedding `BAAI/bge-m3` (D22), klasifikasi foto buta nama berkas (D24), dan gateway Octa dengan model `gemini-3.8-flash` (D28). Hasil evaluasi terbaru ada di [SKOR METRIKS EVALUASI](docs/SKOR%20METRIKS%20EVALUASI.md).
+Dokumentasi diperbarui **14 Desember 2026** dan menggambarkan kondisi terbaru: identitas tanaman level varietas/kultivar (D19, D20), embedding `BAAI/bge-m3` (D22), klasifikasi foto buta nama berkas (D24), model `gemini-3.8-flash` lewat gateway OpenAI-compatible (9Router atau Gater, setara; D30), dan data BRIN sebagai workbook evaluasi B01 (D29). Hasil evaluasi terbaru ada di [SKOR METRIKS EVALUASI](docs/SKOR%20METRIKS%20EVALUASI.md).
 
 ## Kondisi proyek saat ini
 
@@ -27,11 +27,11 @@ if (-not (Test-Path -LiteralPath .env)) { Copy-Item -LiteralPath .env.example -D
 .\.venv\Scripts\python.exe -m streamlit run src/ui/app.py
 ```
 
-## Provider LLM: gateway Octa (default, D28)
+## Provider LLM: gateway OpenAI-compatible (D30)
 
-CABAI-KMS memanggil LLM lewat endpoint OpenAI-compatible. Gateway aktif adalah Octa Telkomsel (`https://octa.telkomsel.com/v1`), dan **satu model, `gemini-3.8-flash`, dipakai untuk teks dan visi**. Nama variabel `NINEROUTER_*` dan selector `9router` dipertahankan untuk kompatibilitas; isinya adalah gateway OpenAI-compatible apa pun. Octa hanya bisa diakses dari IP Indonesia, jadi run yang memanggil LLM dijalankan dari PC (`scripts/jalankan_lokal_octa.sh`, API key dibaca dari berkas env lokal yang tidak di-commit). VPS dipakai untuk penyimpanan hasil, skor, dan pembanding tanpa LLM.
+CABAI-KMS memanggil LLM lewat endpoint OpenAI-compatible. Gateway hanya jalur akses: 9Router dan Gater (`https://api.gater.ai.id/v1`, default) memberi model yang sama dan diperlakukan setara. **Satu model, `gemini-3.8-flash`, dipakai untuk teks dan visi**; tingkat penalaran teks diatur `NINEROUTER_REASONING_EFFORT` (evaluasi: `medium`). Nama variabel `NINEROUTER_*` dan selector `9router` dipertahankan untuk kompatibilitas; isinya adalah gateway OpenAI-compatible apa pun. Run yang memanggil LLM bisa dijalankan dari PC maupun VPS; API key dibaca dari env lokal yang tidak di-commit.
 
-Salin `.env.example` menjadi `.env` tanpa menimpa berkas yang sudah ada, lalu isi `NINEROUTER_API_KEY`; `.env` diabaikan Git dan key tidak boleh di-commit. Hasil eksperimen yang tercatat sebelum D28 (D20–D27) memakai model saat itu (`ag/gemini-3.8-flash-medium` untuk teks, `-high` untuk visi); model tercatat di `meta.json` tiap run.
+Salin `.env.example` menjadi `.env` tanpa menimpa berkas yang sudah ada, lalu isi `NINEROUTER_API_KEY`; `.env` diabaikan Git dan key tidak boleh di-commit. Semua hasil eksperimen memakai Gemini 3.8 Flash (teks penalaran medium, visi high); model tercatat di `meta.json` tiap run.
 
 Model teks tidak dipanggil untuk semua kolom. Exact label/alias diselesaikan secara deterministik; hanya atribut unresolved yang melewati retrieval embedding dan reranker. Model vision hanya dipanggil bila folder Drive diberikan dan gambar ditemukan. Peta lengkap setiap flow, stack, logika, dan titik pemakaian model ada di [Tech Stack dan Alur Fitur](docs/TECH_STACK_AND_FLOWS.md).
 
@@ -40,7 +40,7 @@ Periksa koneksi dan daftar model dari PowerShell tanpa menyimpan key ke skrip:
 ```powershell
 $env:NINEROUTER_API_KEY = Read-Host "Enter the gateway API key"
 Invoke-RestMethod `
-  -Uri "https://octa.telkomsel.com/v1/models" `
+  -Uri "https://api.gater.ai.id/v1/models" `
   -Headers @{ Authorization = "Bearer $env:NINEROUTER_API_KEY" }
 ```
 

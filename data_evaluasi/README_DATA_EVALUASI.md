@@ -4,7 +4,7 @@ Disusun 29 Oktober 2026, status diperbarui 1 November 2026. Folder ini berisi se
 (`inputs/`) dan anotasi gold untuk seluruh atributnya (`gold/`). File di `data_input_dummy/` tidak diubah;
 semuanya disalin ke `inputs/` dengan isi yang sama (SHA-256 identik).
 
-> **Ringkas (10 Desember 2026).** Workbook evaluasi yang dinilai: R02, N07, N08 (varian header Variety), N09, P01;
+> **Ringkas (14 Desember 2026).** Workbook evaluasi yang dinilai: R02, N07, N08 (varian header Variety), N09, P01, B01 (BRIN, D29);
 > pengembangan: S01-S03. Hasil eksperimen: `hasil_eksperimen/README.md`; skor: `docs/SKOR METRIKS EVALUASI.md`; cara
 > menjalankan: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md`. Inventaris bagian 1 di bawah menggambarkan data sebelum pembersihan D19.
 
@@ -188,6 +188,7 @@ sama** dan semuanya level varietas terdaftar (memenuhi D19): 24 varietas hasil p
 | ID | Berkas | Sheet | Format | Varietas | Atribut | SHA-256 |
 |---|---|---|---|---|---|---|
 | P01 | `inputs/P01_pvt_hasil_pemuliaan_24.xlsx` | Deskripsi Varietas | row-oriented, header 1 baris, anchor `Varietas Cabai` | 24 hasil pemuliaan | 234 (233 + anchor) | `ecb1168bbaab7959a0abf290743fc7b4fb51a120f0796d9a146f44f8719d1cce` |
+| B01 | `inputs/B01_brin_morfologi_capsicum.xlsx` (dari `inputs/sumber_brin/`, D29) | Karakter Morfologi | transposed, baris `Karakter` | 13 varietas | 68 | `3485185a6287c82fbf9817b5547461dec2686e826c49dc1bb20b63ec870501c6` |
 | P02 | `inputs/P02_pvt_varietas_lokal_10.xlsx` | transposed | transposed, baris `Karakter` | 10 lokal | 264 | `c430db6dacd532b648609b1e665a6aa74235d727acbbafd0a1b5448056ca4e1a` |
 
 Label dan nilai disalin apa adanya dari lapisan teks PDF (`pdftotext -layout`), sehingga variasi aslinya terjaga: empat
@@ -204,6 +205,8 @@ Gold:
 
 | Berkas | Isi | Status |
 |---|---|---|
+| `gold/gold_B01_brin.csv` | Pemetaan atribut B01, 68 butir: ONE_TO_ONE 34, NO_MATCH 33, AMBIGUOUS 1 (dasar istilah: `verifikasi_gold/PADANAN_ISTILAH_B01.md`; dibuat `skrip/buat_gold_brin.py`) | **terverifikasi** (`terverifikasi_v1`, 68/68 SETUJU) |
+| `gold/kunci_sel/kunci_sel_brin.csv` | Kunci nilai per sel B01, 352 sel | dari gold terverifikasi |
 | `gold/gold_P01_P02_pvt.csv` | Pemetaan atribut, 498 butir (P01 234, P02 264): ONE_TO_ONE 124, NO_MATCH 344, AMBIGUOUS 28, COMPOSITE 2. Mencakup 41 kunci kanonik. Format sama dengan `gold_semua_dataset.csv` + kolom `rule_source` | P01 **terverifikasi** (`terverifikasi_v1`), P02 **belum diverifikasi** (`belum_diverifikasi_v1`). 190 butir memakai aturan lama yang sudah terverifikasi (`lama_terverifikasi`); 308 butir dari aturan baru (`pvt_baru`). 79 butir P02 `perlu_adjudikasi = Y` |
 | `gold/kunci_sel/kunci_sel_pvt.csv` | Kunci nilai per sel (varietas × kunci kanonik) untuk atribut ONE_TO_ONE, format `kunci_sel_semua.csv`; nilai = teks dokumen resmi | Mengikuti gold atribut |
 | `gambar/manifest/gold_foto_pvt_317.csv` | 317 foto: `true_variety` (dari dokumen resmi), skenario KNOWN/OTHER, `true_part`, `ada_kartu_nama`, No. Publikasi, URL | Varietas: label resmi. Bagian tanaman, kartu, dan kelayakan: diverifikasi penulis (`terverifikasi_v1`) |

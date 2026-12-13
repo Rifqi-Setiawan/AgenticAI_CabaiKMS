@@ -1,0 +1,125 @@
+diff --git a/data_evaluasi/skrip/harness_vps.py b/data_evaluasi/skrip/harness_vps.py
+index 9b4b0f2..cbe434b 100644
+--- a/data_evaluasi/skrip/harness_vps.py
++++ b/data_evaluasi/skrip/harness_vps.py
+@@ -28,6 +28,12 @@ RUNS = [
+     ("atribut", "N08", "E08_zenodo_capsicum_en.xlsx", "Observed85_readable", "row-oriented", 1, None, 5),
+     ("atribut", "N09", "dataset_cabai_deskripsi_varietas.xlsx", "transposed", "transposed", None, None, 5),
+     ("atribut", "P01", "P01_pvt_hasil_pemuliaan_24.xlsx", "Deskripsi Varietas", "row-oriented", 1, None, 5),  # pasangan foto PVT (gold belum diverifikasi)
++    ("atribut", "B01", "B01_brin_morfologi_capsicum.xlsx", "Karakter Morfologi", "transposed", None, None, 5),  # data BRIN, D29
++    # berkas BRIN mentah apa adanya: diharapkan ditolak parser (bukti tahap penyesuaian diperlukan)
++    ("atribut", "B01M1", "sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx",
++     "Karakter kuantitatif", "transposed", None, None, 5),
++    ("atribut", "B01M2", "sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx",
++     "Karakter Kualitatif", "transposed", None, None, 5),
+     ("atribut_n08var", "N08", "E08_zenodo_capsicum_en_variety.xlsx", "Observed85_readable", "row-oriented", 1, None, 5),  # deviasi D4: hanya kolom A1 diganti "Variety"
+     ("kombinasi", "S01", "D01_transposed_indonesia_mixed.xlsx", "Data_Transposed", "transposed", None, DRIVE1, 12),
+     ("kombinasi", "S02", "D02_row_flat_english_semantic.xlsx", "English_Flat_Data", "row-oriented", 1, DRIVE1, 12),
+diff --git a/src/llm/openai_compatible.py b/src/llm/openai_compatible.py
+index d1500e0..e52bc84 100644
+--- a/src/llm/openai_compatible.py
++++ b/src/llm/openai_compatible.py
+@@ -16,6 +16,10 @@ NINEROUTER_DEFAULT_BASE_URL = "https://octa.telkomsel.com/v1"
+ NINEROUTER_REQUIRED_TEXT_MODEL = "gemini-3.8-flash"
+ NINEROUTER_REQUIRED_VISION_MODEL = "gemini-3.8-flash"
+ NINEROUTER_DEFAULT_TIMEOUT_SECONDS = 60.0
++# Tingkat penalaran opsional (OpenAI `reasoning_effort`). Kosong = tidak dikirim (perilaku Octa sejak D28).
++# Run paper D20-D27 memakai `ag/gemini-3.8-flash-medium`; gateway Gater menerima nama model polos plus parameter ini.
++NINEROUTER_REASONING_EFFORT_VARIABLE = "NINEROUTER_REASONING_EFFORT"
++NINEROUTER_REASONING_EFFORTS = ("low", "medium", "high")
+ # Evaluation only: compare other vision models on the same harness (D26). Production never sets it.
+ EVAL_VISION_MODEL_VARIABLE = "CABAI_KMS_EVAL_VISION_MODEL"
+ # Evaluation only: send vision calls to another OpenAI-compatible gateway (base URL + key of its own).
+@@ -37,6 +41,19 @@ def provider_mode(variable: str, environ: Mapping[str, str] | None = None) -> Pr
+     return value  # type: ignore[return-value]
+ 
+ 
++def reasoning_effort(environ: Mapping[str, str] | None = None) -> str | None:
++    source = os.environ if environ is None else environ
++    value = source.get(NINEROUTER_REASONING_EFFORT_VARIABLE, "").strip().lower()
++    if not value:
++        return None
++    if value not in NINEROUTER_REASONING_EFFORTS:
++        raise ProviderCallError(
++            f"{NINEROUTER_REASONING_EFFORT_VARIABLE} must be one of {', '.join(NINEROUTER_REASONING_EFFORTS)}",
++            failure_kind=ProviderFailureKind.NON_RETRYABLE_CONFIGURATION,
++        )
++    return value
++
++
+ def eval_vision_model_override(environ: Mapping[str, str] | None = None) -> str:
+     """Return the evaluation-only vision model override, or an empty string."""
+     source = os.environ if environ is None else environ
+@@ -83,6 +100,7 @@ class NinerouterConfig:
+     text_model: str
+     vision_model: str
+     timeout_seconds: float
++    reasoning_effort: str | None = None
+ 
+     @classmethod
+     def from_env(
+@@ -165,6 +183,7 @@ class NinerouterConfig:
+             text_model=models["TEXT"],
+             vision_model=models["VISION"],
+             timeout_seconds=timeout,
++            reasoning_effort=reasoning_effort(source),
+         )
+ 
+ 
+diff --git a/src/llm/providers.py b/src/llm/providers.py
+index d7d7e2d..0f8aff8 100644
+--- a/src/llm/providers.py
++++ b/src/llm/providers.py
+@@ -126,6 +126,9 @@ def call_ninerouter_text(
+     try:
+         config = NinerouterConfig.from_env(require_role="text")
+         client = ninerouter_instructor_client(config)
++        extra = {"reasoning_effort": config.reasoning_effort} if config.reasoning_effort else {}
++        if config.reasoning_effort:
++            base_record["reasoning_effort"] = config.reasoning_effort
+         result = client.chat.completions.create(
+             model=config.text_model,
+             messages=messages,
+@@ -133,6 +136,7 @@ def call_ninerouter_text(
+             # Instructor retries are limited to contract repair. The underlying
+             # OpenAI client always has max_retries=0.
+             max_retries=max_retries,
++            **extra,
+         )
+     except ValidationError:
+         record_provider_call({
+diff --git a/src/reliability/provider_failures.py b/src/reliability/provider_failures.py
+index ff5210e..18ab75b 100644
+--- a/src/reliability/provider_failures.py
++++ b/src/reliability/provider_failures.py
+@@ -64,8 +64,22 @@ def _status_code(exc: BaseException) -> int | None:
+     return status if isinstance(status, int) else None
+ 
+ 
++def _unwrap(exc: BaseException) -> BaseException:
++    """Instructor wraps provider exceptions in InstructorRetryException; classify the original.
++
++    Without this a transient 503/504 or connection error looked like a permanent request error and was never
++    retried (found on the Gater runs, 13 Dec 2026).
++    """
++    seen = 0
++    while type(exc).__name__ == "InstructorRetryException" and exc.__cause__ is not None and seen < 5:
++        exc = exc.__cause__
++        seen += 1
++    return exc
++
++
+ def classify_provider_exception(exc: BaseException) -> ProviderFailureKind:
+     """Classify using structured exception data, conservatively by default."""
++    exc = _unwrap(exc)
+     if isinstance(exc, ProviderCallError):
+         return exc.failure_kind
+     if isinstance(exc, (TimeoutError, ConnectionError)):
+@@ -94,6 +108,7 @@ def classify_provider_exception(exc: BaseException) -> ProviderFailureKind:
+ 
+ def classify_ninerouter_exception(exc: BaseException) -> ProviderFailureKind:
+     """Granular classification for 9Router's OpenAI-compatible boundary."""
++    exc = _unwrap(exc)
+     if isinstance(exc, ProviderCallError):
+         return exc.failure_kind
+     names = {cls.__name__ for cls in type(exc).__mro__}

@@ -12,7 +12,8 @@ Keutuhan berkas: SHA256SUMS.txt. Dibuat ulang dengan: data_evaluasi/skrip/kumpul
 =====================================================================
 STRUKTUR FOLDER
 =====================================================================
-1_input_spreadsheet/      12 workbook input (.xlsx) + sumber_grin/ (halaman sumber aksesi GRIN untuk G01/G02)
+1_input_spreadsheet/      13 workbook input (.xlsx) + sumber_grin/ (halaman sumber aksesi GRIN untuk G01/G02)
+                          + sumber_brin/ (berkas asli BRIN untuk B01)
 2_input_foto/
    commons_8_folder/F1-F8 35 foto Wikimedia Commons (awalnya 160, 20 per folder; sisanya dikeluarkan karena tidak
                           sampai level varietas, lihat PEMBERSIHAN LEVEL VARIETAS) (+ ATRIBUSI_LISENSI.csv,
@@ -38,6 +39,7 @@ STRUKTUR FOLDER
    K_nama_file_berpasangan/       foto sama dengan nama berkas netral / benar / salah_terdaftar (D23)
    L_visi_dua_tahap_D24/          semua set foto J_ dan K_ diulang dengan model visi buta nama berkas (D24) + ablasi fusi
    M_ekstensi_skema_c0c866a/      skema kanonik dinamis, satu lintasan R02 -> N07 -> N08 -> N09 -> P01 (17 Nov 2026)
+   N_brin_045f153/                run atribut data BRIN B01 (2 rep sah) + berkas BRIN mentah + run ulang P01 (13 Des 2026)
 KETERANGAN_DATA.txt       berkas ini
 DESKRIPSI_PEMBUATAN_DAN_TUJUAN_DATA.txt  cara pembuatan, tujuan uji, dan output yang diharapkan per input
 SHA256SUMS.txt            checksum semua berkas
@@ -130,6 +132,13 @@ Jumlah atribut = jumlah atribut sumber hasil parser sistem. Split: dev = dipakai
   dibuat data_evaluasi/skrip/buat_dataset_pvt.py. Dipakai sebagai spreadsheet pendamping foto PVT (registri 24 varietas
   dan deskripsi morfologi untuk model visi, D20). Gold atribut P01 diverifikasi langsung oleh penulis (gold_P01_P02_pvt.csv,
   terverifikasi_v1; P02 belum); kunci sel dibangun dari gold itu.
+
+[B01] B01_brin_morfologi_capsicum.xlsx  (ditambahkan 13 Des 2026, D29)
+  Sheet "Karakter Morfologi", transposed (baris "Karakter", satu kolom per varietas), 13 varietas, 68 karakter.
+  Sumber: data morfologi Capsicum dari BRIN (izin publikasi dikonfirmasi), berkas asli di sumber_brin/ (tidak diubah).
+  Dibuat data_evaluasi/skrip/buat_workbook_brin.py; perubahan P1-P9 di sumber_brin/PERUBAHAN_DATA_BRIN.md dan
+  rincian per sel di sumber_brin/rincian_penyesuaian_B01.csv. Gold atribut: gold_B01_brin.csv (68 butir, terverifikasi
+  penulis 68/68); kunci sel: kunci_sel_brin.csv (352 sel).
 
 Ringkas: 326 atribut total (R01 14, R02 54, N07 70, N08 23, N09 80, S01 21, S02 26, S03 30, S04 8).
 Dinilai 299 atribut (142 punya target, 157 tanpa padanan); S04 dan 19 atribut AMBIGUOUS/COMPOSITE tidak dinilai.
@@ -367,6 +376,18 @@ M_ekstensi_skema_c0c866a/ (17 Nov 2026, kode c0c866a, KMS_DYNAMIC_SCHEMA=true, h
   Ringkas: 133 kandidat -> 72 baris baru, 16 digabung, 33 ditolak bukan karakter, 12 gagal validasi (satu batch P01);
   197 atribut workbook berikutnya dipetakan ke baris akuisisi; 56 dari 70 baris yang dinilai lolos semua cek;
   F1 template P01 0,926 (beku) -> 0,897 (adaptif). Skrip dan log: data_evaluasi/hasil_eksperimen/ekstensi_skema_2026-11-17/.
+
+N_brin_045f153/ (13 Des 2026, kode 045f153 + perubahan_kode.txt, KMS_DYNAMIC_SCHEMA=0, harness_vps.py --tanpa-foto)
+  Env bersih tanpa DATABASE_URL (tidak ada penulisan ke KMS). Model Gemini 3.8 Flash, teks penalaran medium, lewat
+  gateway OpenAI-compatible (9Router/Gater setara, D30). k=8, bge-m3.
+  B01/: rep1-rep3; tiap rep berisi atribut/B01 (mapping.csv, canonical.csv, hasil_asli.xlsx, trace.json, meta.json) dan
+  atribut/B01M1, B01M2 (dua sheet berkas BRIN mentah; meta.json saja, ditolak parser). Rep1 B01 tidak sah (1 panggilan
+  gateway gagal) dan ada di B01/_tidak_sah/; riwayat di B01/RIWAYAT_ULANG.txt.
+  P01_ulang/: run ulang P01 dengan konfigurasi yang sama (1 rep, sesudah perbaikan ulang galat sementara); percobaan
+  pertama yang terhenti di P01_ulang/_tidak_sah/.
+  skor/: LAPORAN.md dan skor.json dari data_evaluasi/skrip/skor_brin.py.
+  Ringkas: B01 F1 S4 0,810 / 0,790 (rata-rata 0,800), S1 0,478, S2 0,594, isi sel F1 0,748 / 0,695; berkas mentah ditolak
+  parser di semua rep; P01 ulang F1 S4 0,850 (run 7 Nov 0,926).
 
 Yang masuk ke basis data KMS (PostgreSQL): penulisan dokumen pengetahuan saat ini hanya untuk tata letak
 "Resume Data" (R01). Workbook lain berhenti di spreadsheet kanonik (hasil_kanonik.xlsx).

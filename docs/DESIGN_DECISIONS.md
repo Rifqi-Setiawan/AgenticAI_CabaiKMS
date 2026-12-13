@@ -1,7 +1,7 @@
 # Design Decisions — CABAI-KMS Akuisisi
 
 > Keputusan desain tidak berarti semua fitur sudah selesai diimplementasikan.
-> Status kode terbaru ada di [PROJECT_GUIDE.md](PROJECT_GUIDE.md). Bila dua keputusan bertentangan, keputusan dengan nomor D lebih besar yang berlaku (mis. D28 menggantikan model dan gateway yang disebut di keputusan sebelumnya).
+> Status kode terbaru ada di [PROJECT_GUIDE.md](PROJECT_GUIDE.md). Bila dua keputusan bertentangan, keputusan dengan nomor D lebih besar yang berlaku (mis. D30 menggantikan gateway yang disebut di D28).
 
 Status legend: **[FINAL]** decided by the user, not up for debate.
 **[PROPOSED]** my inference from profiling, needs a yes/no.
@@ -459,3 +459,16 @@ mapping problems that sit above "which variant is this":
 - **Verifikasi:** preflight `scripts/ninerouter_preflight.py` dari PC lulus 5/5 (endpoint, model teks, model visi, keluaran terstruktur teks, multimodal). `tests/test_ninerouter_live.py` gagal bila dijalankan di VPS karena geoblok.
 - **Akibat:** hasil D20-D27 tercatat dengan model saat eksperimen (`ag/gemini-3.8-flash-medium` / `-high` lewat 9router). Run setelah D28 memakai `gemini-3.8-flash`; tingkat penalaran (reasoning effort) di Octa tidak diatur eksplisit.
 
+
+## (ab) D29: Data morfologi BRIN sebagai workbook evaluasi B01 (13 Des 2026)
+
+- **Konteks:** BRIN membagikan data morfologi *Capsicum* (kuantitatif per ulangan dan kualitatif berkode) dan mengizinkan publikasinya. Bentuk aslinya tidak terbaca parser (tidak ada baris judul "Karakter", ulangan dan kode skor terpisah).
+- **Keputusan:** berkas asli disimpan apa adanya di `data_evaluasi/inputs/sumber_brin/`; workbook evaluasi `B01_brin_morfologi_capsicum.xlsx` dibuat oleh `skrip/buat_workbook_brin.py` (perubahan P1-P9 di `PERUBAHAN_DATA_BRIN.md`, workbook dikunci, tulis ulang hanya dengan `--timpa`). Lima genotipe berkode galur dikeluarkan (D19); karakter dua fase diberi akhiran fase. Gold disusun dari IPGRI 1995 dan UPOV TG/76/9 (`PADANAN_ISTILAH_B01.md`): karakter fase generatif dipetakan ke baris template, fase vegetatif dan karakter bibit tanpa pasangan, "Kedudukan daun" (arah daun) tanpa pasangan. Diverifikasi penulis, 68/68 SETUJU.
+- **Hasil:** lihat `SKOR METRIKS EVALUASI.md` bagian 6.14 (F1 S4 0,800 rata-rata 2 rep; berkas mentah ditolak parser).
+
+## (ac) D30: 9Router dan Gater setara sebagai gateway; tingkat penalaran eksplisit (13 Des 2026)
+
+- **Konteks:** kredit Octa (D28) habis di tengah run B01. Gater (`https://api.gater.ai.id/v1`) memberi model yang sama, `gemini-3.8-flash`, dengan parameter `reasoning_effort`, dan bisa diakses dari VPS.
+- **Keputusan:** gateway hanya jalur akses ke model; 9Router dan Gater diperlakukan setara dan hasilnya tidak dibedakan. Model dicatat sebagai Gemini 3.8 Flash dengan tingkat penalaran (teks medium, visi high), bukan nama rute gateway. Default `NINEROUTER_BASE_URL` menjadi Gater; variabel opsional baru `NINEROUTER_REASONING_EFFORT` (low/medium/high, evaluasi memakai medium) dikirim ke panggilan teks dan dicatat di `provider_trace`. Kosong berarti tidak dikirim.
+- **Perbaikan keandalan:** galat gateway sementara (503, 504, koneksi putus) dibungkus Instructor sebagai `InstructorRetryException`, sehingga dulu dianggap galat permanen dan tidak diulang. `provider_failures.py` kini membuka pembungkus itu sebelum klasifikasi, jadi galat sementara diulang sesuai `run_with_retry` (3 kali). Tes: `test_transient_error_wrapped_by_instructor_stays_retryable`.
+- **Menggantikan:** bagian gateway dan model di D28. Run dari VPS tidak lagi terhalang geoblok.

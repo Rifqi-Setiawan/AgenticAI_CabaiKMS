@@ -126,6 +126,9 @@ def call_ninerouter_text(
     try:
         config = NinerouterConfig.from_env(require_role="text")
         client = ninerouter_instructor_client(config)
+        extra = {"reasoning_effort": config.reasoning_effort} if config.reasoning_effort else {}
+        if config.reasoning_effort:
+            base_record["reasoning_effort"] = config.reasoning_effort
         result = client.chat.completions.create(
             model=config.text_model,
             messages=messages,
@@ -133,6 +136,7 @@ def call_ninerouter_text(
             # Instructor retries are limited to contract repair. The underlying
             # OpenAI client always has max_retries=0.
             max_retries=max_retries,
+            **extra,
         )
     except ValidationError:
         record_provider_call({

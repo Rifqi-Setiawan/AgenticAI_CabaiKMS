@@ -37,9 +37,8 @@ keyakinan -> **tahap 2**, kode mencocokkan nama berkas ke registri -> **aturan f
 Skema dinamis (opsional, `KMS_DYNAMIC_SCHEMA=1`): atribut tanpa pasangan dinilai LLM dan dapat menjadi baris provisional baru
 di bawah template. Semua eksperimen lain mematikannya.
 
-Model: sejak D28 (15 Nov 2026) teks dan visi memakai `gemini-3.8-flash` lewat gateway Octa (hanya dari IP Indonesia). Run
-yang tercatat di `SKOR METRIKS EVALUASI.md` memakai model saat eksperimen (`ag/gemini-3.8-flash-medium` / `-high` lewat
-9Router); model setiap run tercatat di `meta.json`.
+Model: Gemini 3.8 Flash (teks penalaran medium, visi high) lewat gateway OpenAI-compatible; 9Router dan Gater setara (D30).
+Model setiap run tercatat di `meta.json`.
 
 ### 1.2 Varian pembanding
 | Varian | Isi |
@@ -71,6 +70,7 @@ data yang dikeluarkan disimpan lokal di `_dikeluarkan_bukan_varietas/` (tidak di
 | N08* | Zenodo *Capsicum* | baris, EN | evaluasi | 23 | 9 / 12 |
 | N09 | deskripsi varietas | transposed, ID | evaluasi | 80 | 24 / 48 |
 | P01 | Berita Resmi PVT, 24 varietas | baris, ID | evaluasi (ditambahkan terakhir, dijalankan sekali) | 233 | 58 / 160 |
+| B01 | data morfologi BRIN, disesuaikan lewat skrip (D29) | kolom, ID | evaluasi tambahan (13 Des 2026) | 68 | 34 / 33 |
 | S04 | sintetis, sengaja tidak valid | baris | uji penolakan | 8 | - |
 
 \*Header anchor N08 asli (*Genotype name*) diganti *Variety*; berkas asli diuji penolakan. Input run evaluasi:
@@ -156,8 +156,8 @@ Penilaian manual per baris: karakter atau bukan, label tepat, satu makna, seharu
 ## 5. Menjalankan dan menghitung ulang eksperimen
 
 Aturan umum:
-- Run yang memanggil LLM dijalankan dari PC di Indonesia (`scripts/jalankan_lokal_octa.sh <perintah>`, key di `eval_octa.env`
-  lokal). Skor dan pembanding tanpa LLM dapat dihitung di VPS.
+- Run yang memanggil LLM bisa dijalankan di PC atau VPS dengan `NINEROUTER_BASE_URL`, `NINEROUTER_API_KEY` (dari env lokal,
+  tidak di-commit) dan `NINEROUTER_REASONING_EFFORT=medium`. Pakai env bersih tanpa `DATABASE_URL` agar tidak menulis ke KMS.
 - Set `KMS_DYNAMIC_SCHEMA=0` untuk semua run kecuali skema dinamis; run harness dengan env layanan VPS dapat **menulis** ke DB
   KMS bila saklar hidup. Skema dinamis memakai database terpisah `cabai_kms_eval`.
 - Setiap run baru disalin ke `dataset_eksperimen/` mengikuti gaya yang ada (`skrip/kumpulkan_dataset_eksperimen.py`), lalu
@@ -169,6 +169,7 @@ Aturan umum:
 | Retrieval (tanpa LLM) | `banding_embedding.py` | (langsung) | `hasil_retrieval/banding_embedding/` |
 | Pemetaan atribut end-to-end | `harness_vps.py` (`--tanpa-foto`, 3 pengulangan) | `skor_atribut_e2e.py` | `hasil_harness/2026-11-07_bge-m3/`, `2026-11-07_P01/`, `skor_atribut_e2e_bge-m3/` |
 | Isi sel | dari run atribut | `akurasi_sel.py` | `akurasi_sel/` |
+| Data BRIN (B01) dan P01 ulang | `buat_workbook_brin.py`, `buat_gold_brin.py --terapkan`, lalu `harness_vps.py --tanpa-foto --ids B01M1,B01M2,B01` (3 pengulangan) dan `--ids P01` | `skor_brin.py` | `hasil_harness/2026-12-13_B01/`, `2026-12-13_P01/`, `brin_2026-12-13/` |
 | Pembanding eksternal | `ekspor_tabel_banding.py`, `banding_valentine.py`, `banding_magneto.py` (venv `.venv-banding`); P01: `banding_p01_2026-11-16/jalankan_p01.py` | (langsung) | `banding_skema_2026-11-14/`, `banding_p01_2026-11-16/` |
 | Reproduksi Magneto di GDC | `reproduksi_magneto_gdc.py` | (langsung) | `banding_skema_2026-11-14/` |
 | Risk-coverage dan cluster bootstrap | - (dari log) | `risk_coverage_cluster.py` | `risk_coverage_2026-11-16/` |
@@ -185,7 +186,6 @@ Aturan umum:
 
 - Anotator pakar independen untuk gold (masukan dosen poin 1) belum ada.
 - Eksperimen atribut dengan LLM open-weight (poin 5) belum dijalankan.
-- Run atribut dan foto belum diulang dengan model D28 (`gemini-3.8-flash` lewat Octa).
 - Skema dinamis: cek kemiripan terhadap baris template sebelum baris baru dibuat; ulangi lebih dari satu lintasan.
 - Nama berkas yang menyebut varietas tidak terdaftar belum dipakai sebagai sinyal CANDIDATE (D24).
 - Ambang AUTO_LINK 0,85 tidak aman untuk foto PVT kecil kartu tertutup; perlu kalibrasi per model.

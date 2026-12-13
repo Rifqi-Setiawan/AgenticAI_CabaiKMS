@@ -9,13 +9,17 @@ from urllib.parse import urlparse
 
 from src.reliability.provider_failures import ProviderCallError, ProviderFailureKind
 
-# D28 (15 Nov 2026): akun antigravity di 9router tidak lagi tersedia. Teks dan visi memakai satu model,
-# gemini-3.8-flash, lewat gateway OpenAI-compatible Octa Telkomsel. Nama variabel NINEROUTER_* dipertahankan
-# untuk kompatibilitas; isinya sekarang gateway apa pun yang OpenAI-compatible.
-NINEROUTER_DEFAULT_BASE_URL = "https://octa.telkomsel.com/v1"
+# Teks dan visi memakai satu model, gemini-3.8-flash, lewat gateway OpenAI-compatible. Gateway hanya jalur
+# akses ke model yang sama: 9Router dan Gater diperlakukan setara (D30). Nama variabel NINEROUTER_* dipertahankan
+# untuk kompatibilitas; isinya gateway OpenAI-compatible yang aktif.
+NINEROUTER_DEFAULT_BASE_URL = "https://api.gater.ai.id/v1"
 NINEROUTER_REQUIRED_TEXT_MODEL = "gemini-3.8-flash"
 NINEROUTER_REQUIRED_VISION_MODEL = "gemini-3.8-flash"
 NINEROUTER_DEFAULT_TIMEOUT_SECONDS = 60.0
+# Tingkat penalaran model teks (OpenAI `reasoning_effort`), D30. Evaluasi memakai `medium`, sama dengan
+# `ag/gemini-3.8-flash-medium` pada run D20-D27. Kosong = tidak dikirim (bawaan gateway).
+NINEROUTER_REASONING_EFFORT_VARIABLE = "NINEROUTER_REASONING_EFFORT"
+NINEROUTER_REASONING_EFFORTS = ("low", "medium", "high")
 # Evaluation only: compare other vision models on the same harness (D26). Production never sets it.
 EVAL_VISION_MODEL_VARIABLE = "CABAI_KMS_EVAL_VISION_MODEL"
 # Evaluation only: send vision calls to another OpenAI-compatible gateway (base URL + key of its own).
@@ -37,6 +41,19 @@ def provider_mode(variable: str, environ: Mapping[str, str] | None = None) -> Pr
     return value  # type: ignore[return-value]
 
 
+def reasoning_effort(environ: Mapping[str, str] | None = None) -> str | None:
+    source = os.environ if environ is None else environ
+    value = source.get(NINEROUTER_REASONING_EFFORT_VARIABLE, "").strip().lower()
+    if not value:
+        return None
+    if value not in NINEROUTER_REASONING_EFFORTS:
+        raise ProviderCallError(
+            f"{NINEROUTER_REASONING_EFFORT_VARIABLE} must be one of {', '.join(NINEROUTER_REASONING_EFFORTS)}",
+            failure_kind=ProviderFailureKind.NON_RETRYABLE_CONFIGURATION,
+        )
+    return value
+
+
 def eval_vision_model_override(environ: Mapping[str, str] | None = None) -> str:
     """Return the evaluation-only vision model override, or an empty string."""
     source = os.environ if environ is None else environ
@@ -44,7 +61,7 @@ def eval_vision_model_override(environ: Mapping[str, str] | None = None) -> str:
 
 
 def gateway_route(environ: Mapping[str, str] | None = None) -> str:
-    """Host gateway yang dipakai (untuk telemetri), mis. octa.telkomsel.com."""
+    """Host gateway yang dipakai (untuk telemetri), mis. api.gater.ai.id."""
     source = os.environ if environ is None else environ
     return urlparse(source.get("NINEROUTER_BASE_URL", NINEROUTER_DEFAULT_BASE_URL).strip()).hostname or "unknown"
 
@@ -83,6 +100,7 @@ class NinerouterConfig:
     text_model: str
     vision_model: str
     timeout_seconds: float
+    reasoning_effort: str | None = None
 
     @classmethod
     def from_env(
@@ -165,6 +183,7 @@ class NinerouterConfig:
             text_model=models["TEXT"],
             vision_model=models["VISION"],
             timeout_seconds=timeout,
+            reasoning_effort=reasoning_effort(source),
         )
 
 

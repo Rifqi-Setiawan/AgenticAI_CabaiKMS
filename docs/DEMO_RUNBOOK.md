@@ -3,8 +3,8 @@
 ## Pre-demo
 
 1. Buat/aktifkan environment dan instal `requirements.txt`.
-2. Jalankan demo dari jaringan Indonesia: gateway Octa (`https://octa.telkomsel.com/v1`) menolak akses dari luar Indonesia, termasuk dari VPS.
-3. Buat `.env` dari `.env.example` hanya bila belum ada. Isi `NINEROUTER_BASE_URL` dengan endpoint yang berakhiran `/v1` dan `NINEROUTER_API_KEY` secara manual; jangan commit `.env`. Model teks dan vision sama-sama `gemini-3.8-flash` (D28).
+2. Pastikan gateway OpenAI-compatible (9Router atau Gater, `https://api.gater.ai.id/v1`) bisa dijangkau dari mesin demo.
+3. Buat `.env` dari `.env.example` hanya bila belum ada. Isi `NINEROUTER_BASE_URL` dengan endpoint yang berakhiran `/v1` dan `NINEROUTER_API_KEY` secara manual; jangan commit `.env`. Model teks dan vision sama-sama `gemini-3.8-flash`; isi `NINEROUTER_REASONING_EFFORT=medium` (D30).
 4. Jalankan `.\.venv\Scripts\python.exe -B -m scripts.ninerouter_preflight`. Preflight harus lulus untuk reachability, `/v1/models`, structured text, dan multimodal vision.
 5. Siapkan service-account Drive read-only dan bagikan folder kepada service account sebagai Viewer.
 6. Gunakan sampel `.xlsx` yang telah diperiksa, misalnya `data/samples/sample_transposed_sintetis.xlsx`.

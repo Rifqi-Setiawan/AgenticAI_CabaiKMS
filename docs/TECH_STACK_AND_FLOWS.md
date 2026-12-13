@@ -14,14 +14,14 @@ Runtime yang dipakai UI saat ini adalah:
 | Backend ingestion | `legacy` |
 | Backend retrieval | ChromaDB HNSW cosine |
 | Model embedding | `BAAI/bge-m3` (D22) |
-| Gateway model generatif | Octa Telkomsel melalui API OpenAI-compatible (D28) |
+| Gateway model generatif | 9Router atau Gater melalui API OpenAI-compatible, setara (D30) |
 | Model teks | `gemini-3.8-flash` |
 | Model vision | `gemini-3.8-flash` (mode `two_stage`, D24) |
 | Output terstruktur | Instructor + Pydantic |
 | Akses citra | Google Drive API dengan service account read-only |
 | Reliability | Tenacity, aiolimiter, verifier deterministik, dan trace tersanitasi |
 
-Gateway bukan model. Aplikasi meminta ID model `gemini-3.8-flash` kepada gateway OpenAI-compatible yang ditunjuk `NINEROUTER_BASE_URL` (nama variabel dipertahankan untuk kompatibilitas). Octa hanya bisa diakses dari IP Indonesia, sehingga run yang memanggil LLM dijalankan dari PC dengan `scripts/jalankan_lokal_octa.sh`.
+Gateway bukan model. Aplikasi meminta ID model `gemini-3.8-flash` kepada gateway OpenAI-compatible yang ditunjuk `NINEROUTER_BASE_URL` (nama variabel dipertahankan untuk kompatibilitas). 9Router dan Gater memberi model yang sama; tingkat penalaran teks diatur `NINEROUTER_REASONING_EFFORT` (evaluasi `medium`).
 
 ## Alur end-to-end
 

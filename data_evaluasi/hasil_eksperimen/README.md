@@ -20,6 +20,14 @@ Cara menjalankan ulang: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md` bagian 5. Checksum:
 | `risk_coverage_2026-11-16/` | risk-coverage dan cluster bootstrap | 6.13 |
 | `ekstensi_skema_2026-11-17/` | skema dinamis satu lintasan | 6.10 |
 
+## Hasil setelah paper v28
+
+| Folder | Isi | Bagian SKOR METRIKS |
+|---|---|---|
+| `hasil_harness/2026-12-13_B01/` | run atribut data BRIN B01 (rep2-rep3 sah; rep1 di `_tidak_sah/`) + berkas BRIN mentah (ditolak parser) | 6.14 |
+| `hasil_harness/2026-12-13_P01/` | run ulang P01 dengan konfigurasi sama | 6.14 |
+| `brin_2026-12-13/` | skor B01 (S1/S2/S4, beban review, isi sel) dan P01 ulang; `skrip/skor_brin.py` | 6.14 |
+
 ## Run lama yang masih dibaca skrip
 
 Disimpan karena skrip pembanding/arsip membacanya; angkanya tidak dipakai lagi (sebelum D19/D22).

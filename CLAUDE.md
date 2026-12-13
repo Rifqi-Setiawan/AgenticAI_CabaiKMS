@@ -44,7 +44,7 @@ Per-feature runtime map: [`docs/TECH_STACK_AND_FLOWS.md`](docs/TECH_STACK_AND_FL
    deterministik tersedia untuk run aktif. `eval/` menyediakan kampanye
    anotasi dan analisis kalibrasi; klaim metrik final belum tersedia.
 
-`src/llm/` is a cross-cutting provider abstraction (OpenAI-compatible gateway by default — Octa Telkomsel, one model `gemini-3.8-flash` for text and vision, D28; variable names stay `NINEROUTER_*`; Groq / Gemini / Ollama / OpenRouter only in explicit legacy mode)
+`src/llm/` is a cross-cutting provider abstraction (OpenAI-compatible gateway by default — 9Router or Gater, treated as equivalent (D30); one model `gemini-3.8-flash` for text and vision, text reasoning effort `medium` via `NINEROUTER_REASONING_EFFORT`; variable names stay `NINEROUTER_*`; Groq / Gemini / Ollama / OpenRouter only in explicit legacy mode)
 used by layers 3 and 4 — not a layer of its own.
 
 Inter-agent contracts (Fase 1, `src/schema/contracts.py`): `SchemaMapping`

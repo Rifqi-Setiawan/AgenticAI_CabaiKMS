@@ -1,0 +1,353 @@
+﻿dataset,canonical_key,varietas,atribut_sumber,nilai_sumber
+B01,tinggi_tanaman,Kerinci,Tinggi Tanaman (cm) - fase generatif,36.33
+B01,tinggi_tanaman,Bara,Tinggi Tanaman (cm) - fase generatif,40.23
+B01,tinggi_tanaman,Purbaya,Tinggi Tanaman (cm) - fase generatif,59.67
+B01,tinggi_tanaman,Genie,Tinggi Tanaman (cm) - fase generatif,25
+B01,tinggi_tanaman,Balebat,Tinggi Tanaman (cm) - fase generatif,32.67
+B01,tinggi_tanaman,Baja,Tinggi Tanaman (cm) - fase generatif,26.5
+B01,tinggi_tanaman,Red kriss,Tinggi Tanaman (cm) - fase generatif,24.83
+B01,tinggi_tanaman,Tangguh 77,Tinggi Tanaman (cm) - fase generatif,20.73
+B01,tinggi_tanaman,Pilar,Tinggi Tanaman (cm) - fase generatif,28
+B01,tinggi_tanaman,Big red,Tinggi Tanaman (cm) - fase generatif,32
+B01,tinggi_tanaman,Big top,Tinggi Tanaman (cm) - fase generatif,27
+B01,tinggi_tanaman,Thunder long,Tinggi Tanaman (cm) - fase generatif,24.83
+B01,panjang_daun,Kerinci,panjang daun (cm) - fase generatif,8.43
+B01,panjang_daun,Bara,panjang daun (cm) - fase generatif,7.07
+B01,panjang_daun,Purbaya,panjang daun (cm) - fase generatif,13.44
+B01,panjang_daun,Genie,panjang daun (cm) - fase generatif,4.19
+B01,panjang_daun,Balebat,panjang daun (cm) - fase generatif,5.8
+B01,panjang_daun,Baja,panjang daun (cm) - fase generatif,3.85
+B01,panjang_daun,Red kriss,panjang daun (cm) - fase generatif,4.5
+B01,panjang_daun,Tangguh 77,panjang daun (cm) - fase generatif,4.31
+B01,panjang_daun,Pilar,panjang daun (cm) - fase generatif,4.6
+B01,panjang_daun,Big red,panjang daun (cm) - fase generatif,5.33
+B01,panjang_daun,Big top,panjang daun (cm) - fase generatif,3.35
+B01,panjang_daun,Thunder long,panjang daun (cm) - fase generatif,5.87
+B01,lebar_daun,Kerinci,lebar daun (cm) - fase generatif,3.72
+B01,lebar_daun,Bara,lebar daun (cm) - fase generatif,3.45
+B01,lebar_daun,Purbaya,lebar daun (cm) - fase generatif,8.01
+B01,lebar_daun,Genie,lebar daun (cm) - fase generatif,2.2
+B01,lebar_daun,Balebat,lebar daun (cm) - fase generatif,2.64
+B01,lebar_daun,Baja,lebar daun (cm) - fase generatif,1.6
+B01,lebar_daun,Red kriss,lebar daun (cm) - fase generatif,2.17
+B01,lebar_daun,Tangguh 77,lebar daun (cm) - fase generatif,1.68
+B01,lebar_daun,Pilar,lebar daun (cm) - fase generatif,1.84
+B01,lebar_daun,Big red,lebar daun (cm) - fase generatif,2.92
+B01,lebar_daun,Big top,lebar daun (cm) - fase generatif,1.35
+B01,lebar_daun,Thunder long,lebar daun (cm) - fase generatif,2.2
+B01,luas_daun,Kerinci,luas daun (cm) - fase generatif,17.02
+B01,luas_daun,Bara,luas daun (cm) - fase generatif,13.23
+B01,luas_daun,Purbaya,luas daun (cm) - fase generatif,58.98
+B01,luas_daun,Genie,luas daun (cm) - fase generatif,5.03
+B01,luas_daun,Balebat,luas daun (cm) - fase generatif,9.84
+B01,luas_daun,Baja,luas daun (cm) - fase generatif,3.97
+B01,luas_daun,Red kriss,luas daun (cm) - fase generatif,6.16
+B01,luas_daun,Tangguh 77,luas daun (cm) - fase generatif,4.72
+B01,luas_daun,Pilar,luas daun (cm) - fase generatif,5.41
+B01,luas_daun,Big red,luas daun (cm) - fase generatif,9.8
+B01,luas_daun,Big top,luas daun (cm) - fase generatif,2.97
+B01,luas_daun,Thunder long,luas daun (cm) - fase generatif,8.37
+B01,panjang_tangkai_daun,Kerinci,panjang tangkai daun (cm) - fase generatif,3.49
+B01,panjang_tangkai_daun,Bara,panjang tangkai daun (cm) - fase generatif,3.51
+B01,panjang_tangkai_daun,Purbaya,panjang tangkai daun (cm) - fase generatif,4.62
+B01,panjang_tangkai_daun,Genie,panjang tangkai daun (cm) - fase generatif,1.46
+B01,panjang_tangkai_daun,Balebat,panjang tangkai daun (cm) - fase generatif,2.45
+B01,panjang_tangkai_daun,Baja,panjang tangkai daun (cm) - fase generatif,1.88
+B01,panjang_tangkai_daun,Red kriss,panjang tangkai daun (cm) - fase generatif,2.18
+B01,panjang_tangkai_daun,Tangguh 77,panjang tangkai daun (cm) - fase generatif,1.51
+B01,panjang_tangkai_daun,Pilar,panjang tangkai daun (cm) - fase generatif,2.19
+B01,panjang_tangkai_daun,Big red,panjang tangkai daun (cm) - fase generatif,1.94
+B01,panjang_tangkai_daun,Big top,panjang tangkai daun (cm) - fase generatif,1.31
+B01,panjang_tangkai_daun,Thunder long,panjang tangkai daun (cm) - fase generatif,1.97
+B01,panjang_mahkota,Kerinci,panjang mahkota (mm),6.92
+B01,panjang_mahkota,Bara,panjang mahkota (mm),7.21
+B01,panjang_mahkota,Purbaya,panjang mahkota (mm),6.57
+B01,panjang_mahkota,Genie,panjang mahkota (mm),6.64
+B01,panjang_mahkota,Balebat,panjang mahkota (mm),8.06
+B01,panjang_mahkota,Baja,panjang mahkota (mm),8.39
+B01,panjang_mahkota,Red kriss,panjang mahkota (mm),6.09
+B01,panjang_mahkota,Tangguh 77,panjang mahkota (mm),9.3
+B01,panjang_mahkota,Pilar,panjang mahkota (mm),8.27
+B01,panjang_mahkota,Big red,panjang mahkota (mm),9.27
+B01,panjang_mahkota,Big top,panjang mahkota (mm),8.71
+B01,panjang_mahkota,Thunder long,panjang mahkota (mm),10.64
+B01,lebar_mahkota_bunga,Kerinci,lebar mahkota bunga (mm),3.88
+B01,lebar_mahkota_bunga,Bara,lebar mahkota bunga (mm),3.58
+B01,lebar_mahkota_bunga,Purbaya,lebar mahkota bunga (mm),3.59
+B01,lebar_mahkota_bunga,Genie,lebar mahkota bunga (mm),3.6
+B01,lebar_mahkota_bunga,Balebat,lebar mahkota bunga (mm),4.19
+B01,lebar_mahkota_bunga,Baja,lebar mahkota bunga (mm),4.46
+B01,lebar_mahkota_bunga,Red kriss,lebar mahkota bunga (mm),3.51
+B01,lebar_mahkota_bunga,Tangguh 77,lebar mahkota bunga (mm),4.25
+B01,lebar_mahkota_bunga,Pilar,lebar mahkota bunga (mm),4.4
+B01,lebar_mahkota_bunga,Big red,lebar mahkota bunga (mm),4.85
+B01,lebar_mahkota_bunga,Big top,lebar mahkota bunga (mm),3.63
+B01,lebar_mahkota_bunga,Thunder long,lebar mahkota bunga (mm),4.99
+B01,jumlah_mahkota_bunga,Kerinci,jumlah mahkota bunga,5.11
+B01,jumlah_mahkota_bunga,Bara,jumlah mahkota bunga,5.11
+B01,jumlah_mahkota_bunga,Purbaya,jumlah mahkota bunga,5.44
+B01,jumlah_mahkota_bunga,Genie,jumlah mahkota bunga,5
+B01,jumlah_mahkota_bunga,Balebat,jumlah mahkota bunga,5.33
+B01,jumlah_mahkota_bunga,Baja,jumlah mahkota bunga,5.67
+B01,jumlah_mahkota_bunga,Red kriss,jumlah mahkota bunga,5.33
+B01,jumlah_mahkota_bunga,Tangguh 77,jumlah mahkota bunga,5.67
+B01,jumlah_mahkota_bunga,Pilar,jumlah mahkota bunga,5
+B01,jumlah_mahkota_bunga,Big red,jumlah mahkota bunga,5
+B01,jumlah_mahkota_bunga,Big top,jumlah mahkota bunga,5.67
+B01,jumlah_mahkota_bunga,Thunder long,jumlah mahkota bunga,6.33
+B01,panjang_putik,Kerinci,panjang putik (mm),7.66
+B01,panjang_putik,Bara,panjang putik (mm),7.17
+B01,panjang_putik,Purbaya,panjang putik (mm),6.39
+B01,panjang_putik,Genie,panjang putik (mm),6.61
+B01,panjang_putik,Balebat,panjang putik (mm),6.66
+B01,panjang_putik,Baja,panjang putik (mm),6.44
+B01,panjang_putik,Red kriss,panjang putik (mm),5.92
+B01,panjang_putik,Tangguh 77,panjang putik (mm),5.67
+B01,panjang_putik,Pilar,panjang putik (mm),6.42
+B01,panjang_putik,Big red,panjang putik (mm),6.51
+B01,panjang_putik,Big top,panjang putik (mm),5.98
+B01,panjang_putik,Thunder long,panjang putik (mm),7.07
+B01,panjang_benangsari,Kerinci,panjang benangsari (mm),5.23
+B01,panjang_benangsari,Bara,panjang benangsari (mm),5.04
+B01,panjang_benangsari,Purbaya,panjang benangsari (mm),4.38
+B01,panjang_benangsari,Genie,panjang benangsari (mm),4.41
+B01,panjang_benangsari,Balebat,panjang benangsari (mm),5.47
+B01,panjang_benangsari,Baja,panjang benangsari (mm),5.33
+B01,panjang_benangsari,Red kriss,panjang benangsari (mm),4.05
+B01,panjang_benangsari,Tangguh 77,panjang benangsari (mm),4.46
+B01,panjang_benangsari,Pilar,panjang benangsari (mm),4.83
+B01,panjang_benangsari,Big red,panjang benangsari (mm),5.23
+B01,panjang_benangsari,Big top,panjang benangsari (mm),4.83
+B01,panjang_benangsari,Thunder long,panjang benangsari (mm),4.84
+B01,panjang_gagang_bunga,Kerinci,Panjang tangkai bunga (mm),15.69
+B01,panjang_gagang_bunga,Bara,Panjang tangkai bunga (mm),15.64
+B01,panjang_gagang_bunga,Purbaya,Panjang tangkai bunga (mm),17.07
+B01,panjang_gagang_bunga,Genie,Panjang tangkai bunga (mm),17.23
+B01,panjang_gagang_bunga,Balebat,Panjang tangkai bunga (mm),18.51
+B01,panjang_gagang_bunga,Baja,Panjang tangkai bunga (mm),14.73
+B01,panjang_gagang_bunga,Red kriss,Panjang tangkai bunga (mm),12.69
+B01,panjang_gagang_bunga,Tangguh 77,Panjang tangkai bunga (mm),18.56
+B01,panjang_gagang_bunga,Pilar,Panjang tangkai bunga (mm),12.88
+B01,panjang_gagang_bunga,Big red,Panjang tangkai bunga (mm),16.28
+B01,panjang_gagang_bunga,Big top,Panjang tangkai bunga (mm),14.86
+B01,panjang_gagang_bunga,Thunder long,Panjang tangkai bunga (mm),22.65
+B01,jumlah_gagang_bunga_ruas,Kerinci,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Bara,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Purbaya,jumlah bunga/ketiak,2
+B01,jumlah_gagang_bunga_ruas,Genie,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Balebat,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Baja,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Red kriss,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Tangguh 77,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Pilar,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Big red,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Big top,jumlah bunga/ketiak,1
+B01,jumlah_gagang_bunga_ruas,Thunder long,jumlah bunga/ketiak,1
+B01,panjang_kelopak_bunga,Kerinci,panjang kelopak bunga (mm),3.29
+B01,panjang_kelopak_bunga,Bara,panjang kelopak bunga (mm),3.49
+B01,panjang_kelopak_bunga,Purbaya,panjang kelopak bunga (mm),3.07
+B01,panjang_kelopak_bunga,Genie,panjang kelopak bunga (mm),3.11
+B01,panjang_kelopak_bunga,Balebat,panjang kelopak bunga (mm),3.34
+B01,panjang_kelopak_bunga,Baja,panjang kelopak bunga (mm),3.38
+B01,panjang_kelopak_bunga,Red kriss,panjang kelopak bunga (mm),3.02
+B01,panjang_kelopak_bunga,Tangguh 77,panjang kelopak bunga (mm),3.19
+B01,panjang_kelopak_bunga,Pilar,panjang kelopak bunga (mm),3.78
+B01,panjang_kelopak_bunga,Big red,panjang kelopak bunga (mm),3.46
+B01,panjang_kelopak_bunga,Big top,panjang kelopak bunga (mm),2.9
+B01,panjang_kelopak_bunga,Thunder long,panjang kelopak bunga (mm),2.81
+B01,panjang_kelopak_buah_muda,Kerinci,Panjang kelopak buah (mm) (1),6.17
+B01,panjang_kelopak_buah_muda,Bara,Panjang kelopak buah (mm) (1),6.38
+B01,panjang_kelopak_buah_muda,Purbaya,Panjang kelopak buah (mm) (1),5.05
+B01,panjang_buah_muda,Kerinci,Panjang Buah muda (mm),39.22
+B01,panjang_buah_muda,Bara,Panjang Buah muda (mm),29.66
+B01,panjang_buah_muda,Purbaya,Panjang Buah muda (mm),29.39
+B01,panjang_tangkai_buah_muda,Kerinci,Panjang tangkai buah muda (mm),31.42
+B01,panjang_tangkai_buah_muda,Bara,Panjang tangkai buah muda (mm),24.28
+B01,panjang_tangkai_buah_muda,Purbaya,Panjang tangkai buah muda (mm),26.64
+B01,panjang_kelopak_buah_masak,Kerinci,Panjang kelopak buah (mm) (2),6.29
+B01,panjang_kelopak_buah_masak,Bara,Panjang kelopak buah (mm) (2),6.25
+B01,panjang_kelopak_buah_masak,Purbaya,Panjang kelopak buah (mm) (2),5.38
+B01,panjang_buah_masak,Kerinci,Panjang Buah masak (mm),40.05
+B01,panjang_buah_masak,Bara,Panjang Buah masak (mm),30.67
+B01,panjang_buah_masak,Purbaya,Panjang Buah masak (mm),29.95
+B01,panjang_tangkai_buah_masak,Kerinci,Panjang tangkai buah masak (mm),36.28
+B01,panjang_tangkai_buah_masak,Bara,Panjang tangkai buah masak (mm),26.72
+B01,panjang_tangkai_buah_masak,Purbaya,Panjang tangkai buah masak (mm),27.4
+B01,jumlah_biji_buah_masak,Kerinci,Jumlah biji per buah,68.89
+B01,jumlah_biji_buah_masak,Bara,Jumlah biji per buah,54.78
+B01,jumlah_biji_buah_masak,Purbaya,Jumlah biji per buah,34.78
+B01,batang,Kerinci,Bulu halus batang,Jarang (Sparse)
+B01,batang,Bara,Bulu halus batang,Jarang (Sparse)
+B01,batang,Purbaya,Bulu halus batang,Jarang (Sparse)
+B01,batang,Genie,Bulu halus batang,Jarang (Sparse)
+B01,batang,Balebat,Bulu halus batang,Jarang (Sparse)
+B01,batang,Baja,Bulu halus batang,Jarang (Sparse)
+B01,batang,Red kriss,Bulu halus batang,Jarang (Sparse)
+B01,batang,Tangguh 77,Bulu halus batang,Jarang (Sparse)
+B01,batang,Pilar,Bulu halus batang,Jarang (Sparse)
+B01,batang,Big red,Bulu halus batang,Jarang (Sparse)
+B01,batang,Big top,Bulu halus batang,Jarang (Sparse)
+B01,batang,Thunder long,Bulu halus batang,Jarang (Sparse)
+B01,batang,Andalas,Bulu halus batang,Jarang (Sparse)
+B01,habitus,Kerinci,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Bara,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Purbaya,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Genie,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Balebat,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Baja,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Red kriss,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Tangguh 77,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Pilar,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Big red,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Big top,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Thunder long,Perawakan tanaman,Erect ( tegak)
+B01,habitus,Andalas,Perawakan tanaman,Erect ( tegak)
+B01,warna_daun,Kerinci,Warna daun,Hijau (Green)
+B01,warna_daun,Bara,Warna daun,Hijau (Green)
+B01,warna_daun,Purbaya,Warna daun,Hijau (Green)
+B01,warna_daun,Genie,Warna daun,Hijau muda (Light green)
+B01,warna_daun,Balebat,Warna daun,Hijau tua (Dark green)
+B01,warna_daun,Baja,Warna daun,Hijau tua (Dark green)
+B01,warna_daun,Red kriss,Warna daun,Hijau (Green)
+B01,warna_daun,Tangguh 77,Warna daun,Hijau tua (Dark green)
+B01,warna_daun,Pilar,Warna daun,Hijau tua (Dark green)
+B01,warna_daun,Big red,Warna daun,Hijau tua (Dark green)
+B01,warna_daun,Big top,Warna daun,Hijau tua (Dark green)
+B01,warna_daun,Thunder long,Warna daun,Hijau tua (Dark green)
+B01,warna_daun,Andalas,Warna daun,Hijau tua (Dark green)
+B01,bentuk_ujung_daun,Kerinci,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Bara,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Purbaya,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Genie,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Balebat,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Baja,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Red kriss,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Tangguh 77,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Pilar,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Big red,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Big top,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Thunder long,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_ujung_daun,Andalas,Bentuk ujung daun,Runcing (Acuminate/Acute)
+B01,bentuk_pangkal_daun,Kerinci,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Bara,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Purbaya,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Genie,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Balebat,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Baja,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Red kriss,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Tangguh 77,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Pilar,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Big red,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Big top,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Thunder long,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_pangkal_daun,Andalas,Bentuk pangkal daun,Runcing / Menajam (Attenuate / Acute)
+B01,bentuk_daun,Kerinci,Bentuk daun,Oval / Oval Telur (Ovate)
+B01,bentuk_daun,Bara,Bentuk daun,Oval / Oval Telur (Ovate)
+B01,bentuk_daun,Purbaya,Bentuk daun,Oval / Oval Telur (Ovate)
+B01,bentuk_daun,Genie,Bentuk daun,Oval / Oval Telur (Ovate)
+B01,bentuk_daun,Balebat,Bentuk daun,Lanset (Lanceolate)
+B01,bentuk_daun,Baja,Bentuk daun,Lanset (Lanceolate)
+B01,bentuk_daun,Red kriss,Bentuk daun,Oval / Oval Telur (Ovate)
+B01,bentuk_daun,Tangguh 77,Bentuk daun,Oval / Oval Telur (Ovate)
+B01,bentuk_daun,Pilar,Bentuk daun,Oval / Oval Telur (Ovate)
+B01,bentuk_daun,Big red,Bentuk daun,Lanset (Lanceolate)
+B01,bentuk_daun,Big top,Bentuk daun,Lanset (Lanceolate)
+B01,bentuk_daun,Thunder long,Bentuk daun,Lanset (Lanceolate)
+B01,bentuk_daun,Andalas,Bentuk daun,Lanset (Lanceolate)
+B01,tepi_daun,Kerinci,Tepi daun,Rata (Entire)
+B01,tepi_daun,Bara,Tepi daun,Rata (Entire)
+B01,tepi_daun,Purbaya,Tepi daun,Rata (Entire)
+B01,tepi_daun,Genie,Tepi daun,Rata (Entire)
+B01,tepi_daun,Balebat,Tepi daun,Rata (Entire)
+B01,tepi_daun,Baja,Tepi daun,Rata (Entire)
+B01,tepi_daun,Red kriss,Tepi daun,Rata (Entire)
+B01,tepi_daun,Tangguh 77,Tepi daun,Rata (Entire)
+B01,tepi_daun,Pilar,Tepi daun,Rata (Entire)
+B01,tepi_daun,Big red,Tepi daun,Rata (Entire)
+B01,tepi_daun,Big top,Tepi daun,Rata (Entire)
+B01,tepi_daun,Thunder long,Tepi daun,Rata (Entire)
+B01,tepi_daun,Andalas,Tepi daun,Rata (Entire)
+B01,posisi_bunga,Kerinci,Posisi bunga,Tegak (Erect)
+B01,posisi_bunga,Bara,Posisi bunga,Tegak (Erect)
+B01,posisi_bunga,Purbaya,Posisi bunga,Tegak (Erect)
+B01,posisi_bunga,Genie,Posisi bunga,Tegak (Erect)
+B01,posisi_bunga,Balebat,Posisi bunga,Merunduk (Pendant)
+B01,posisi_bunga,Baja,Posisi bunga,Merunduk (Pendant)
+B01,posisi_bunga,Red kriss,Posisi bunga,Merunduk (Pendant)
+B01,posisi_bunga,Tangguh 77,Posisi bunga,Merunduk (Pendant)
+B01,posisi_bunga,Pilar,Posisi bunga,Merunduk (Pendant)
+B01,posisi_bunga,Big red,Posisi bunga,Merunduk (Pendant)
+B01,posisi_bunga,Big top,Posisi bunga,Merunduk (Pendant)
+B01,posisi_bunga,Thunder long,Posisi bunga,Merunduk (Pendant)
+B01,warna_mahkota,Kerinci,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Bara,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Purbaya,Warna mahkota bunga,Hijau Kekuningan (Yellow-green)
+B01,warna_mahkota,Genie,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Balebat,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Baja,Warna mahkota bunga,Putih Susu / Krem (Off-white / Cream)
+B01,warna_mahkota,Red kriss,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Tangguh 77,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Pilar,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Big red,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Big top,Warna mahkota bunga,Putih (White)
+B01,warna_mahkota,Thunder long,Warna mahkota bunga,Putih (White)
+B01,bentuk_bunga,Kerinci,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Bara,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Purbaya,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Genie,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Balebat,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Baja,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Red kriss,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Tangguh 77,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Pilar,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Big red,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Big top,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,bentuk_bunga,Thunder long,Bentuk mahkota bunga,Rotat/Bintang (Rotate)
+B01,warna_tangkai_putik,Kerinci,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Bara,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Purbaya,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Genie,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Balebat,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Baja,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Red kriss,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Tangguh 77,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Pilar,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Big red,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Big top,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_tangkai_putik,Thunder long,Warna tangkai putik,Putih / Krem (White / Cream)
+B01,warna_kepala_sari,Kerinci,Warna kepala sari,Ungu / Kebiruan (Purple / Bluish)
+B01,warna_kepala_sari,Bara,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Purbaya,Warna kepala sari,Kuning (Yellow)
+B01,warna_kepala_sari,Genie,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Balebat,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Baja,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Red kriss,Warna kepala sari,Biru / Pucat (Blue / Pale)
+B01,warna_kepala_sari,Tangguh 77,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Pilar,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Big red,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Big top,Warna kepala sari,Hijau (Green)
+B01,warna_kepala_sari,Thunder long,Warna kepala sari,Ungu / Kebiruan (Purple / Bluish)
+B01,warna_tangkai_sari,Kerinci,Warna tangkai sari,Putih (White)
+B01,warna_tangkai_sari,Bara,Warna tangkai sari,Putih (White)
+B01,warna_tangkai_sari,Purbaya,Warna tangkai sari,Ungu (Purple)
+B01,warna_tangkai_sari,Genie,Warna tangkai sari,Putih (White)
+B01,warna_tangkai_sari,Balebat,Warna tangkai sari,Putih (White)
+B01,warna_tangkai_sari,Baja,Warna tangkai sari,Putih (White)
+B01,warna_tangkai_sari,Red kriss,Warna tangkai sari,Lainnya (Other)
+B01,warna_tangkai_sari,Tangguh 77,Warna tangkai sari,Ungu (Purple)
+B01,warna_tangkai_sari,Pilar,Warna tangkai sari,Putih (White)
+B01,warna_tangkai_sari,Big red,Warna tangkai sari,Ungu (Purple)
+B01,warna_tangkai_sari,Big top,Warna tangkai sari,Putih (White)
+B01,warna_tangkai_sari,Thunder long,Warna tangkai sari,Putih (White)
+B01,warna_gagang_bunga,Kerinci,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Bara,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Purbaya,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Genie,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Balebat,Warna gagang bunga,Hijau Keungguan / Ungu (Purplish green / Purple)
+B01,warna_gagang_bunga,Baja,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Red kriss,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Tangguh 77,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Pilar,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Big red,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Big top,Warna gagang bunga,Hijau (Green)
+B01,warna_gagang_bunga,Thunder long,Warna gagang bunga,Hijau (Green)

@@ -39,7 +39,7 @@ Ini adalah **prototipe penelitian**, bukan sistem produksi, API backend, atau pl
 | Anchor varietas | Aktif, embedding header, ambang similarity `0.7` |
 | Exact-name resolution | Label/alias eksplisit yang unik diselesaikan sebelum retrieval; konflik nama bersifat `AMBIGUOUS` dan jatuh ke jalur semantik |
 | Retrieval | Chroma HNSW cosine tetap default; exact exhaustive cosine tersedia sebagai opt-in; diinisialisasi lazy; default top-k `8`; profil lengkap digabung dengan header-only fallback `k=10` |
-| Reranking | Aktif melalui gateway OpenAI-compatible (Octa, D28) dengan model teks `gemini-3.8-flash`; output Instructor/Pydantic; legacy Groq → Ollama hanya rollback eksplisit |
+| Reranking | Aktif melalui gateway OpenAI-compatible (9Router atau Gater, setara; D30) dengan model teks `gemini-3.8-flash` (penalaran medium); output Instructor/Pydantic; legacy Groq → Ollama hanya rollback eksplisit |
 | Mapping Verifier | Phase 7C1 aktif; deterministik, tanpa LLM, mengumpulkan evidence dan memblokir hanya pelanggaran hard invariant |
 | Normalisasi | Aktif, deterministik; bukan ekstraksi/penalaran bebas oleh LLM |
 | Google Drive | Aktif, service account read-only, daftar foto anak langsung folder |
@@ -365,11 +365,12 @@ Jika environment sudah tersedia, gunakan terlebih dahulu; jangan membuat ulang a
 |---|---|---|
 | `CABAI_KMS_TEXT_PROVIDER` | Pilihan provider teks | `9router`; gunakan `legacy` hanya untuk rollback eksplisit |
 | `CABAI_KMS_VISION_PROVIDER` | Pilihan provider vision | `9router`; secondary consensus dinonaktifkan |
-| `NINEROUTER_BASE_URL` | Endpoint gateway OpenAI-compatible | Default `https://octa.telkomsel.com/v1` (hanya dari IP Indonesia); wajib berakhiran `/v1` |
+| `NINEROUTER_BASE_URL` | Endpoint gateway OpenAI-compatible | Default `https://api.gater.ai.id/v1`; 9Router setara; wajib berakhiran `/v1` |
 | `NINEROUTER_API_KEY` | API key gateway | Wajib di mode `9router`; jangan commit `.env` |
 | `NINEROUTER_TEXT_MODEL` | Model teks | Wajib persis `gemini-3.8-flash` |
 | `NINEROUTER_VISION_MODEL` | Model vision untuk klasifikasi citra | Wajib persis `gemini-3.8-flash` |
 | `NINEROUTER_TIMEOUT_SECONDS` | Timeout request gateway | `60`; wajib positif |
+| `NINEROUTER_REASONING_EFFORT` | Tingkat penalaran model teks | `low`/`medium`/`high`; evaluasi `medium`; kosong = tidak dikirim (D30) |
 | `GROQ_API_KEY` | Provider teks legacy utama | Hanya `legacy`; jika kosong/gagal, mencoba Ollama |
 | `OLLAMA_BASE_URL` | Endpoint fallback teks dan vision | `http://localhost:11434/v1` |
 | `GOOGLE_API_KEY` | Gemini vision legacy | Hanya dibutuhkan dalam mode `legacy` |
@@ -454,7 +455,7 @@ dapat mengubah keputusan legacy `REVIEW` menjadi `AUTO_ACCEPT`. Soft verifier
 acceptance lama. Dataset kalibrasi dapat dibangun melalui
 `eval/mapping_verifier_dataset.py`; gold hanya dimasukkan bila diberikan eksplisit.
 
-Runtime default memakai satu model, `gemini-3.8-flash` lewat gateway Octa (D28), untuk reranking, pemahaman struktur opt-in, dan klasifikasi foto. Nama model legacy yang menjadi konstanta kode adalah teks Groq `openai/gpt-oss-120b`, teks Ollama `llama3.1:8b`, voter kedua OpenRouter `qwen/qwen2.5-vl-72b-instruct`, dan fallback vision Ollama `qwen2.5-vl:7b`; vision utama legacy memakai `GEMINI_MODEL_NAME` dengan default `gemini-flash-latest`. Embedding lokal menggunakan `BAAI/bge-m3` (D22) dan bukan LLM generatif.
+Runtime default memakai satu model, `gemini-3.8-flash` lewat gateway OpenAI-compatible (9Router atau Gater, setara; D30), untuk reranking, pemahaman struktur opt-in, dan klasifikasi foto. Nama model legacy yang menjadi konstanta kode adalah teks Groq `openai/gpt-oss-120b`, teks Ollama `llama3.1:8b`, voter kedua OpenRouter `qwen/qwen2.5-vl-72b-instruct`, dan fallback vision Ollama `qwen2.5-vl:7b`; vision utama legacy memakai `GEMINI_MODEL_NAME` dengan default `gemini-flash-latest`. Embedding lokal menggunakan `BAAI/bge-m3` (D22) dan bukan LLM generatif.
 
 `.env` dimuat ketika modul provider/crawler diimpor. Restart aplikasi setelah mengganti konfigurasi. Lihat [DRIVE_SETUP.md](DRIVE_SETUP.md) untuk pengaturan akun dan akses folder.
 
@@ -693,7 +694,7 @@ Perintah di atas memverifikasi kode lokal sesuai marker yang dipilih. Bukti laya
 | Foto tidak ditulis | Periksa `KNOWN`, kecocokan nama varietas output, label baris Gambar, dan log alasan penolakan |
 | Folder `.env` terisi tetapi vision dilewati | UI tidak memakai folder env sebagai fallback; isi URL/ID pada form |
 | Kredensial/Drive 404 | Periksa path JSON service account, ID folder, dan sharing Viewer; jangan tempel isi private key pada log |
-| Gateway connectivity/auth/model error | Jalankan `python -B -m scripts.ninerouter_preflight` dari jaringan Indonesia; periksa endpoint `/v1`, key, model wajib, timeout, dan dukungan multimodal. Dari VPS preflight gagal karena geoblok Octa |
+| Gateway connectivity/auth/model error | Jalankan `python -B -m scripts.ninerouter_preflight`; periksa endpoint `/v1`, key, model wajib, timeout, dan dukungan multimodal |
 | Groq/Gemini/Ollama error | Hanya relevan pada rollback `legacy`; periksa key, endpoint lokal, model, dan kuota provider terkait |
 | Embedding lambat/gagal di awal | Periksa cache model, akses unduhan, dan kompatibilitas dependensi embedding |
 | Mengubah alias/domain tidak mengubah retrieval | Restart aplikasi; fingerprint representasi akan memicu rebuild indeks. Gunakan `ensure_indexed(force=True)` jika indeks berasal dari versi lama |

@@ -64,8 +64,22 @@ def _status_code(exc: BaseException) -> int | None:
     return status if isinstance(status, int) else None
 
 
+def _unwrap(exc: BaseException) -> BaseException:
+    """Instructor wraps provider exceptions in InstructorRetryException; classify the original.
+
+    Without this a transient 503/504 or connection error looked like a permanent request error and was never
+    retried (found on the Gater runs, 13 Dec 2026).
+    """
+    seen = 0
+    while type(exc).__name__ == "InstructorRetryException" and exc.__cause__ is not None and seen < 5:
+        exc = exc.__cause__
+        seen += 1
+    return exc
+
+
 def classify_provider_exception(exc: BaseException) -> ProviderFailureKind:
     """Classify using structured exception data, conservatively by default."""
+    exc = _unwrap(exc)
     if isinstance(exc, ProviderCallError):
         return exc.failure_kind
     if isinstance(exc, (TimeoutError, ConnectionError)):
@@ -94,6 +108,7 @@ def classify_provider_exception(exc: BaseException) -> ProviderFailureKind:
 
 def classify_ninerouter_exception(exc: BaseException) -> ProviderFailureKind:
     """Granular classification for 9Router's OpenAI-compatible boundary."""
+    exc = _unwrap(exc)
     if isinstance(exc, ProviderCallError):
         return exc.failure_kind
     names = {cls.__name__ for cls in type(exc).__mro__}

@@ -1,0 +1,310 @@
+{
+  "run": "B01",
+  "kind": "atribut",
+  "rep": 3,
+  "file": "B01_brin_morfologi_capsicum.xlsx",
+  "sheet": "Karakter Morfologi",
+  "format": "transposed",
+  "header_rows": null,
+  "drive": null,
+  "max_images": 5,
+  "k": 8,
+  "commit": "045f153",
+  "sha256_berkas": "3485185a6287c82fbf9817b5547461dec2686e826c49dc1bb20b63ec870501c6",
+  "start": "2026-12-13 22:41:02",
+  "s2_keys": [
+    [
+      "Spesies",
+      "",
+      "r_14"
+    ],
+    [
+      "Tinggi Tanaman (cm) - fase vegetatif",
+      "",
+      "r_2"
+    ],
+    [
+      "Diameter batang (mm) - fase vegetatif",
+      "",
+      "r_2"
+    ],
+    [
+      "Tinggi Batang (cm) - fase vegetatif",
+      "",
+      "r_2"
+    ],
+    [
+      "panjang daun (cm) - fase vegetatif",
+      "",
+      "r_8"
+    ],
+    [
+      "lebar daun (cm) - fase vegetatif",
+      "",
+      "r_9"
+    ],
+    [
+      "luas daun (cm) - fase vegetatif",
+      "",
+      "r_10"
+    ],
+    [
+      "panjang tangkai daun (cm) - fase vegetatif",
+      "",
+      "r_11"
+    ],
+    [
+      "Tinggi Tanaman (cm) - fase generatif",
+      "",
+      "r_2"
+    ],
+    [
+      "Diameter batang (mm) - fase generatif",
+      "",
+      "r_9"
+    ],
+    [
+      "Tinggi Batang (cm) - fase generatif",
+      "",
+      "r_2"
+    ],
+    [
+      "panjang daun (cm) - fase generatif",
+      "",
+      "r_11"
+    ],
+    [
+      "lebar daun (cm) - fase generatif",
+      "",
+      "r_9"
+    ],
+    [
+      "luas daun (cm) - fase generatif",
+      "",
+      "r_10"
+    ],
+    [
+      "panjang tangkai daun (cm) - fase generatif",
+      "",
+      "r_11"
+    ],
+    [
+      "panjang mahkota (mm)",
+      "",
+      "r_20"
+    ],
+    [
+      "lebar mahkota bunga (mm)",
+      "",
+      "r_21"
+    ],
+    [
+      "Jumlah benang sari",
+      "",
+      "r_22"
+    ],
+    [
+      "panjang putik (mm)",
+      "",
+      "r_25"
+    ],
+    [
+      "panjang benangsari (mm)",
+      "",
+      "r_28"
+    ],
+    [
+      "Panjang tangkai bunga (mm)",
+      "",
+      "r_30"
+    ],
+    [
+      "jumlah bunga/ketiak",
+      "",
+      "r_31"
+    ],
+    [
+      "panjang kelopak bunga (mm)",
+      "",
+      "r_34"
+    ],
+    [
+      "Panjang kelopak buah (mm) (1)",
+      "",
+      "r_51"
+    ],
+    [
+      "Panjang Buah muda (mm)",
+      "",
+      "r_40"
+    ],
+    [
+      "Diameter buah muda (mm)",
+      "",
+      "r_39"
+    ],
+    [
+      "Panjang tangkai buah muda (mm)",
+      "",
+      "r_39"
+    ],
+    [
+      "Diameter kelopak buah muda (mm)",
+      "",
+      "r_41"
+    ],
+    [
+      "Panjang kelopak buah (mm) (2)",
+      "",
+      "r_51"
+    ],
+    [
+      "Panjang Buah masak (mm)",
+      "",
+      "r_49"
+    ],
+    [
+      "Diameter buah masak (mm)",
+      "",
+      "r_50"
+    ],
+    [
+      "Panjang tangkai buah masak (mm)",
+      "",
+      "r_48"
+    ],
+    [
+      "Diameter kelopak buah masak (mm)",
+      "",
+      "r_52"
+    ],
+    [
+      "Ketebalan dinding buah",
+      "",
+      "r_55"
+    ],
+    [
+      "Jumlah biji per buah",
+      "",
+      "r_55"
+    ],
+    [
+      "Berat per buah (g)",
+      "",
+      "r_55"
+    ],
+    [
+      "Jumlah buah per tanaman",
+      "",
+      "r_55"
+    ],
+    [
+      "Warna hipokotil",
+      "",
+      "r_19"
+    ],
+    [
+      "Bulu halus hipokotil",
+      "",
+      "r_5"
+    ],
+    [
+      "Warna daun kotiledon",
+      "",
+      "r_7"
+    ],
+    [
+      "Bentuk daun kotiledon",
+      "",
+      "r_14"
+    ],
+    [
+      "Warna batang muda",
+      "",
+      "r_44"
+    ],
+    [
+      "Bulu halus batang",
+      "",
+      "r_5"
+    ],
+    [
+      "Bentuk batang",
+      "",
+      "r_16"
+    ],
+    [
+      "Warna batang utama",
+      "",
+      "r_44"
+    ],
+    [
+      "Warna buku batang",
+      "",
+      "r_44"
+    ],
+    [
+      "Perawakan tanaman",
+      "",
+      "r_32"
+    ],
+    [
+      "Antosianin Buku Batang Dewasa",
+      "",
+      "r_5"
+    ],
+    [
+      "Bulu halus daun",
+      "",
+      "r_6"
+    ],
+    [
+      "Warna mahkota bunga",
+      "",
+      "r_19"
+    ],
+    [
+      "Warna bercak mahkota",
+      "",
+      "r_19"
+    ],
+    [
+      "Bentuk mahkota bunga",
+      "",
+      "r_23"
+    ],
+    [
+      "Warna Kepala putik",
+      "",
+      "r_24"
+    ],
+    [
+      "Tepi Kelopak Bunga",
+      "",
+      "r_33"
+    ],
+    [
+      "Penyempitan Melingkar Kelopak",
+      "",
+      "r_43"
+    ],
+    [
+      "Gigi Kelopak Bunga",
+      "",
+      "r_35"
+    ]
+  ],
+  "images_discovered": 0,
+  "n_mapping": 68,
+  "n_vision": 0,
+  "fingerprint": "26246f04b77a99d6ad163fffe6dae2eef439a5c47aa09a5dbc1283389e50b5cf",
+  "errors": [
+    "atribut \"Antosianin Buku Batang Dewasa\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mengukur keberadaan antosianin pada buku batang dewasa, bukan salah satu sifat yang didefinisikan pada baris kanonik mana pun. Kandidat r_5 memang berdomain batang, tetapi mendeskripsikan kerambutan (hairiness), bukan antosianin.",
+    "atribut \"Bulu halus daun\" -> r_6 punya confidence 0.50 di bawah ambang 0.6",
+    "atribut \"Warna Kepala putik\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Warna Kepala putik berarti warna kepala putik (stigma), sedangkan kandidat terdekat r_24 adalah warna tangkai putik (stil). Tidak ada kandidat yang secara semantik mewakili warna stigma, sehingga lebih tepat NULL daripada memetakan ke atribut yang berbeda.",
+    "atribut \"Penyempitan Melingkar Kelopak\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini menggambarkan ada/tidaknya penyempitan melingkar pada kelopak (kaliks), dengan nilai biner Ada/Tidak Ada. Kandidat kelopak yang tersedia hanya mencakup bentuk (r_33, r_42), panjang (r_34, r_40), warna (r_35), dan keliling (r_41) dengan contoh nilai yang sama sekali berbeda, sehingga tidak ada baris kanonik yang cocok secara meyakinkan.",
+    "atribut \"Gigi Kelopak Bunga\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mencatat ada/tidaknya gerigi (teeth) pada tepi kelopak bunga. Kandidat terdekat hanya 'bentuk kelopak bunga' (r_33) atau 'panjang kelopak bunga' (r_34), namun keduanya mengukur morfologi lain (bentuk cup, panjang cm), bukan keberadaan gerigi tepi. Karena tidak ada baris kanonik yang mewakili sifat margin/dentate kelopak, dipilih NULL daripada menebak."
+  ],
+  "status": "ok",
+  "detik": 680.5
+}

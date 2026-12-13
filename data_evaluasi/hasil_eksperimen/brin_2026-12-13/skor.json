@@ -1,0 +1,6496 @@
+{
+  "B01": {
+    "per_rep": {
+      "2": {
+        "S1": {
+          "n_target": 34,
+          "n_tanpa_target": 33,
+          "precision": 0.9166666666666666,
+          "recall": 0.3235294117647059,
+          "f1": 0.4782608695652174,
+          "recall_atribut_baru": 0.9696969696969697
+        },
+        "S2": {
+          "n_target": 34,
+          "n_tanpa_target": 33,
+          "precision": 0.44776119402985076,
+          "recall": 0.8823529411764706,
+          "f1": 0.5940594059405941,
+          "recall_atribut_baru": 0.0
+        },
+        "S4": {
+          "n_target": 34,
+          "n_tanpa_target": 33,
+          "precision": 0.7111111111111111,
+          "recall": 0.9411764705882353,
+          "f1": 0.8101265822784811,
+          "recall_atribut_baru": 0.6363636363636364
+        },
+        "ci_f1_S4": [
+          0.6874999999999999,
+          0.8947368421052632
+        ],
+        "beban": {
+          "AUTO_ACCEPT_benar": 32,
+          "AUTO_ACCEPT_salah": 11,
+          "REVIEW_NULL": 22,
+          "REVIEW_RAGU": 2,
+          "lain": 0
+        },
+        "sel": {
+          "n_varietas": 13,
+          "n_kolom": 13,
+          "kolom_benar": 13,
+          "ketat": {
+            "benar": 266,
+            "salah_tulis": 93,
+            "harapan": 352,
+            "terlewat": 86,
+            "precision": 0.7409470752089137,
+            "recall": 0.7556818181818182,
+            "f1": 0.7482419127988749
+          },
+          "posisi": {
+            "benar": 266,
+            "salah_tulis": 93,
+            "harapan": 352,
+            "terlewat": 86,
+            "precision": 0.7409470752089137,
+            "recall": 0.7556818181818182,
+            "f1": 0.7482419127988749
+          },
+          "sel": {
+            "habitus|Kerinci": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Bara": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Purbaya": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Genie": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Balebat": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Baja": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Red kriss": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Tangguh 77": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Pilar": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Big red": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Big top": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Thunder long": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Andalas": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "tinggi_tanaman|Kerinci": [
+              [
+                "21.73",
+                "22.8",
+                "28.37",
+                "36.33"
+              ],
+              [
+                "36.33"
+              ]
+            ],
+            "tinggi_tanaman|Bara": [
+              [
+                "22.5",
+                "23.33",
+                "25.67",
+                "40.23"
+              ],
+              [
+                "40.23"
+              ]
+            ],
+            "tinggi_tanaman|Purbaya": [
+              [
+                "31.33",
+                "32.67",
+                "47.33",
+                "59.67"
+              ],
+              [
+                "59.67"
+              ]
+            ],
+            "tinggi_tanaman|Genie": [
+              [
+                "19",
+                "19.5",
+                "23.67",
+                "25"
+              ],
+              [
+                "25"
+              ]
+            ],
+            "tinggi_tanaman|Balebat": [
+              [
+                "13.5",
+                "15.67",
+                "25",
+                "32.67"
+              ],
+              [
+                "32.67"
+              ]
+            ],
+            "tinggi_tanaman|Baja": [
+              [
+                "13.83",
+                "18.63",
+                "18.67",
+                "26.5"
+              ],
+              [
+                "26.5"
+              ]
+            ],
+            "tinggi_tanaman|Red kriss": [
+              [
+                "18.67",
+                "23.67",
+                "24.83",
+                "26.33"
+              ],
+              [
+                "24.83"
+              ]
+            ],
+            "tinggi_tanaman|Tangguh 77": [
+              [
+                "11.67",
+                "14.33",
+                "20.73",
+                "8.33"
+              ],
+              [
+                "20.73"
+              ]
+            ],
+            "tinggi_tanaman|Pilar": [
+              [
+                "12.67",
+                "15",
+                "18.5",
+                "28"
+              ],
+              [
+                "28"
+              ]
+            ],
+            "tinggi_tanaman|Big red": [
+              [
+                "15.07",
+                "18",
+                "22.5",
+                "32"
+              ],
+              [
+                "32"
+              ]
+            ],
+            "tinggi_tanaman|Big top": [
+              [
+                "18",
+                "18.13",
+                "19.5",
+                "27"
+              ],
+              [
+                "27"
+              ]
+            ],
+            "tinggi_tanaman|Thunder long": [
+              [
+                "14.17",
+                "16.5",
+                "19.83",
+                "24.83"
+              ],
+              [
+                "24.83"
+              ]
+            ],
+            "batang|Kerinci": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Bara": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Purbaya": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Genie": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Balebat": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Baja": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Red kriss": [
+              [
+                "jarang (sparse)",
+                "tidak ada (glabrous)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Tangguh 77": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Pilar": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Big red": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Big top": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Thunder long": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Andalas": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "warna_daun|Kerinci": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Bara": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Purbaya": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Genie": [
+              [
+                "hijau",
+                "hijau muda (light green)"
+              ],
+              [
+                "hijau muda (light green)"
+              ]
+            ],
+            "warna_daun|Balebat": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Baja": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Red kriss": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Tangguh 77": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Pilar": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Big red": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Big top": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Thunder long": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Andalas": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "panjang_daun|Kerinci": [
+              [
+                "7.65",
+                "8.43"
+              ],
+              [
+                "8.43"
+              ]
+            ],
+            "panjang_daun|Bara": [
+              [
+                "6.59",
+                "7.07"
+              ],
+              [
+                "7.07"
+              ]
+            ],
+            "panjang_daun|Purbaya": [
+              [
+                "12.79",
+                "13.44"
+              ],
+              [
+                "13.44"
+              ]
+            ],
+            "panjang_daun|Genie": [
+              [
+                "4.05",
+                "4.19"
+              ],
+              [
+                "4.19"
+              ]
+            ],
+            "panjang_daun|Balebat": [
+              [
+                "3.75",
+                "5.8"
+              ],
+              [
+                "5.8"
+              ]
+            ],
+            "panjang_daun|Baja": [
+              [
+                "3.85",
+                "4.01"
+              ],
+              [
+                "3.85"
+              ]
+            ],
+            "panjang_daun|Red kriss": [
+              [
+                "4.39",
+                "4.5"
+              ],
+              [
+                "4.5"
+              ]
+            ],
+            "panjang_daun|Tangguh 77": [
+              [
+                "3.89",
+                "4.31"
+              ],
+              [
+                "4.31"
+              ]
+            ],
+            "panjang_daun|Pilar": [
+              [
+                "4.12",
+                "4.6"
+              ],
+              [
+                "4.6"
+              ]
+            ],
+            "panjang_daun|Big red": [
+              [
+                "3.65",
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "panjang_daun|Big top": [
+              [
+                "3.35",
+                "3.76"
+              ],
+              [
+                "3.35"
+              ]
+            ],
+            "panjang_daun|Thunder long": [
+              [
+                "4.39",
+                "5.87"
+              ],
+              [
+                "5.87"
+              ]
+            ],
+            "lebar_daun|Kerinci": [
+              [
+                "3.51",
+                "3.72"
+              ],
+              [
+                "3.72"
+              ]
+            ],
+            "lebar_daun|Bara": [
+              [
+                "3.25",
+                "3.45"
+              ],
+              [
+                "3.45"
+              ]
+            ],
+            "lebar_daun|Purbaya": [
+              [
+                "7.19",
+                "8.01"
+              ],
+              [
+                "8.01"
+              ]
+            ],
+            "lebar_daun|Genie": [
+              [
+                "2.06",
+                "2.2"
+              ],
+              [
+                "2.2"
+              ]
+            ],
+            "lebar_daun|Balebat": [
+              [
+                "1.94",
+                "2.64"
+              ],
+              [
+                "2.64"
+              ]
+            ],
+            "lebar_daun|Baja": [
+              [
+                "1.55",
+                "1.6"
+              ],
+              [
+                "1.6"
+              ]
+            ],
+            "lebar_daun|Red kriss": [
+              [
+                "2.17"
+              ],
+              [
+                "2.17"
+              ]
+            ],
+            "lebar_daun|Tangguh 77": [
+              [
+                "1.68",
+                "1.72"
+              ],
+              [
+                "1.68"
+              ]
+            ],
+            "lebar_daun|Pilar": [
+              [
+                "1.78",
+                "1.84"
+              ],
+              [
+                "1.84"
+              ]
+            ],
+            "lebar_daun|Big red": [
+              [
+                "1.75",
+                "2.92"
+              ],
+              [
+                "2.92"
+              ]
+            ],
+            "lebar_daun|Big top": [
+              [
+                "1.35",
+                "1.55"
+              ],
+              [
+                "1.35"
+              ]
+            ],
+            "lebar_daun|Thunder long": [
+              [
+                "2.2",
+                "2.29"
+              ],
+              [
+                "2.2"
+              ]
+            ],
+            "luas_daun|Kerinci": [
+              [
+                "14.56",
+                "17.02"
+              ],
+              [
+                "17.02"
+              ]
+            ],
+            "luas_daun|Bara": [
+              [
+                "11.61",
+                "13.23"
+              ],
+              [
+                "13.23"
+              ]
+            ],
+            "luas_daun|Purbaya": [
+              [
+                "50.27",
+                "58.98"
+              ],
+              [
+                "58.98"
+              ]
+            ],
+            "luas_daun|Genie": [
+              [
+                "4.55",
+                "5.03"
+              ],
+              [
+                "5.03"
+              ]
+            ],
+            "luas_daun|Balebat": [
+              [
+                "4.65",
+                "9.84"
+              ],
+              [
+                "9.84"
+              ]
+            ],
+            "luas_daun|Baja": [
+              [
+                "3.9",
+                "3.97"
+              ],
+              [
+                "3.97"
+              ]
+            ],
+            "luas_daun|Red kriss": [
+              [
+                "5.97",
+                "6.16"
+              ],
+              [
+                "6.16"
+              ]
+            ],
+            "luas_daun|Tangguh 77": [
+              [
+                "4.39",
+                "4.72"
+              ],
+              [
+                "4.72"
+              ]
+            ],
+            "luas_daun|Pilar": [
+              [
+                "4.84",
+                "5.41"
+              ],
+              [
+                "5.41"
+              ]
+            ],
+            "luas_daun|Big red": [
+              [
+                "4.04",
+                "9.8"
+              ],
+              [
+                "9.8"
+              ]
+            ],
+            "luas_daun|Big top": [
+              [
+                "2.97",
+                "3.74"
+              ],
+              [
+                "2.97"
+              ]
+            ],
+            "luas_daun|Thunder long": [
+              [
+                "6.42",
+                "8.37"
+              ],
+              [
+                "8.37"
+              ]
+            ],
+            "panjang_tangkai_daun|Kerinci": [
+              [
+                "2.57",
+                "3.49"
+              ],
+              [
+                "3.49"
+              ]
+            ],
+            "panjang_tangkai_daun|Bara": [
+              [
+                "2.29",
+                "3.51"
+              ],
+              [
+                "3.51"
+              ]
+            ],
+            "panjang_tangkai_daun|Purbaya": [
+              [
+                "3.85",
+                "4.62"
+              ],
+              [
+                "4.62"
+              ]
+            ],
+            "panjang_tangkai_daun|Genie": [
+              [
+                "1.46",
+                "1.61"
+              ],
+              [
+                "1.46"
+              ]
+            ],
+            "panjang_tangkai_daun|Balebat": [
+              [
+                "1.34",
+                "2.45"
+              ],
+              [
+                "2.45"
+              ]
+            ],
+            "panjang_tangkai_daun|Baja": [
+              [
+                "1.69",
+                "1.88"
+              ],
+              [
+                "1.88"
+              ]
+            ],
+            "panjang_tangkai_daun|Red kriss": [
+              [
+                "1.66",
+                "2.18"
+              ],
+              [
+                "2.18"
+              ]
+            ],
+            "panjang_tangkai_daun|Tangguh 77": [
+              [
+                "1.51",
+                "1.68"
+              ],
+              [
+                "1.51"
+              ]
+            ],
+            "panjang_tangkai_daun|Pilar": [
+              [
+                "2.19",
+                "2.32"
+              ],
+              [
+                "2.19"
+              ]
+            ],
+            "panjang_tangkai_daun|Big red": [
+              [
+                "1.64",
+                "1.94"
+              ],
+              [
+                "1.94"
+              ]
+            ],
+            "panjang_tangkai_daun|Big top": [
+              [
+                "1.31",
+                "1.97"
+              ],
+              [
+                "1.31"
+              ]
+            ],
+            "panjang_tangkai_daun|Thunder long": [
+              [
+                "1.81",
+                "1.97"
+              ],
+              [
+                "1.97"
+              ]
+            ],
+            "bentuk_ujung_daun|Kerinci": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Bara": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Purbaya": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Genie": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Balebat": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Baja": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Red kriss": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Tangguh 77": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Pilar": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Big red": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Big top": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Thunder long": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Andalas": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Kerinci": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Bara": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Purbaya": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Genie": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Balebat": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Baja": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Red kriss": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Tangguh 77": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Pilar": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Big red": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Big top": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Thunder long": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Andalas": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_daun|Kerinci": [
+              [
+                "lanset (lanceolate)",
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Bara": [
+              [
+                "lanset (lanceolate)",
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Purbaya": [
+              [
+                "lanset (lanceolate)",
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Genie": [
+              [
+                "lanset (lanceolate)",
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Balebat": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Baja": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Red kriss": [
+              [
+                "lanset (lanceolate)",
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Tangguh 77": [
+              [
+                "lanset (lanceolate)",
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Pilar": [
+              [
+                "lanset (lanceolate)",
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Big red": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Big top": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Thunder long": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Andalas": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "tepi_daun|Kerinci": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Bara": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Purbaya": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Genie": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Balebat": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Baja": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Red kriss": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Tangguh 77": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Pilar": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Big red": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Big top": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Thunder long": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Andalas": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "kedudukan_daun|Kerinci": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Bara": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Purbaya": [
+              [
+                "tegak (erect)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Genie": [
+              [
+                "tegak (erect)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Balebat": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Baja": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Red kriss": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Tangguh 77": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Pilar": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Big red": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Big top": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Thunder long": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Andalas": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "warna_mahkota|Kerinci": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Bara": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Purbaya": [
+              [
+                "hijau kekuningan (yellow-green)"
+              ],
+              [
+                "hijau kekuningan (yellow-green)"
+              ]
+            ],
+            "warna_mahkota|Genie": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Balebat": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Baja": [
+              [
+                "putih susu / krem (off-white / cream)"
+              ],
+              [
+                "putih susu / krem (off-white / cream)"
+              ]
+            ],
+            "warna_mahkota|Red kriss": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Tangguh 77": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Pilar": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Big red": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Big top": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Thunder long": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "panjang_mahkota|Kerinci": [
+              [
+                "6.92"
+              ],
+              [
+                "6.92"
+              ]
+            ],
+            "panjang_mahkota|Bara": [
+              [
+                "7.21"
+              ],
+              [
+                "7.21"
+              ]
+            ],
+            "panjang_mahkota|Purbaya": [
+              [
+                "6.57"
+              ],
+              [
+                "6.57"
+              ]
+            ],
+            "panjang_mahkota|Genie": [
+              [
+                "6.64"
+              ],
+              [
+                "6.64"
+              ]
+            ],
+            "panjang_mahkota|Balebat": [
+              [
+                "8.06"
+              ],
+              [
+                "8.06"
+              ]
+            ],
+            "panjang_mahkota|Baja": [
+              [
+                "8.39"
+              ],
+              [
+                "8.39"
+              ]
+            ],
+            "panjang_mahkota|Red kriss": [
+              [
+                "6.09"
+              ],
+              [
+                "6.09"
+              ]
+            ],
+            "panjang_mahkota|Tangguh 77": [
+              [
+                "9.3"
+              ],
+              [
+                "9.3"
+              ]
+            ],
+            "panjang_mahkota|Pilar": [
+              [
+                "8.27"
+              ],
+              [
+                "8.27"
+              ]
+            ],
+            "panjang_mahkota|Big red": [
+              [
+                "9.27"
+              ],
+              [
+                "9.27"
+              ]
+            ],
+            "panjang_mahkota|Big top": [
+              [
+                "8.71"
+              ],
+              [
+                "8.71"
+              ]
+            ],
+            "panjang_mahkota|Thunder long": [
+              [
+                "10.64"
+              ],
+              [
+                "10.64"
+              ]
+            ],
+            "lebar_mahkota_bunga|Kerinci": [
+              [
+                "3.88"
+              ],
+              [
+                "3.88"
+              ]
+            ],
+            "lebar_mahkota_bunga|Bara": [
+              [
+                "3.58"
+              ],
+              [
+                "3.58"
+              ]
+            ],
+            "lebar_mahkota_bunga|Purbaya": [
+              [
+                "3.59"
+              ],
+              [
+                "3.59"
+              ]
+            ],
+            "lebar_mahkota_bunga|Genie": [
+              [
+                "3.6"
+              ],
+              [
+                "3.6"
+              ]
+            ],
+            "lebar_mahkota_bunga|Balebat": [
+              [
+                "4.19"
+              ],
+              [
+                "4.19"
+              ]
+            ],
+            "lebar_mahkota_bunga|Baja": [
+              [
+                "4.46"
+              ],
+              [
+                "4.46"
+              ]
+            ],
+            "lebar_mahkota_bunga|Red kriss": [
+              [
+                "3.51"
+              ],
+              [
+                "3.51"
+              ]
+            ],
+            "lebar_mahkota_bunga|Tangguh 77": [
+              [
+                "4.25"
+              ],
+              [
+                "4.25"
+              ]
+            ],
+            "lebar_mahkota_bunga|Pilar": [
+              [
+                "4.4"
+              ],
+              [
+                "4.4"
+              ]
+            ],
+            "lebar_mahkota_bunga|Big red": [
+              [
+                "4.85"
+              ],
+              [
+                "4.85"
+              ]
+            ],
+            "lebar_mahkota_bunga|Big top": [
+              [
+                "3.63"
+              ],
+              [
+                "3.63"
+              ]
+            ],
+            "lebar_mahkota_bunga|Thunder long": [
+              [
+                "4.99"
+              ],
+              [
+                "4.99"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Kerinci": [
+              [
+                "5.11"
+              ],
+              [
+                "5.11"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Bara": [
+              [
+                "5.11"
+              ],
+              [
+                "5.11"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Purbaya": [
+              [
+                "5.44"
+              ],
+              [
+                "5.44"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Genie": [
+              [
+                "5"
+              ],
+              [
+                "5"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Balebat": [
+              [
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Baja": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Red kriss": [
+              [
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Tangguh 77": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Pilar": [
+              [
+                "5"
+              ],
+              [
+                "5"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Big red": [
+              [
+                "5"
+              ],
+              [
+                "5"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Big top": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Thunder long": [
+              [
+                "6.33"
+              ],
+              [
+                "6.33"
+              ]
+            ],
+            "bentuk_bunga|Kerinci": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Bara": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Purbaya": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Genie": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Balebat": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Baja": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Red kriss": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Tangguh 77": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Pilar": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Big red": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Big top": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Thunder long": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "warna_tangkai_putik|Kerinci": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Bara": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Purbaya": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Genie": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Balebat": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Baja": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Red kriss": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Tangguh 77": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Pilar": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Big red": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Big top": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Thunder long": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "panjang_putik|Kerinci": [
+              [
+                "7.66"
+              ],
+              [
+                "7.66"
+              ]
+            ],
+            "panjang_putik|Bara": [
+              [
+                "7.17"
+              ],
+              [
+                "7.17"
+              ]
+            ],
+            "panjang_putik|Purbaya": [
+              [
+                "6.39"
+              ],
+              [
+                "6.39"
+              ]
+            ],
+            "panjang_putik|Genie": [
+              [
+                "6.61"
+              ],
+              [
+                "6.61"
+              ]
+            ],
+            "panjang_putik|Balebat": [
+              [
+                "6.66"
+              ],
+              [
+                "6.66"
+              ]
+            ],
+            "panjang_putik|Baja": [
+              [
+                "6.44"
+              ],
+              [
+                "6.44"
+              ]
+            ],
+            "panjang_putik|Red kriss": [
+              [
+                "5.92"
+              ],
+              [
+                "5.92"
+              ]
+            ],
+            "panjang_putik|Tangguh 77": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "panjang_putik|Pilar": [
+              [
+                "6.42"
+              ],
+              [
+                "6.42"
+              ]
+            ],
+            "panjang_putik|Big red": [
+              [
+                "6.51"
+              ],
+              [
+                "6.51"
+              ]
+            ],
+            "panjang_putik|Big top": [
+              [
+                "5.98"
+              ],
+              [
+                "5.98"
+              ]
+            ],
+            "panjang_putik|Thunder long": [
+              [
+                "7.07"
+              ],
+              [
+                "7.07"
+              ]
+            ],
+            "warna_kepala_sari|Kerinci": [
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ],
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ]
+            ],
+            "warna_kepala_sari|Bara": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Purbaya": [
+              [
+                "kuning (yellow)"
+              ],
+              [
+                "kuning (yellow)"
+              ]
+            ],
+            "warna_kepala_sari|Genie": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Balebat": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Baja": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Red kriss": [
+              [
+                "biru / pucat (blue / pale)"
+              ],
+              [
+                "biru / pucat (blue / pale)"
+              ]
+            ],
+            "warna_kepala_sari|Tangguh 77": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Pilar": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Big red": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Big top": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Thunder long": [
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ],
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ]
+            ],
+            "warna_tangkai_sari|Kerinci": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Bara": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Purbaya": [
+              [
+                "ungu (purple)"
+              ],
+              [
+                "ungu (purple)"
+              ]
+            ],
+            "warna_tangkai_sari|Genie": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Balebat": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Baja": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Red kriss": [
+              [
+                "lainnya (other)"
+              ],
+              [
+                "lainnya (other)"
+              ]
+            ],
+            "warna_tangkai_sari|Tangguh 77": [
+              [
+                "ungu (purple)"
+              ],
+              [
+                "ungu (purple)"
+              ]
+            ],
+            "warna_tangkai_sari|Pilar": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Big red": [
+              [
+                "ungu (purple)"
+              ],
+              [
+                "ungu (purple)"
+              ]
+            ],
+            "warna_tangkai_sari|Big top": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Thunder long": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "panjang_benangsari|Kerinci": [
+              [
+                "5.23"
+              ],
+              [
+                "5.23"
+              ]
+            ],
+            "panjang_benangsari|Bara": [
+              [
+                "5.04"
+              ],
+              [
+                "5.04"
+              ]
+            ],
+            "panjang_benangsari|Purbaya": [
+              [
+                "4.38"
+              ],
+              [
+                "4.38"
+              ]
+            ],
+            "panjang_benangsari|Genie": [
+              [
+                "4.41"
+              ],
+              [
+                "4.41"
+              ]
+            ],
+            "panjang_benangsari|Balebat": [
+              [
+                "5.47"
+              ],
+              [
+                "5.47"
+              ]
+            ],
+            "panjang_benangsari|Baja": [
+              [
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "panjang_benangsari|Red kriss": [
+              [
+                "4.05"
+              ],
+              [
+                "4.05"
+              ]
+            ],
+            "panjang_benangsari|Tangguh 77": [
+              [
+                "4.46"
+              ],
+              [
+                "4.46"
+              ]
+            ],
+            "panjang_benangsari|Pilar": [
+              [
+                "4.83"
+              ],
+              [
+                "4.83"
+              ]
+            ],
+            "panjang_benangsari|Big red": [
+              [
+                "5.23"
+              ],
+              [
+                "5.23"
+              ]
+            ],
+            "panjang_benangsari|Big top": [
+              [
+                "4.83"
+              ],
+              [
+                "4.83"
+              ]
+            ],
+            "panjang_benangsari|Thunder long": [
+              [
+                "4.84"
+              ],
+              [
+                "4.84"
+              ]
+            ],
+            "warna_gagang_bunga|Kerinci": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Bara": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Purbaya": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Genie": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Balebat": [
+              [
+                "hijau keungguan / ungu (purplish green / purple)"
+              ],
+              [
+                "hijau keungguan / ungu (purplish green / purple)"
+              ]
+            ],
+            "warna_gagang_bunga|Baja": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Red kriss": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Tangguh 77": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Pilar": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Big red": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Big top": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Thunder long": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "panjang_gagang_bunga|Kerinci": [
+              [
+                "15.69"
+              ],
+              [
+                "15.69"
+              ]
+            ],
+            "panjang_gagang_bunga|Bara": [
+              [
+                "15.64"
+              ],
+              [
+                "15.64"
+              ]
+            ],
+            "panjang_gagang_bunga|Purbaya": [
+              [
+                "17.07"
+              ],
+              [
+                "17.07"
+              ]
+            ],
+            "panjang_gagang_bunga|Genie": [
+              [
+                "17.23"
+              ],
+              [
+                "17.23"
+              ]
+            ],
+            "panjang_gagang_bunga|Balebat": [
+              [
+                "18.51"
+              ],
+              [
+                "18.51"
+              ]
+            ],
+            "panjang_gagang_bunga|Baja": [
+              [
+                "14.73"
+              ],
+              [
+                "14.73"
+              ]
+            ],
+            "panjang_gagang_bunga|Red kriss": [
+              [
+                "12.69"
+              ],
+              [
+                "12.69"
+              ]
+            ],
+            "panjang_gagang_bunga|Tangguh 77": [
+              [
+                "18.56"
+              ],
+              [
+                "18.56"
+              ]
+            ],
+            "panjang_gagang_bunga|Pilar": [
+              [
+                "12.88"
+              ],
+              [
+                "12.88"
+              ]
+            ],
+            "panjang_gagang_bunga|Big red": [
+              [
+                "16.28"
+              ],
+              [
+                "16.28"
+              ]
+            ],
+            "panjang_gagang_bunga|Big top": [
+              [
+                "14.86"
+              ],
+              [
+                "14.86"
+              ]
+            ],
+            "panjang_gagang_bunga|Thunder long": [
+              [
+                "22.65"
+              ],
+              [
+                "22.65"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Kerinci": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Bara": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Purbaya": [
+              [
+                "2"
+              ],
+              [
+                "2"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Genie": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Balebat": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Baja": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Red kriss": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Tangguh 77": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Pilar": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Big red": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Big top": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "jumlah_gagang_bunga_ruas|Thunder long": [
+              [
+                "1"
+              ],
+              [
+                "1"
+              ]
+            ],
+            "posisi_bunga|Kerinci": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Bara": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Purbaya": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Genie": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Balebat": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Baja": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Red kriss": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Tangguh 77": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Pilar": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Big red": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Big top": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Thunder long": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "panjang_kelopak_bunga|Kerinci": [
+              [
+                "3.29"
+              ],
+              [
+                "3.29"
+              ]
+            ],
+            "panjang_kelopak_bunga|Bara": [
+              [
+                "3.49"
+              ],
+              [
+                "3.49"
+              ]
+            ],
+            "panjang_kelopak_bunga|Purbaya": [
+              [
+                "3.07"
+              ],
+              [
+                "3.07"
+              ]
+            ],
+            "panjang_kelopak_bunga|Genie": [
+              [
+                "3.11"
+              ],
+              [
+                "3.11"
+              ]
+            ],
+            "panjang_kelopak_bunga|Balebat": [
+              [
+                "3.34"
+              ],
+              [
+                "3.34"
+              ]
+            ],
+            "panjang_kelopak_bunga|Baja": [
+              [
+                "3.38"
+              ],
+              [
+                "3.38"
+              ]
+            ],
+            "panjang_kelopak_bunga|Red kriss": [
+              [
+                "3.02"
+              ],
+              [
+                "3.02"
+              ]
+            ],
+            "panjang_kelopak_bunga|Tangguh 77": [
+              [
+                "3.19"
+              ],
+              [
+                "3.19"
+              ]
+            ],
+            "panjang_kelopak_bunga|Pilar": [
+              [
+                "3.78"
+              ],
+              [
+                "3.78"
+              ]
+            ],
+            "panjang_kelopak_bunga|Big red": [
+              [
+                "3.46"
+              ],
+              [
+                "3.46"
+              ]
+            ],
+            "panjang_kelopak_bunga|Big top": [
+              [
+                "2.9"
+              ],
+              [
+                "2.9"
+              ]
+            ],
+            "panjang_kelopak_bunga|Thunder long": [
+              [
+                "2.81"
+              ],
+              [
+                "2.81"
+              ]
+            ],
+            "panjang_buah_muda|Kerinci": [
+              [
+                "39.22"
+              ],
+              [
+                "39.22"
+              ]
+            ],
+            "panjang_buah_muda|Bara": [
+              [
+                "29.66"
+              ],
+              [
+                "29.66"
+              ]
+            ],
+            "panjang_buah_muda|Purbaya": [
+              [
+                "29.39"
+              ],
+              [
+                "29.39"
+              ]
+            ],
+            "panjang_tangkai_buah_muda|Kerinci": [
+              [
+                "31.42"
+              ],
+              [
+                "31.42"
+              ]
+            ],
+            "panjang_tangkai_buah_muda|Bara": [
+              [
+                "24.28"
+              ],
+              [
+                "24.28"
+              ]
+            ],
+            "panjang_tangkai_buah_muda|Purbaya": [
+              [
+                "26.64"
+              ],
+              [
+                "26.64"
+              ]
+            ],
+            "panjang_tangkai_buah_masak|Kerinci": [
+              [
+                "36.28"
+              ],
+              [
+                "36.28"
+              ]
+            ],
+            "panjang_tangkai_buah_masak|Bara": [
+              [
+                "26.72"
+              ],
+              [
+                "26.72"
+              ]
+            ],
+            "panjang_tangkai_buah_masak|Purbaya": [
+              [
+                "27.4"
+              ],
+              [
+                "27.4"
+              ]
+            ],
+            "panjang_buah_masak|Kerinci": [
+              [
+                "40.05"
+              ],
+              [
+                "40.05"
+              ]
+            ],
+            "panjang_buah_masak|Bara": [
+              [
+                "30.67"
+              ],
+              [
+                "30.67"
+              ]
+            ],
+            "panjang_buah_masak|Purbaya": [
+              [
+                "29.95"
+              ],
+              [
+                "29.95"
+              ]
+            ],
+            "jumlah_biji_buah_masak|Kerinci": [
+              [
+                "68.89"
+              ],
+              [
+                "68.89"
+              ]
+            ],
+            "jumlah_biji_buah_masak|Bara": [
+              [
+                "54.78"
+              ],
+              [
+                "54.78"
+              ]
+            ],
+            "jumlah_biji_buah_masak|Purbaya": [
+              [
+                "34.78"
+              ],
+              [
+                "34.78"
+              ]
+            ]
+          },
+          "normalisasi": {
+            "identik": 266,
+            "berubah_setara": 0,
+            "berbeda": 80
+          }
+        },
+        "detik": 644.0
+      },
+      "3": {
+        "S1": {
+          "n_target": 34,
+          "n_tanpa_target": 33,
+          "precision": 0.9166666666666666,
+          "recall": 0.3235294117647059,
+          "f1": 0.4782608695652174,
+          "recall_atribut_baru": 0.9696969696969697
+        },
+        "S2": {
+          "n_target": 34,
+          "n_tanpa_target": 33,
+          "precision": 0.44776119402985076,
+          "recall": 0.8823529411764706,
+          "f1": 0.5940594059405941,
+          "recall_atribut_baru": 0.0
+        },
+        "S4": {
+          "n_target": 34,
+          "n_tanpa_target": 33,
+          "precision": 0.6808510638297872,
+          "recall": 0.9411764705882353,
+          "f1": 0.7901234567901235,
+          "recall_atribut_baru": 0.5757575757575758
+        },
+        "ci_f1_S4": [
+          0.6835443037974683,
+          0.8735632183908046
+        ],
+        "beban": {
+          "AUTO_ACCEPT_benar": 31,
+          "AUTO_ACCEPT_salah": 14,
+          "REVIEW_NULL": 20,
+          "REVIEW_RAGU": 2,
+          "lain": 0
+        },
+        "sel": {
+          "n_varietas": 13,
+          "n_kolom": 13,
+          "kolom_benar": 13,
+          "ketat": {
+            "benar": 249,
+            "salah_tulis": 116,
+            "harapan": 352,
+            "terlewat": 103,
+            "precision": 0.6821917808219178,
+            "recall": 0.7073863636363636,
+            "f1": 0.6945606694560669
+          },
+          "posisi": {
+            "benar": 249,
+            "salah_tulis": 116,
+            "harapan": 352,
+            "terlewat": 103,
+            "precision": 0.6821917808219178,
+            "recall": 0.7073863636363636,
+            "f1": 0.6945606694560669
+          },
+          "sel": {
+            "habitus|Kerinci": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Bara": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Purbaya": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Genie": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Balebat": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Baja": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Red kriss": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Tangguh 77": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Pilar": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Big red": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Big top": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Thunder long": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "habitus|Andalas": [
+              [
+                "erect ( tegak)"
+              ],
+              [
+                "erect ( tegak)"
+              ]
+            ],
+            "tinggi_tanaman|Kerinci": [
+              [
+                "21.73",
+                "22.8",
+                "28.37",
+                "36.33"
+              ],
+              [
+                "36.33"
+              ]
+            ],
+            "tinggi_tanaman|Bara": [
+              [
+                "22.5",
+                "23.33",
+                "25.67",
+                "40.23"
+              ],
+              [
+                "40.23"
+              ]
+            ],
+            "tinggi_tanaman|Purbaya": [
+              [
+                "31.33",
+                "32.67",
+                "47.33",
+                "59.67"
+              ],
+              [
+                "59.67"
+              ]
+            ],
+            "tinggi_tanaman|Genie": [
+              [
+                "19",
+                "19.5",
+                "23.67",
+                "25"
+              ],
+              [
+                "25"
+              ]
+            ],
+            "tinggi_tanaman|Balebat": [
+              [
+                "13.5",
+                "15.67",
+                "25",
+                "32.67"
+              ],
+              [
+                "32.67"
+              ]
+            ],
+            "tinggi_tanaman|Baja": [
+              [
+                "13.83",
+                "18.63",
+                "18.67",
+                "26.5"
+              ],
+              [
+                "26.5"
+              ]
+            ],
+            "tinggi_tanaman|Red kriss": [
+              [
+                "18.67",
+                "23.67",
+                "24.83",
+                "26.33"
+              ],
+              [
+                "24.83"
+              ]
+            ],
+            "tinggi_tanaman|Tangguh 77": [
+              [
+                "11.67",
+                "14.33",
+                "20.73",
+                "8.33"
+              ],
+              [
+                "20.73"
+              ]
+            ],
+            "tinggi_tanaman|Pilar": [
+              [
+                "12.67",
+                "15",
+                "18.5",
+                "28"
+              ],
+              [
+                "28"
+              ]
+            ],
+            "tinggi_tanaman|Big red": [
+              [
+                "15.07",
+                "18",
+                "22.5",
+                "32"
+              ],
+              [
+                "32"
+              ]
+            ],
+            "tinggi_tanaman|Big top": [
+              [
+                "18",
+                "18.13",
+                "19.5",
+                "27"
+              ],
+              [
+                "27"
+              ]
+            ],
+            "tinggi_tanaman|Thunder long": [
+              [
+                "14.17",
+                "16.5",
+                "19.83",
+                "24.83"
+              ],
+              [
+                "24.83"
+              ]
+            ],
+            "batang|Kerinci": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Bara": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Purbaya": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Genie": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Balebat": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Baja": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Red kriss": [
+              [
+                "jarang (sparse)",
+                "tidak ada (glabrous)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Tangguh 77": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Pilar": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Big red": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Big top": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Thunder long": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "batang|Andalas": [
+              [
+                "jarang (sparse)"
+              ],
+              [
+                "jarang (sparse)"
+              ]
+            ],
+            "warna_daun|Kerinci": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Bara": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Purbaya": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Genie": [
+              [
+                "hijau",
+                "hijau muda (light green)"
+              ],
+              [
+                "hijau muda (light green)"
+              ]
+            ],
+            "warna_daun|Balebat": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Baja": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Red kriss": [
+              [
+                "hijau",
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_daun|Tangguh 77": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Pilar": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Big red": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Big top": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Thunder long": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "warna_daun|Andalas": [
+              [
+                "hijau",
+                "hijau tua (dark green)"
+              ],
+              [
+                "hijau tua (dark green)"
+              ]
+            ],
+            "panjang_daun|Kerinci": [
+              [
+                "7.65",
+                "8.43"
+              ],
+              [
+                "8.43"
+              ]
+            ],
+            "panjang_daun|Bara": [
+              [
+                "6.59",
+                "7.07"
+              ],
+              [
+                "7.07"
+              ]
+            ],
+            "panjang_daun|Purbaya": [
+              [
+                "12.79",
+                "13.44"
+              ],
+              [
+                "13.44"
+              ]
+            ],
+            "panjang_daun|Genie": [
+              [
+                "4.05",
+                "4.19"
+              ],
+              [
+                "4.19"
+              ]
+            ],
+            "panjang_daun|Balebat": [
+              [
+                "3.75",
+                "5.8"
+              ],
+              [
+                "5.8"
+              ]
+            ],
+            "panjang_daun|Baja": [
+              [
+                "3.85",
+                "4.01"
+              ],
+              [
+                "3.85"
+              ]
+            ],
+            "panjang_daun|Red kriss": [
+              [
+                "4.39",
+                "4.5"
+              ],
+              [
+                "4.5"
+              ]
+            ],
+            "panjang_daun|Tangguh 77": [
+              [
+                "3.89",
+                "4.31"
+              ],
+              [
+                "4.31"
+              ]
+            ],
+            "panjang_daun|Pilar": [
+              [
+                "4.12",
+                "4.6"
+              ],
+              [
+                "4.6"
+              ]
+            ],
+            "panjang_daun|Big red": [
+              [
+                "3.65",
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "panjang_daun|Big top": [
+              [
+                "3.35",
+                "3.76"
+              ],
+              [
+                "3.35"
+              ]
+            ],
+            "panjang_daun|Thunder long": [
+              [
+                "4.39",
+                "5.87"
+              ],
+              [
+                "5.87"
+              ]
+            ],
+            "lebar_daun|Kerinci": [
+              [
+                "3.51",
+                "3.72"
+              ],
+              [
+                "3.72"
+              ]
+            ],
+            "lebar_daun|Bara": [
+              [
+                "3.25",
+                "3.45"
+              ],
+              [
+                "3.45"
+              ]
+            ],
+            "lebar_daun|Purbaya": [
+              [
+                "7.19",
+                "8.01"
+              ],
+              [
+                "8.01"
+              ]
+            ],
+            "lebar_daun|Genie": [
+              [
+                "2.06",
+                "2.2"
+              ],
+              [
+                "2.2"
+              ]
+            ],
+            "lebar_daun|Balebat": [
+              [
+                "1.94",
+                "2.64"
+              ],
+              [
+                "2.64"
+              ]
+            ],
+            "lebar_daun|Baja": [
+              [
+                "1.55",
+                "1.6"
+              ],
+              [
+                "1.6"
+              ]
+            ],
+            "lebar_daun|Red kriss": [
+              [
+                "2.17"
+              ],
+              [
+                "2.17"
+              ]
+            ],
+            "lebar_daun|Tangguh 77": [
+              [
+                "1.68",
+                "1.72"
+              ],
+              [
+                "1.68"
+              ]
+            ],
+            "lebar_daun|Pilar": [
+              [
+                "1.78",
+                "1.84"
+              ],
+              [
+                "1.84"
+              ]
+            ],
+            "lebar_daun|Big red": [
+              [
+                "1.75",
+                "2.92"
+              ],
+              [
+                "2.92"
+              ]
+            ],
+            "lebar_daun|Big top": [
+              [
+                "1.35",
+                "1.55"
+              ],
+              [
+                "1.35"
+              ]
+            ],
+            "lebar_daun|Thunder long": [
+              [
+                "2.2",
+                "2.29"
+              ],
+              [
+                "2.2"
+              ]
+            ],
+            "luas_daun|Kerinci": [
+              [
+                "14.56",
+                "17.02"
+              ],
+              [
+                "17.02"
+              ]
+            ],
+            "luas_daun|Bara": [
+              [
+                "11.61",
+                "13.23"
+              ],
+              [
+                "13.23"
+              ]
+            ],
+            "luas_daun|Purbaya": [
+              [
+                "50.27",
+                "58.98"
+              ],
+              [
+                "58.98"
+              ]
+            ],
+            "luas_daun|Genie": [
+              [
+                "4.55",
+                "5.03"
+              ],
+              [
+                "5.03"
+              ]
+            ],
+            "luas_daun|Balebat": [
+              [
+                "4.65",
+                "9.84"
+              ],
+              [
+                "9.84"
+              ]
+            ],
+            "luas_daun|Baja": [
+              [
+                "3.9",
+                "3.97"
+              ],
+              [
+                "3.97"
+              ]
+            ],
+            "luas_daun|Red kriss": [
+              [
+                "5.97",
+                "6.16"
+              ],
+              [
+                "6.16"
+              ]
+            ],
+            "luas_daun|Tangguh 77": [
+              [
+                "4.39",
+                "4.72"
+              ],
+              [
+                "4.72"
+              ]
+            ],
+            "luas_daun|Pilar": [
+              [
+                "4.84",
+                "5.41"
+              ],
+              [
+                "5.41"
+              ]
+            ],
+            "luas_daun|Big red": [
+              [
+                "4.04",
+                "9.8"
+              ],
+              [
+                "9.8"
+              ]
+            ],
+            "luas_daun|Big top": [
+              [
+                "2.97",
+                "3.74"
+              ],
+              [
+                "2.97"
+              ]
+            ],
+            "luas_daun|Thunder long": [
+              [
+                "6.42",
+                "8.37"
+              ],
+              [
+                "8.37"
+              ]
+            ],
+            "panjang_tangkai_daun|Kerinci": [
+              [
+                "2.57",
+                "3.49"
+              ],
+              [
+                "3.49"
+              ]
+            ],
+            "panjang_tangkai_daun|Bara": [
+              [
+                "2.29",
+                "3.51"
+              ],
+              [
+                "3.51"
+              ]
+            ],
+            "panjang_tangkai_daun|Purbaya": [
+              [
+                "3.85",
+                "4.62"
+              ],
+              [
+                "4.62"
+              ]
+            ],
+            "panjang_tangkai_daun|Genie": [
+              [
+                "1.46",
+                "1.61"
+              ],
+              [
+                "1.46"
+              ]
+            ],
+            "panjang_tangkai_daun|Balebat": [
+              [
+                "1.34",
+                "2.45"
+              ],
+              [
+                "2.45"
+              ]
+            ],
+            "panjang_tangkai_daun|Baja": [
+              [
+                "1.69",
+                "1.88"
+              ],
+              [
+                "1.88"
+              ]
+            ],
+            "panjang_tangkai_daun|Red kriss": [
+              [
+                "1.66",
+                "2.18"
+              ],
+              [
+                "2.18"
+              ]
+            ],
+            "panjang_tangkai_daun|Tangguh 77": [
+              [
+                "1.51",
+                "1.68"
+              ],
+              [
+                "1.51"
+              ]
+            ],
+            "panjang_tangkai_daun|Pilar": [
+              [
+                "2.19",
+                "2.32"
+              ],
+              [
+                "2.19"
+              ]
+            ],
+            "panjang_tangkai_daun|Big red": [
+              [
+                "1.64",
+                "1.94"
+              ],
+              [
+                "1.94"
+              ]
+            ],
+            "panjang_tangkai_daun|Big top": [
+              [
+                "1.31",
+                "1.97"
+              ],
+              [
+                "1.31"
+              ]
+            ],
+            "panjang_tangkai_daun|Thunder long": [
+              [
+                "1.81",
+                "1.97"
+              ],
+              [
+                "1.97"
+              ]
+            ],
+            "bentuk_ujung_daun|Kerinci": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Bara": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Purbaya": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Genie": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Balebat": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Baja": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Red kriss": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Tangguh 77": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Pilar": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Big red": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Big top": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Thunder long": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_ujung_daun|Andalas": [
+              [
+                "runcing (acuminate/acute)"
+              ],
+              [
+                "runcing (acuminate/acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Kerinci": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Bara": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Purbaya": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Genie": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Balebat": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Baja": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Red kriss": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Tangguh 77": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Pilar": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Big red": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Big top": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Thunder long": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_pangkal_daun|Andalas": [
+              [
+                "runcing / menajam (attenuate / acute)"
+              ],
+              [
+                "runcing / menajam (attenuate / acute)"
+              ]
+            ],
+            "bentuk_daun|Kerinci": [
+              [
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Bara": [
+              [
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Purbaya": [
+              [
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Genie": [
+              [
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Balebat": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Baja": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Red kriss": [
+              [
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Tangguh 77": [
+              [
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Pilar": [
+              [
+                "oval / oval telur (ovate)"
+              ],
+              [
+                "oval / oval telur (ovate)"
+              ]
+            ],
+            "bentuk_daun|Big red": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Big top": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Thunder long": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "bentuk_daun|Andalas": [
+              [
+                "lanset (lanceolate)"
+              ],
+              [
+                "lanset (lanceolate)"
+              ]
+            ],
+            "tepi_daun|Kerinci": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Bara": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Purbaya": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Genie": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Balebat": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Baja": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Red kriss": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Tangguh 77": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Pilar": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Big red": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Big top": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Thunder long": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "tepi_daun|Andalas": [
+              [
+                "rata (entire)"
+              ],
+              [
+                "rata (entire)"
+              ]
+            ],
+            "kedudukan_daun|Kerinci": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Bara": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Purbaya": [
+              [
+                "tegak (erect)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Genie": [
+              [
+                "tegak (erect)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Balebat": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Baja": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Red kriss": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Tangguh 77": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Pilar": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Big red": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Big top": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Thunder long": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "kedudukan_daun|Andalas": [
+              [
+                "mendatar (horizontal)"
+              ],
+              []
+            ],
+            "warna_mahkota|Kerinci": [
+              [
+                "putih (white)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Bara": [
+              [
+                "putih (white)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Purbaya": [
+              [
+                "hijau (green)",
+                "hijau kekuningan (yellow-green)"
+              ],
+              [
+                "hijau kekuningan (yellow-green)"
+              ]
+            ],
+            "warna_mahkota|Genie": [
+              [
+                "putih (white)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Balebat": [
+              [
+                "hijau (green)",
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Baja": [
+              [
+                "putih susu / krem (off-white / cream)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih susu / krem (off-white / cream)"
+              ]
+            ],
+            "warna_mahkota|Red kriss": [
+              [
+                "putih (white)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Tangguh 77": [
+              [
+                "putih (white)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Pilar": [
+              [
+                "hijau (green)",
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Big red": [
+              [
+                "putih (white)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Big top": [
+              [
+                "hijau (green)",
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_mahkota|Thunder long": [
+              [
+                "putih (white)",
+                "tidak ada (absent)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "panjang_mahkota|Kerinci": [
+              [
+                "6.92"
+              ],
+              [
+                "6.92"
+              ]
+            ],
+            "panjang_mahkota|Bara": [
+              [
+                "7.21"
+              ],
+              [
+                "7.21"
+              ]
+            ],
+            "panjang_mahkota|Purbaya": [
+              [
+                "6.57"
+              ],
+              [
+                "6.57"
+              ]
+            ],
+            "panjang_mahkota|Genie": [
+              [
+                "6.64"
+              ],
+              [
+                "6.64"
+              ]
+            ],
+            "panjang_mahkota|Balebat": [
+              [
+                "8.06"
+              ],
+              [
+                "8.06"
+              ]
+            ],
+            "panjang_mahkota|Baja": [
+              [
+                "8.39"
+              ],
+              [
+                "8.39"
+              ]
+            ],
+            "panjang_mahkota|Red kriss": [
+              [
+                "6.09"
+              ],
+              [
+                "6.09"
+              ]
+            ],
+            "panjang_mahkota|Tangguh 77": [
+              [
+                "9.3"
+              ],
+              [
+                "9.3"
+              ]
+            ],
+            "panjang_mahkota|Pilar": [
+              [
+                "8.27"
+              ],
+              [
+                "8.27"
+              ]
+            ],
+            "panjang_mahkota|Big red": [
+              [
+                "9.27"
+              ],
+              [
+                "9.27"
+              ]
+            ],
+            "panjang_mahkota|Big top": [
+              [
+                "8.71"
+              ],
+              [
+                "8.71"
+              ]
+            ],
+            "panjang_mahkota|Thunder long": [
+              [
+                "10.64"
+              ],
+              [
+                "10.64"
+              ]
+            ],
+            "lebar_mahkota_bunga|Kerinci": [
+              [
+                "3.88"
+              ],
+              [
+                "3.88"
+              ]
+            ],
+            "lebar_mahkota_bunga|Bara": [
+              [
+                "3.58"
+              ],
+              [
+                "3.58"
+              ]
+            ],
+            "lebar_mahkota_bunga|Purbaya": [
+              [
+                "3.59"
+              ],
+              [
+                "3.59"
+              ]
+            ],
+            "lebar_mahkota_bunga|Genie": [
+              [
+                "3.6"
+              ],
+              [
+                "3.6"
+              ]
+            ],
+            "lebar_mahkota_bunga|Balebat": [
+              [
+                "4.19"
+              ],
+              [
+                "4.19"
+              ]
+            ],
+            "lebar_mahkota_bunga|Baja": [
+              [
+                "4.46"
+              ],
+              [
+                "4.46"
+              ]
+            ],
+            "lebar_mahkota_bunga|Red kriss": [
+              [
+                "3.51"
+              ],
+              [
+                "3.51"
+              ]
+            ],
+            "lebar_mahkota_bunga|Tangguh 77": [
+              [
+                "4.25"
+              ],
+              [
+                "4.25"
+              ]
+            ],
+            "lebar_mahkota_bunga|Pilar": [
+              [
+                "4.4"
+              ],
+              [
+                "4.4"
+              ]
+            ],
+            "lebar_mahkota_bunga|Big red": [
+              [
+                "4.85"
+              ],
+              [
+                "4.85"
+              ]
+            ],
+            "lebar_mahkota_bunga|Big top": [
+              [
+                "3.63"
+              ],
+              [
+                "3.63"
+              ]
+            ],
+            "lebar_mahkota_bunga|Thunder long": [
+              [
+                "4.99"
+              ],
+              [
+                "4.99"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Kerinci": [
+              [
+                "5.11"
+              ],
+              [
+                "5.11"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Bara": [
+              [
+                "5.11"
+              ],
+              [
+                "5.11"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Purbaya": [
+              [
+                "5.44"
+              ],
+              [
+                "5.44"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Genie": [
+              [
+                "5"
+              ],
+              [
+                "5"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Balebat": [
+              [
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Baja": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Red kriss": [
+              [
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Tangguh 77": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Pilar": [
+              [
+                "5"
+              ],
+              [
+                "5"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Big red": [
+              [
+                "5"
+              ],
+              [
+                "5"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Big top": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "jumlah_mahkota_bunga|Thunder long": [
+              [
+                "6.33"
+              ],
+              [
+                "6.33"
+              ]
+            ],
+            "bentuk_bunga|Kerinci": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Bara": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Purbaya": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Genie": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Balebat": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Baja": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Red kriss": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Tangguh 77": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Pilar": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Big red": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Big top": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "bentuk_bunga|Thunder long": [
+              [
+                "rotat/bintang (rotate)"
+              ],
+              [
+                "rotat/bintang (rotate)"
+              ]
+            ],
+            "warna_tangkai_putik|Kerinci": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Bara": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Purbaya": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Genie": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Balebat": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Baja": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Red kriss": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Tangguh 77": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Pilar": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Big red": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Big top": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "warna_tangkai_putik|Thunder long": [
+              [
+                "putih / krem (white / cream)"
+              ],
+              [
+                "putih / krem (white / cream)"
+              ]
+            ],
+            "panjang_putik|Kerinci": [
+              [
+                "7.66"
+              ],
+              [
+                "7.66"
+              ]
+            ],
+            "panjang_putik|Bara": [
+              [
+                "7.17"
+              ],
+              [
+                "7.17"
+              ]
+            ],
+            "panjang_putik|Purbaya": [
+              [
+                "6.39"
+              ],
+              [
+                "6.39"
+              ]
+            ],
+            "panjang_putik|Genie": [
+              [
+                "6.61"
+              ],
+              [
+                "6.61"
+              ]
+            ],
+            "panjang_putik|Balebat": [
+              [
+                "6.66"
+              ],
+              [
+                "6.66"
+              ]
+            ],
+            "panjang_putik|Baja": [
+              [
+                "6.44"
+              ],
+              [
+                "6.44"
+              ]
+            ],
+            "panjang_putik|Red kriss": [
+              [
+                "5.92"
+              ],
+              [
+                "5.92"
+              ]
+            ],
+            "panjang_putik|Tangguh 77": [
+              [
+                "5.67"
+              ],
+              [
+                "5.67"
+              ]
+            ],
+            "panjang_putik|Pilar": [
+              [
+                "6.42"
+              ],
+              [
+                "6.42"
+              ]
+            ],
+            "panjang_putik|Big red": [
+              [
+                "6.51"
+              ],
+              [
+                "6.51"
+              ]
+            ],
+            "panjang_putik|Big top": [
+              [
+                "5.98"
+              ],
+              [
+                "5.98"
+              ]
+            ],
+            "panjang_putik|Thunder long": [
+              [
+                "7.07"
+              ],
+              [
+                "7.07"
+              ]
+            ],
+            "warna_kepala_sari|Kerinci": [
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ],
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ]
+            ],
+            "warna_kepala_sari|Bara": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Purbaya": [
+              [
+                "kuning (yellow)"
+              ],
+              [
+                "kuning (yellow)"
+              ]
+            ],
+            "warna_kepala_sari|Genie": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Balebat": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Baja": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Red kriss": [
+              [
+                "biru / pucat (blue / pale)"
+              ],
+              [
+                "biru / pucat (blue / pale)"
+              ]
+            ],
+            "warna_kepala_sari|Tangguh 77": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Pilar": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Big red": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Big top": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_kepala_sari|Thunder long": [
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ],
+              [
+                "ungu / kebiruan (purple / bluish)"
+              ]
+            ],
+            "warna_tangkai_sari|Kerinci": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Bara": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Purbaya": [
+              [
+                "ungu (purple)"
+              ],
+              [
+                "ungu (purple)"
+              ]
+            ],
+            "warna_tangkai_sari|Genie": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Balebat": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Baja": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Red kriss": [
+              [
+                "lainnya (other)"
+              ],
+              [
+                "lainnya (other)"
+              ]
+            ],
+            "warna_tangkai_sari|Tangguh 77": [
+              [
+                "ungu (purple)"
+              ],
+              [
+                "ungu (purple)"
+              ]
+            ],
+            "warna_tangkai_sari|Pilar": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Big red": [
+              [
+                "ungu (purple)"
+              ],
+              [
+                "ungu (purple)"
+              ]
+            ],
+            "warna_tangkai_sari|Big top": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "warna_tangkai_sari|Thunder long": [
+              [
+                "putih (white)"
+              ],
+              [
+                "putih (white)"
+              ]
+            ],
+            "panjang_benangsari|Kerinci": [
+              [
+                "5.23"
+              ],
+              [
+                "5.23"
+              ]
+            ],
+            "panjang_benangsari|Bara": [
+              [
+                "5.04"
+              ],
+              [
+                "5.04"
+              ]
+            ],
+            "panjang_benangsari|Purbaya": [
+              [
+                "4.38"
+              ],
+              [
+                "4.38"
+              ]
+            ],
+            "panjang_benangsari|Genie": [
+              [
+                "4.41"
+              ],
+              [
+                "4.41"
+              ]
+            ],
+            "panjang_benangsari|Balebat": [
+              [
+                "5.47"
+              ],
+              [
+                "5.47"
+              ]
+            ],
+            "panjang_benangsari|Baja": [
+              [
+                "5.33"
+              ],
+              [
+                "5.33"
+              ]
+            ],
+            "panjang_benangsari|Red kriss": [
+              [
+                "4.05"
+              ],
+              [
+                "4.05"
+              ]
+            ],
+            "panjang_benangsari|Tangguh 77": [
+              [
+                "4.46"
+              ],
+              [
+                "4.46"
+              ]
+            ],
+            "panjang_benangsari|Pilar": [
+              [
+                "4.83"
+              ],
+              [
+                "4.83"
+              ]
+            ],
+            "panjang_benangsari|Big red": [
+              [
+                "5.23"
+              ],
+              [
+                "5.23"
+              ]
+            ],
+            "panjang_benangsari|Big top": [
+              [
+                "4.83"
+              ],
+              [
+                "4.83"
+              ]
+            ],
+            "panjang_benangsari|Thunder long": [
+              [
+                "4.84"
+              ],
+              [
+                "4.84"
+              ]
+            ],
+            "warna_gagang_bunga|Kerinci": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Bara": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Purbaya": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Genie": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Balebat": [
+              [
+                "hijau keungguan / ungu (purplish green / purple)"
+              ],
+              [
+                "hijau keungguan / ungu (purplish green / purple)"
+              ]
+            ],
+            "warna_gagang_bunga|Baja": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Red kriss": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Tangguh 77": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Pilar": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Big red": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Big top": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "warna_gagang_bunga|Thunder long": [
+              [
+                "hijau (green)"
+              ],
+              [
+                "hijau (green)"
+              ]
+            ],
+            "panjang_gagang_bunga|Kerinci": [
+              [
+                "15.69"
+              ],
+              [
+                "15.69"
+              ]
+            ],
+            "panjang_gagang_bunga|Bara": [
+              [
+                "15.64"
+              ],
+              [
+                "15.64"
+              ]
+            ],
+            "panjang_gagang_bunga|Purbaya": [
+              [
+                "17.07"
+              ],
+              [
+                "17.07"
+              ]
+            ],
+            "panjang_gagang_bunga|Genie": [
+              [
+                "17.23"
+              ],
+              [
+                "17.23"
+              ]
+            ],
+            "panjang_gagang_bunga|Balebat": [
+              [
+                "18.51"
+              ],
+              [
+                "18.51"
+              ]
+            ],
+            "panjang_gagang_bunga|Baja": [
+              [
+                "14.73"
+              ],
+              [
+                "14.73"
+              ]
+            ],
+            "panjang_gagang_bunga|Red kriss": [
+              [
+                "12.69"
+              ],
+              [
+                "12.69"
+              ]
+            ],
+            "panjang_gagang_bunga|Tangguh 77": [
+              [
+                "18.56"
+              ],
+              [
+                "18.56"
+              ]
+            ],
+            "panjang_gagang_bunga|Pilar": [
+              [
+                "12.88"
+              ],
+              [
+                "12.88"
+              ]
+            ],
+            "panjang_gagang_bunga|Big red": [
+              [
+                "16.28"
+              ],
+              [
+                "16.28"
+              ]
+            ],
+            "panjang_gagang_bunga|Big top": [
+              [
+                "14.86"
+              ],
+              [
+                "14.86"
+              ]
+            ],
+            "panjang_gagang_bunga|Thunder long": [
+              [
+                "22.65"
+              ],
+              [
+                "22.65"
+              ]
+            ],
+            "posisi_bunga|Kerinci": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Bara": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Purbaya": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Genie": [
+              [
+                "tegak (erect)"
+              ],
+              [
+                "tegak (erect)"
+              ]
+            ],
+            "posisi_bunga|Balebat": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Baja": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Red kriss": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Tangguh 77": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Pilar": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Big red": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Big top": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "posisi_bunga|Thunder long": [
+              [
+                "merunduk (pendant)"
+              ],
+              [
+                "merunduk (pendant)"
+              ]
+            ],
+            "bentuk_kelopak_bunga|Kerinci": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Bara": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Purbaya": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Genie": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Balebat": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Baja": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Red kriss": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Tangguh 77": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Pilar": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Big red": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Big top": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "bentuk_kelopak_bunga|Thunder long": [
+              [
+                "dentat / bergigi (dentate)"
+              ],
+              []
+            ],
+            "panjang_kelopak_bunga|Kerinci": [
+              [
+                "3.29"
+              ],
+              [
+                "3.29"
+              ]
+            ],
+            "panjang_kelopak_bunga|Bara": [
+              [
+                "3.49"
+              ],
+              [
+                "3.49"
+              ]
+            ],
+            "panjang_kelopak_bunga|Purbaya": [
+              [
+                "3.07"
+              ],
+              [
+                "3.07"
+              ]
+            ],
+            "panjang_kelopak_bunga|Genie": [
+              [
+                "3.11"
+              ],
+              [
+                "3.11"
+              ]
+            ],
+            "panjang_kelopak_bunga|Balebat": [
+              [
+                "3.34"
+              ],
+              [
+                "3.34"
+              ]
+            ],
+            "panjang_kelopak_bunga|Baja": [
+              [
+                "3.38"
+              ],
+              [
+                "3.38"
+              ]
+            ],
+            "panjang_kelopak_bunga|Red kriss": [
+              [
+                "3.02"
+              ],
+              [
+                "3.02"
+              ]
+            ],
+            "panjang_kelopak_bunga|Tangguh 77": [
+              [
+                "3.19"
+              ],
+              [
+                "3.19"
+              ]
+            ],
+            "panjang_kelopak_bunga|Pilar": [
+              [
+                "3.78"
+              ],
+              [
+                "3.78"
+              ]
+            ],
+            "panjang_kelopak_bunga|Big red": [
+              [
+                "3.46"
+              ],
+              [
+                "3.46"
+              ]
+            ],
+            "panjang_kelopak_bunga|Big top": [
+              [
+                "2.9"
+              ],
+              [
+                "2.9"
+              ]
+            ],
+            "panjang_kelopak_bunga|Thunder long": [
+              [
+                "2.81"
+              ],
+              [
+                "2.81"
+              ]
+            ],
+            "panjang_buah_muda|Kerinci": [
+              [
+                "39.22"
+              ],
+              [
+                "39.22"
+              ]
+            ],
+            "panjang_buah_muda|Bara": [
+              [
+                "29.66"
+              ],
+              [
+                "29.66"
+              ]
+            ],
+            "panjang_buah_muda|Purbaya": [
+              [
+                "29.39"
+              ],
+              [
+                "29.39"
+              ]
+            ],
+            "panjang_tangkai_buah_muda|Kerinci": [
+              [
+                "31.42"
+              ],
+              [
+                "31.42"
+              ]
+            ],
+            "panjang_tangkai_buah_muda|Bara": [
+              [
+                "24.28"
+              ],
+              [
+                "24.28"
+              ]
+            ],
+            "panjang_tangkai_buah_muda|Purbaya": [
+              [
+                "26.64"
+              ],
+              [
+                "26.64"
+              ]
+            ],
+            "panjang_tangkai_buah_masak|Kerinci": [
+              [
+                "36.28"
+              ],
+              [
+                "36.28"
+              ]
+            ],
+            "panjang_tangkai_buah_masak|Bara": [
+              [
+                "26.72"
+              ],
+              [
+                "26.72"
+              ]
+            ],
+            "panjang_tangkai_buah_masak|Purbaya": [
+              [
+                "27.4"
+              ],
+              [
+                "27.4"
+              ]
+            ],
+            "panjang_buah_masak|Kerinci": [
+              [
+                "40.05"
+              ],
+              [
+                "40.05"
+              ]
+            ],
+            "panjang_buah_masak|Bara": [
+              [
+                "30.67"
+              ],
+              [
+                "30.67"
+              ]
+            ],
+            "panjang_buah_masak|Purbaya": [
+              [
+                "29.95"
+              ],
+              [
+                "29.95"
+              ]
+            ],
+            "panjang_kelopak_buah_masak|Kerinci": [
+              [
+                "6.17"
+              ],
+              [
+                "6.29"
+              ]
+            ],
+            "panjang_kelopak_buah_masak|Bara": [
+              [
+                "6.38"
+              ],
+              [
+                "6.25"
+              ]
+            ],
+            "panjang_kelopak_buah_masak|Purbaya": [
+              [
+                "5.05"
+              ],
+              [
+                "5.38"
+              ]
+            ],
+            "keliling_kelopak_buah_masak|Kerinci": [
+              [
+                "6.73"
+              ],
+              []
+            ],
+            "keliling_kelopak_buah_masak|Bara": [
+              [
+                "6.13"
+              ],
+              []
+            ],
+            "keliling_kelopak_buah_masak|Purbaya": [
+              [
+                "7.23"
+              ],
+              []
+            ],
+            "jumlah_biji_buah_masak|Kerinci": [
+              [
+                "68.89"
+              ],
+              [
+                "68.89"
+              ]
+            ],
+            "jumlah_biji_buah_masak|Bara": [
+              [
+                "54.78"
+              ],
+              [
+                "54.78"
+              ]
+            ],
+            "jumlah_biji_buah_masak|Purbaya": [
+              [
+                "34.78"
+              ],
+              [
+                "34.78"
+              ]
+            ]
+          },
+          "normalisasi": {
+            "identik": 249,
+            "berubah_setara": 0,
+            "berbeda": 88
+          }
+        },
+        "detik": 680.5
+      }
+    },
+    "salah_rep1": [
+      {
+        "id": "1d93f5a3fbd139870973c4a310a7aa8cfcc13ec5765e2678213b4c5ed89ea6e3",
+        "dataset": "B01",
+        "gold_status": "ONE_TO_ONE",
+        "gold_key": "panjang_kelopak_buah_masak",
+        "S4": "panjang_kelopak_buah_muda",
+        "S1": "",
+        "S2": "panjang_kelopak_buah_masak",
+        "method": "retrieve_rerank",
+        "alasan": "REVIEW_RAGU",
+        "atribut": "Panjang kelopak buah (mm) (2)"
+      },
+      {
+        "id": "6a52f3c6309b2242d57b813ab71fb8576b838bbda5f4a97905accf125f9b6f16",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "bentuk_kelopak_bunga",
+        "S1": "",
+        "S2": "bentuk_kelopak_bunga",
+        "method": "retrieve_rerank",
+        "alasan": "REVIEW_RAGU",
+        "atribut": "Tepi Kelopak Bunga"
+      },
+      {
+        "id": "d321fea25ad9c9e92a2aad90afbb41f4e85af88e5e27c5c55909d13dba212e80",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "batang",
+        "S1": "",
+        "S2": "batang",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "Bulu halus hipokotil"
+      },
+      {
+        "id": "722b7eab40d544e33398f193ebcd19f2c41727955b8dc6ee0e40ee5ace7fb3f5",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "bentuk_daun",
+        "S1": "",
+        "S2": "bentuk_ujung_daun",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "Bentuk daun kotiledon"
+      },
+      {
+        "id": "99e67ae8e92c44f417ae23feea0942ba9d842c9fb6da494598fdc45b7d83542f",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "tinggi_tanaman",
+        "S1": "",
+        "S2": "tinggi_tanaman",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "Tinggi Batang (cm) - fase generatif"
+      },
+      {
+        "id": "763379236f88f7bc427b02c9ba7b5e1a3cbd75bf88b458c5c386438d590140e5",
+        "dataset": "B01",
+        "gold_status": "ONE_TO_ONE",
+        "gold_key": "panjang_kelopak_buah_muda",
+        "S4": "",
+        "S1": "",
+        "S2": "panjang_kelopak_buah_masak",
+        "method": "retrieve_rerank",
+        "alasan": "REVIEW_NULL",
+        "atribut": "Panjang kelopak buah (mm) (1)"
+      },
+      {
+        "id": "87a03b46afddc20a1c7cf0b4026c6a178703af8b28966a7246d163a8503be5ae",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "warna_daun",
+        "S1": "",
+        "S2": "warna_daun",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "Warna daun kotiledon"
+      },
+      {
+        "id": "7771360437fc237e0542599038865dab3fd4fbd4c506f4bad8182ec5637c2f20",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "tinggi_tanaman",
+        "S1": "",
+        "S2": "tinggi_tanaman",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "Tinggi Batang (cm) - fase vegetatif"
+      },
+      {
+        "id": "bdd7029cd1778ebed7d8c078400ccd50434361f397fa7c906b6e04707fb0be2c",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "luas_daun",
+        "S1": "",
+        "S2": "luas_daun",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "luas daun (cm) - fase vegetatif"
+      },
+      {
+        "id": "2d211779d02d51763a870338475f3278584b09b13b7c14216e1206ce91b33781",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "panjang_daun",
+        "S1": "",
+        "S2": "panjang_daun",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "panjang daun (cm) - fase vegetatif"
+      },
+      {
+        "id": "a12e39d7128af98d09455a3414d89c583c357bcfe02163dcae1d8e7df1af2d6c",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "lebar_daun",
+        "S1": "",
+        "S2": "lebar_daun",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "lebar daun (cm) - fase vegetatif"
+      },
+      {
+        "id": "7db18dbd2238a0741a0fa18a37735e17ff41ee72a454a6660733389c5773cd0a",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "panjang_tangkai_daun",
+        "S1": "",
+        "S2": "panjang_tangkai_daun",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "panjang tangkai daun (cm) - fase vegetatif"
+      },
+      {
+        "id": "b07823385124af81df3ff8f67cc8dca685643e0c7554c4d6ee21b1e47561ce57",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "tinggi_tanaman",
+        "S1": "",
+        "S2": "tinggi_tanaman",
+        "method": "retrieve_rerank",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "Tinggi Tanaman (cm) - fase vegetatif"
+      },
+      {
+        "id": "f4ef7a6e740c159af76e2297fbde21a10904cf145acdef560d013db3f64a20a3",
+        "dataset": "B01",
+        "gold_status": "NO_MATCH",
+        "gold_key": "",
+        "S4": "kedudukan_daun",
+        "S1": "kedudukan_daun",
+        "S2": "kedudukan_daun",
+        "method": "exact_name",
+        "alasan": "AUTO_ACCEPT",
+        "atribut": "Kedudukan daun"
+      }
+    ]
+  },
+  "mentah": {
+    "B01M1_rep1": {
+      "status": "gagal",
+      "galat": "ValueError('no header row starting with \"Karakter\" found in data_evaluasi/inputs/sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx sheet \\'Karakter kuantitatif\\'')",
+      "n_mapping": null,
+      "sheet": "Karakter kuantitatif"
+    },
+    "B01M1_rep2": {
+      "status": "gagal",
+      "galat": "ValueError('no header row starting with \"Karakter\" found in data_evaluasi/inputs/sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx sheet \\'Karakter kuantitatif\\'')",
+      "n_mapping": null,
+      "sheet": "Karakter kuantitatif"
+    },
+    "B01M1_rep3": {
+      "status": "gagal",
+      "galat": "ValueError('no header row starting with \"Karakter\" found in data_evaluasi/inputs/sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx sheet \\'Karakter kuantitatif\\'')",
+      "n_mapping": null,
+      "sheet": "Karakter kuantitatif"
+    },
+    "B01M2_rep1": {
+      "status": "gagal",
+      "galat": "ValueError('no header row starting with \"Karakter\" found in data_evaluasi/inputs/sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx sheet \\'Karakter Kualitatif\\'')",
+      "n_mapping": null,
+      "sheet": "Karakter Kualitatif"
+    },
+    "B01M2_rep2": {
+      "status": "gagal",
+      "galat": "ValueError('no header row starting with \"Karakter\" found in data_evaluasi/inputs/sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx sheet \\'Karakter Kualitatif\\'')",
+      "n_mapping": null,
+      "sheet": "Karakter Kualitatif"
+    },
+    "B01M2_rep3": {
+      "status": "gagal",
+      "galat": "ValueError('no header row starting with \"Karakter\" found in data_evaluasi/inputs/sumber_brin/Data morfologi Capsicum spp untuk sharing ke Univ Telkom, Bandung.xlsx sheet \\'Karakter Kualitatif\\'')",
+      "n_mapping": null,
+      "sheet": "Karakter Kualitatif"
+    }
+  },
+  "P01": {
+    "7 Nov": {
+      "S1": {
+        "n_target": 58,
+        "n_tanpa_target": 160,
+        "precision": 1.0,
+        "recall": 0.27586206896551724,
+        "f1": 0.4324324324324324,
+        "recall_atribut_baru": 1.0
+      },
+      "S2": {
+        "n_target": 58,
+        "n_tanpa_target": 160,
+        "precision": 0.2119815668202765,
+        "recall": 0.7931034482758621,
+        "f1": 0.3345454545454546,
+        "recall_atribut_baru": 0.00625
+      },
+      "S4": {
+        "n_target": 58,
+        "n_tanpa_target": 160,
+        "precision": 1.0,
+        "recall": 0.8620689655172413,
+        "f1": 0.9259259259259259,
+        "recall_atribut_baru": 1.0
+      },
+      "ci_f1_S4": [
+        0.8682170542635659,
+        0.970873786407767
+      ],
+      "beban": {
+        "AUTO_ACCEPT_benar": 50,
+        "AUTO_ACCEPT_salah": 0,
+        "REVIEW_NULL": 167,
+        "REVIEW_RAGU": 0,
+        "lain": 1
+      }
+    },
+    "gagal_tidak_dinilai": {
+      "13 Des": [
+        "Warna benangsari"
+      ]
+    },
+    "13 Des": {
+      "S1": {
+        "n_target": 58,
+        "n_tanpa_target": 160,
+        "precision": 1.0,
+        "recall": 0.27586206896551724,
+        "f1": 0.4324324324324324,
+        "recall_atribut_baru": 1.0
+      },
+      "S2": {
+        "n_target": 58,
+        "n_tanpa_target": 160,
+        "precision": 0.2119815668202765,
+        "recall": 0.7931034482758621,
+        "f1": 0.3345454545454546,
+        "recall_atribut_baru": 0.00625
+      },
+      "S4": {
+        "n_target": 58,
+        "n_tanpa_target": 160,
+        "precision": 0.782608695652174,
+        "recall": 0.9310344827586207,
+        "f1": 0.8503937007874016,
+        "recall_atribut_baru": 0.91875
+      },
+      "ci_f1_S4": [
+        0.7704918032786886,
+        0.9218749999999999
+      ],
+      "beban": {
+        "AUTO_ACCEPT_benar": 54,
+        "AUTO_ACCEPT_salah": 13,
+        "REVIEW_NULL": 148,
+        "REVIEW_RAGU": 2,
+        "lain": 1
+      }
+    },
+    "beda": [
+      {
+        "atribut": "Orientasi",
+        "7 Nov": "",
+        "13 Des": "posisi_bunga",
+        "gold": "habitus",
+        "status": "ONE_TO_ONE"
+      },
+      {
+        "atribut": "Bulu pada buku",
+        "7 Nov": "",
+        "13 Des": "batang",
+        "gold": "batang",
+        "status": "ONE_TO_ONE"
+      },
+      {
+        "atribut": "Tekstur permukaan",
+        "7 Nov": "",
+        "13 Des": "tekstur_daun",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Bunga: Pewarnaan antosianin pada Filamen",
+        "7 Nov": "",
+        "13 Des": "warna_tangkai_sari",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Bentuk mahkota bunga",
+        "7 Nov": "bentuk_bunga",
+        "13 Des": "bentuk_kelopak_bunga",
+        "gold": "bentuk_bunga",
+        "status": "ONE_TO_ONE"
+      },
+      {
+        "atribut": "Undulasi (gelombang) tepi daun",
+        "7 Nov": "",
+        "13 Des": "tepi_daun",
+        "gold": "tepi_daun",
+        "status": "ONE_TO_ONE"
+      },
+      {
+        "atribut": "Undulasi pada tepi daun",
+        "7 Nov": "",
+        "13 Des": "tepi_daun",
+        "gold": "tepi_daun",
+        "status": "ONE_TO_ONE"
+      },
+      {
+        "atribut": "Warna daun bawah",
+        "7 Nov": "",
+        "13 Des": "warna_daun",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Intensitas warna buah matang",
+        "7 Nov": "",
+        "13 Des": "warna_buah_masak",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Pewarnaan antosianin pada daun",
+        "7 Nov": "",
+        "13 Des": "warna_daun",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Undulasi tepi daun",
+        "7 Nov": "",
+        "13 Des": "tepi_daun",
+        "gold": "tepi_daun",
+        "status": "ONE_TO_ONE"
+      },
+      {
+        "atribut": "Pewarnaan antosianin pada antera",
+        "7 Nov": "",
+        "13 Des": "warna_kepala_sari",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Warna sekunder pada mahkota",
+        "7 Nov": "",
+        "13 Des": "warna_mahkota",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Gelombang tepi daun",
+        "7 Nov": "",
+        "13 Des": "tepi_daun",
+        "gold": "tepi_daun",
+        "status": "ONE_TO_ONE"
+      },
+      {
+        "atribut": "Warna serbuk Sari",
+        "7 Nov": "",
+        "13 Des": "warna_kepala_sari",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Lekuk keriting buah",
+        "7 Nov": "",
+        "13 Des": "bentuk_buah",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Bentuk potongan melintang buah",
+        "7 Nov": "",
+        "13 Des": "bentuk_buah",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Tinggi dikotomus (cm)",
+        "7 Nov": "",
+        "13 Des": "tinggi_tanaman",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Penampang melintang buah",
+        "7 Nov": "",
+        "13 Des": "bentuk_buah",
+        "gold": "",
+        "status": "NO_MATCH"
+      },
+      {
+        "atribut": "Pewarnaan antosianin daun",
+        "7 Nov": "",
+        "13 Des": "warna_daun",
+        "gold": "",
+        "status": "NO_MATCH"
+      }
+    ]
+  }
+}

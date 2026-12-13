@@ -1,0 +1,3 @@
+2026-12-13 22:52:25 rep1 B01 tidak sah (galat provider), diulang
+2026-12-13 23:01:36 rep1 B01 tidak sah (1 galat provider); atas keputusan peneliti tidak diulang, B01 memakai rep2-rep3
+2026-12-13 23:02:48 ulangan rep1 yang sempat berjalan (22:52) dihentikan sebelum selesai; tidak ada hasil

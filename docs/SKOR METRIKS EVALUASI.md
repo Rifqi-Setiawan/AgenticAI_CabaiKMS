@@ -8,8 +8,8 @@ Kondisi per **10 Desember 2026**, sama dengan angka di draf paper terbaru **v28 
 - workbook **P01** (Berita Resmi PVT) sebagai workbook evaluasi kelima, dijalankan sekali setelah sistem final;
 - pembanding sistem lain (Valentine, Magneto; D27) dan evaluasi **skema dinamis** satu lintasan (17 Nov 2026).
 
-Run yang dicatat di sini memakai `ag/gemini-3.8-flash-medium` (teks) dan `-high` (visi) lewat 9Router, sesuai model saat
-eksperimen. Sejak D28 (15 Nov 2026) sistem memakai `gemini-3.8-flash` lewat gateway Octa.
+Semua run memakai Gemini 3.8 Flash (teks: penalaran medium, visi: high) lewat gateway OpenAI-compatible. Gateway hanya jalur
+akses ke model yang sama; 9Router dan Gater diperlakukan setara (D30). Data BRIN (B01, D29, 13 Des 2026) ada di bagian 6.14.
 Kalau cuma punya waktu 1 menit, baca **Bagian 0**. Cara menjalankan dan menghitung ulang: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md`.
 
 ---
@@ -131,6 +131,7 @@ dihapus, tetapi dipindah ke folder arsip `_dikeluarkan_bukan_varietas/` (rincian
 | N09 | Deskripsi varietas resmi | varietas per kolom | **Uji baru** | 6 varietas terdaftar | 80 |
 | S04 | Buatan, sengaja rusak (nama varietas kosong) | - | Uji penolakan | - | 8 |
 | P01 | Berita Resmi PVT, 24 varietas hasil pemuliaan | varietas per baris | **Evaluasi** (ditambahkan terakhir, dijalankan sekali) | 24 | 233 |
+| B01 | Data morfologi lapangan BRIN (rerata ulangan + skor kode), disesuaikan lewat skrip (D29) | varietas per kolom | **Evaluasi tambahan** (13 Des 2026) | 13 | 68 |
 
 R01 (data lapangan) dikeluarkan karena kolom Jenis Cabai hanya berisi spesies. Total 503 butir dinilai (199 bertarget, 304 tanpa
 pasangan). Evaluasi: R02, N07, N08, N09 (71 / 137) dan P01 (58 / 160); pengembangan: S01-S03 (70 / 7).
@@ -189,8 +190,8 @@ Foto PVT berasal dari dokumen resmi pendaftaran varietas, jadi label varietasnya
 | Atribut | Harness VPS (`harness_vps.py`) yang memanggil `run_pipeline_ui()`, fungsi yang sama dengan tombol di website; skema dinamis mati; tanpa Commit ke KMS | **3x**; keputusan identik di ketiganya |
 | Foto | `uji_visi_commons_vps.py --mode two_stage`: langkah node visi produksi (registri, deskripsi, sinyal nama file, fusi) dengan modul produksi; foto dibaca dari disk, tanpa tulis KMS; input dan varietas DB dikunci sama dengan run 7 Nov | 1x (12 Nov, 271 foto, 0 gagal); pembanding D23 1x (7 Nov) |
 
-Model saat eksperimen: teks `ag/gemini-3.8-flash-medium`, visi `ag/gemini-3.8-flash-high` (lewat 9Router), embedding
-`BAAI/bge-m3`. Sistem sekarang memakai `gemini-3.8-flash` lewat Octa (D28); run atribut dan foto belum diulang dengan model ini.
+Model: Gemini 3.8 Flash, teks penalaran medium, visi high, lewat gateway OpenAI-compatible (9Router atau Gater, setara; D30);
+embedding `BAAI/bge-m3`.
 Semua panggilan model sungguhan; kalau provider gagal, hasilnya tercatat FAILED, tidak diganti jawaban tiruan (D18).
 Jumlah baris semua tabel KMS sama sebelum dan sesudah run atribut (dibuktikan dengan `kms_sebelum.json` dan `kms_sesudah.json`).
 
@@ -545,6 +546,32 @@ per workbook (hanya 35 komposisi berbeda, jadi CI eksploratif): S4 − Magneto L
 
 Berkas: `hasil_eksperimen/risk_coverage_2026-11-16/` (skrip `skrip/risk_coverage_cluster.py`).
 
+### 6.14 Data BRIN (B01, D29, 13 Des 2026)
+
+Data morfologi *Capsicum* dari BRIN disesuaikan ke bentuk yang dibaca parser lewat `skrip/buat_workbook_brin.py` (perubahan
+P1-P9: `data_evaluasi/inputs/sumber_brin/PERUBAHAN_DATA_BRIN.md`). Gold 68 butir disusun dari deskriptor IPGRI 1995 dan UPOV
+TG/76/9, lalu diverifikasi penulis (`verifikasi_gold/verifikasi_atribut_B01_v2.xlsx`): 34 bertarget, 33 tanpa pasangan,
+1 ambigu. Dijalankan 13 Des 2026 dengan konfigurasi yang sama (k=8, bge-m3, teks penalaran medium, tanpa skema dinamis).
+P01 dijalankan ulang pada hari yang sama.
+
+| Workbook | Rep | S1 F1 | S2 F1 | **S4 P** | **S4 R** | **S4 F1** | Recall NULL | Isi sel F1 | Ditulis salah |
+|---|---|---|---|---|---|---|---|---|---|
+| B01 | 2 | 0,478 | 0,594 | 0,711 | 0,941 | **0,810** | 0,636 | 0,748 | 11 |
+| B01 | 3 | 0,478 | 0,594 | 0,681 | 0,941 | **0,790** | 0,576 | 0,695 | 14 |
+| P01 (ulang) | 1 | 0,432 | 0,335 | 0,783 | 0,931 | **0,850** | 0,919 | - | - |
+
+- **B01:** F1 S4 rata-rata 0,800 (SB 0,010; CI 95% butir 0,687-0,895). Recall tinggi (32 dari 34 atribut bertarget), tetapi
+  sistem lebih sering memaksakan pasangan: karakter fase vegetatif dipetakan ke baris yang sama dengan fase generatif, karakter
+  bibit (hipokotil, kotiledon) ke baris daun/batang, dan "Kedudukan daun" (arah daun) cocok nama dengan baris tata letak daun.
+- **Berkas BRIN mentah** (tanpa penyesuaian) ditolak parser di semua rep: tahap penyesuaian diperlukan.
+- **P01 ulang:** F1 0,850 vs 0,926 pada run 7 Nov. Recall naik (4 butir tepi daun kini benar), presisi turun (16 atribut
+  tanpa pasangan dipaksakan). Variasi antar-run pada konfigurasi yang sama lebih besar daripada yang terlihat di R02-N09.
+- Rep1 B01 dan percobaan pertama P01 tidak dipakai karena ada panggilan gateway yang gagal; perbaikan klasifikasi galat sementara
+  (pembungkus Instructor) dipasang sebelum run P01 yang dipakai. Riwayat: `RIWAYAT_ULANG.txt` di folder run.
+
+Berkas: `hasil_eksperimen/brin_2026-12-13/LAPORAN.md` (skrip `skrip/skor_brin.py`); run
+`hasil_eksperimen/hasil_harness/2026-12-13_B01/` dan `2026-12-13_P01/`.
+
 ---
 
 ## 7. Hal yang pernah salah dan sudah dikoreksi
@@ -580,7 +607,9 @@ Berkas: `hasil_eksperimen/risk_coverage_2026-11-16/` (skrip `skrip/risk_coverage
    (sekali jalan) lebih mewakili data baru. Pembanding dan model visi alternatif hanya dijalankan sekali.
 9. **Skema dinamis** baru satu lintasan dan satu penilai; penggabungan oleh akuisisi melewati verifier, dan duplikat baris
    template belum dideteksi.
-10. **Semua komponen LLM satu keluarga model** lewat gateway pihak ketiga; sejak D28 hanya bisa diakses dari Indonesia.
+10. **Semua komponen LLM satu keluarga model** lewat gateway pihak ketiga (9Router/Gater).
+11. **Variasi antar-run:** P01 yang dijalankan ulang dengan konfigurasi sama memberi F1 0,850 (run paper 0,926); B01 2 rep
+    0,790-0,810. Satu run per workbook belum cukup untuk menyimpulkan selisih kecil antar-workbook.
 
 ---
 
@@ -627,7 +656,8 @@ Berkas: `hasil_eksperimen/risk_coverage_2026-11-16/` (skrip `skrip/risk_coverage
 | Risk-coverage dan cluster bootstrap | `data_evaluasi/hasil_eksperimen/risk_coverage_2026-11-16/` |
 | Skema dinamis (ekstensi) | `data_evaluasi/hasil_eksperimen/ekstensi_skema_2026-11-17/` |
 | Skor foto dan nama file berpasangan D23 | `data_evaluasi/hasil_eksperimen/foto_ulang_2026-11-07/skor/`, `foto_nama_berpasangan_2026-11-07/skor/` |
-| Keputusan desain (D1-D28) | `docs/DESIGN_DECISIONS.md` |
+| Data BRIN (B01) dan P01 ulang | `data_evaluasi/hasil_eksperimen/brin_2026-12-13/` |
+| Keputusan desain (D1-D30) | `docs/DESIGN_DECISIONS.md` |
 | Klasifikasi level varietas | `data_evaluasi/KLASIFIKASI_LEVEL_VARIETAS.md` |
 | Lembar verifikasi bagian foto PVT | `data_evaluasi/gambar/manifest/lembar_gold_kanonik_foto_pvt.xlsx` |
 | Paper terbaru | v28 (23 Nov 2026): VPS `/srv/hermes-control/personal/paper-cabai-kms/build/`; salinan lokal `docs/paper/` (tidak di-push) |

@@ -1,0 +1,1059 @@
+sheet,baris_sumber,sel_sumber,karakter_asli,karakter_keluaran,varietas,ulangan_1,ulangan_2,ulangan_3,ulangan_dipakai,nilai_keluaran,cara,catatan
+Karakter kuantitatif,4,D4:F4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Kerinci,23.0,22.0,23.4,3,22.8,rata_rata,
+Karakter kuantitatif,4,G4:I4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Bara,24.2,22.0,23.8,3,23.33,rata_rata,
+Karakter kuantitatif,4,J4:L4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Purbaya,30.0,33.0,35.0,3,32.67,rata_rata,
+Karakter kuantitatif,4,M4:O4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Genie,25.0,23.0,23.0,3,23.67,rata_rata,
+Karakter kuantitatif,4,P4:R4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Balebat,20.0,15.0,12.0,3,15.67,rata_rata,
+Karakter kuantitatif,4,S4:U4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Baja,21.0,14.9,20.0,3,18.63,rata_rata,
+Karakter kuantitatif,4,V4:X4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Red kriss,26.0,23.0,30.0,3,26.33,rata_rata,
+Karakter kuantitatif,4,Y4:AA4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Tangguh 77,10.0,12.0,13.0,3,11.67,rata_rata,
+Karakter kuantitatif,4,AB4:AD4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Pilar,18.0,14.0,13.0,3,15,rata_rata,
+Karakter kuantitatif,4,AE4:AG4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Big red,18.0,22.0,14.0,3,18,rata_rata,
+Karakter kuantitatif,4,AH4:AJ4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Big top,22.0,19.0,17.5,3,19.5,rata_rata,
+Karakter kuantitatif,4,AK4:AM4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,Thunder long,19.0,15.5,15.0,3,16.5,rata_rata,
+Karakter kuantitatif,4,AN4:AP4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,CKR -1,25.0,19.0,13.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,4,AQ4:AS4,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase vegetatif,CKR -2,16.0,18.0,12.1,3,,dikeluarkan_D19,
+Karakter kuantitatif,5,D5:F5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Kerinci,4.33,4.75,3.78,3,4.29,rata_rata,
+Karakter kuantitatif,5,G5:I5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Bara,3.78,3.69,4.27,3,3.91,rata_rata,
+Karakter kuantitatif,5,J5:L5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Purbaya,6.97,5.57,6.43,3,6.32,rata_rata,
+Karakter kuantitatif,5,M5:O5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Genie,3.86,4.1,3.57,3,3.84,rata_rata,
+Karakter kuantitatif,5,P5:R5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Balebat,2.61,2.61,2.61,3,2.61,rata_rata,
+Karakter kuantitatif,5,S5:U5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Baja,3.15,2.12,2.9,3,2.72,rata_rata,
+Karakter kuantitatif,5,V5:X5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Red kriss,1.71,2.1,3.1,3,2.3,rata_rata,
+Karakter kuantitatif,5,Y5:AA5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Tangguh 77,0.8,1.1,1.0,3,0.97,rata_rata,
+Karakter kuantitatif,5,AB5:AD5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Pilar,3.15,3.03,2.74,3,2.97,rata_rata,
+Karakter kuantitatif,5,AE5:AG5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Big red,2.6,2.7,2.1,3,2.47,rata_rata,
+Karakter kuantitatif,5,AH5:AJ5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Big top,2.26,2.72,2.69,3,2.56,rata_rata,
+Karakter kuantitatif,5,AK5:AM5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,Thunder long,4.65,2.95,2.05,3,3.22,rata_rata,
+Karakter kuantitatif,5,AN5:AP5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,CKR -1,2.9,2.9,2.2,3,,dikeluarkan_D19,
+Karakter kuantitatif,5,AQ5:AS5,Diameter batang (mm),Diameter batang (mm) - fase vegetatif,CKR -2,2.3,2.67,1.92,3,,dikeluarkan_D19,
+Karakter kuantitatif,6,D6:F6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Kerinci,22.4,20.0,22.8,3,21.73,rata_rata,
+Karakter kuantitatif,6,G6:I6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Bara,23.8,20.7,23.0,3,22.5,rata_rata,
+Karakter kuantitatif,6,J6:L6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Purbaya,29.0,32.0,33.0,3,31.33,rata_rata,
+Karakter kuantitatif,6,M6:O6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Genie,19.0,18.0,20.0,3,19,rata_rata,
+Karakter kuantitatif,6,P6:R6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Balebat,15.5,13.5,11.5,3,13.5,rata_rata,
+Karakter kuantitatif,6,S6:U6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Baja,13.5,11.0,17.0,3,13.83,rata_rata,
+Karakter kuantitatif,6,V6:X6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Red kriss,19.0,17.0,20.0,3,18.67,rata_rata,
+Karakter kuantitatif,6,Y6:AA6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Tangguh 77,8.0,9.0,8.0,3,8.33,rata_rata,
+Karakter kuantitatif,6,AB6:AD6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Pilar,15.0,12.0,11.0,3,12.67,rata_rata,
+Karakter kuantitatif,6,AE6:AG6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Big red,13.2,20.0,12.0,3,15.07,rata_rata,
+Karakter kuantitatif,6,AH6:AJ6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Big top,19.0,18.4,17.0,3,18.13,rata_rata,
+Karakter kuantitatif,6,AK6:AM6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,Thunder long,18.0,11.5,13.0,3,14.17,rata_rata,
+Karakter kuantitatif,6,AN6:AP6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,CKR -1,23.0,16.4,12.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,6,AQ6:AS6,Tinggi Batang (cm),Tinggi Batang (cm) - fase vegetatif,CKR -2,15.5,17.0,11.6,3,,dikeluarkan_D19,
+Karakter kuantitatif,7,D7:F7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Kerinci,7.67,7.9,7.37,3,7.65,rata_rata,
+Karakter kuantitatif,7,G7:I7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Bara,6.3,6.7,6.77,3,6.59,rata_rata,
+Karakter kuantitatif,7,J7:L7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Purbaya,11.63,11.43,15.3,3,12.79,rata_rata,
+Karakter kuantitatif,7,M7:O7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Genie,4.33,4.0,3.83,3,4.05,rata_rata,
+Karakter kuantitatif,7,P7:R7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Balebat,4.13,3.13,4.0,3,3.75,rata_rata,
+Karakter kuantitatif,7,S7:U7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Baja,4.8,3.9,3.33,3,4.01,rata_rata,
+Karakter kuantitatif,7,V7:X7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Red kriss,4.17,4.33,4.67,3,4.39,rata_rata,
+Karakter kuantitatif,7,Y7:AA7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Tangguh 77,3.07,3.77,4.83,3,3.89,rata_rata,
+Karakter kuantitatif,7,AB7:AD7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Pilar,5.13,3.9,3.33,3,4.12,rata_rata,
+Karakter kuantitatif,7,AE7:AG7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Big red,4.0,3.33,3.63,3,3.65,rata_rata,
+Karakter kuantitatif,7,AH7:AJ7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Big top,4.57,3.23,3.47,3,3.76,rata_rata,
+Karakter kuantitatif,7,AK7:AM7,panjang daun (cm),panjang daun (cm) - fase vegetatif,Thunder long,5.33,4.07,3.77,3,4.39,rata_rata,
+Karakter kuantitatif,7,AN7:AP7,panjang daun (cm),panjang daun (cm) - fase vegetatif,CKR -1,4.23,2.57,2.87,3,,dikeluarkan_D19,
+Karakter kuantitatif,7,AQ7:AS7,panjang daun (cm),panjang daun (cm) - fase vegetatif,CKR -2,3.9,3.23,2.9,3,,dikeluarkan_D19,
+Karakter kuantitatif,8,D8:F8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Kerinci,3.27,3.87,3.4,3,3.51,rata_rata,
+Karakter kuantitatif,8,G8:I8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Bara,3.23,3.2,3.33,3,3.25,rata_rata,
+Karakter kuantitatif,8,J8:L8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Purbaya,7.33,6.3,7.93,3,7.19,rata_rata,
+Karakter kuantitatif,8,M8:O8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Genie,2.23,2.07,1.87,3,2.06,rata_rata,
+Karakter kuantitatif,8,P8:R8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Balebat,2.2,1.73,1.9,3,1.94,rata_rata,
+Karakter kuantitatif,8,S8:U8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Baja,1.57,1.57,1.5,3,1.55,rata_rata,
+Karakter kuantitatif,8,V8:X8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Red kriss,2.17,2.03,2.3,3,2.17,rata_rata,
+Karakter kuantitatif,8,Y8:AA8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Tangguh 77,1.3,1.73,2.13,3,1.72,rata_rata,
+Karakter kuantitatif,8,AB8:AD8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Pilar,2.3,1.47,1.57,3,1.78,rata_rata,
+Karakter kuantitatif,8,AE8:AG8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Big red,2.07,1.6,1.57,3,1.75,rata_rata,
+Karakter kuantitatif,8,AH8:AJ8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Big top,1.77,1.27,1.6,3,1.55,rata_rata,
+Karakter kuantitatif,8,AK8:AM8,lebar daun (cm),lebar daun (cm) - fase vegetatif,Thunder long,2.37,2.33,2.17,3,2.29,rata_rata,
+Karakter kuantitatif,8,AN8:AP8,lebar daun (cm),lebar daun (cm) - fase vegetatif,CKR -1,1.5,1.37,1.47,3,,dikeluarkan_D19,
+Karakter kuantitatif,8,AQ8:AS8,lebar daun (cm),lebar daun (cm) - fase vegetatif,CKR -2,1.67,1.53,1.43,3,,dikeluarkan_D19,
+Karakter kuantitatif,9,D9:F9,luas daun (cm),luas daun (cm) - fase vegetatif,Kerinci,13.58,16.54,13.55,3,14.56,rata_rata,
+Karakter kuantitatif,9,G9:I9,luas daun (cm),luas daun (cm) - fase vegetatif,Bara,11.02,11.6,12.2,3,11.61,rata_rata,
+Karakter kuantitatif,9,J9:L9,luas daun (cm),luas daun (cm) - fase vegetatif,Purbaya,46.13,38.97,65.72,3,50.27,rata_rata,
+Karakter kuantitatif,9,M9:O9,luas daun (cm),luas daun (cm) - fase vegetatif,Genie,5.28,4.51,3.86,3,4.55,rata_rata,
+Karakter kuantitatif,9,P9:R9,luas daun (cm),luas daun (cm) - fase vegetatif,Balebat,5.74,3.41,4.79,3,4.65,rata_rata,
+Karakter kuantitatif,9,S9:U9,luas daun (cm),luas daun (cm) - fase vegetatif,Baja,4.71,3.85,3.15,3,3.9,rata_rata,
+Karakter kuantitatif,9,V9:X9,luas daun (cm),luas daun (cm) - fase vegetatif,Red kriss,5.57,5.55,6.79,3,5.97,rata_rata,
+Karakter kuantitatif,9,Y9:AA9,luas daun (cm),luas daun (cm) - fase vegetatif,Tangguh 77,2.53,4.12,6.51,3,4.39,rata_rata,
+Karakter kuantitatif,9,AB9:AD9,luas daun (cm),luas daun (cm) - fase vegetatif,Pilar,7.59,3.62,3.31,3,4.84,rata_rata,
+Karakter kuantitatif,9,AE9:AG9,luas daun (cm),luas daun (cm) - fase vegetatif,Big red,5.19,3.37,3.56,3,4.04,rata_rata,
+Karakter kuantitatif,9,AH9:AJ9,luas daun (cm),luas daun (cm) - fase vegetatif,Big top,5.08,2.65,3.48,3,3.74,rata_rata,
+Karakter kuantitatif,9,AK9:AM9,luas daun (cm),luas daun (cm) - fase vegetatif,Thunder long,7.95,6.06,5.26,3,6.42,rata_rata,
+Karakter kuantitatif,9,AN9:AP9,luas daun (cm),luas daun (cm) - fase vegetatif,CKR -1,4.09,2.21,2.65,3,,dikeluarkan_D19,
+Karakter kuantitatif,9,AQ9:AS9,luas daun (cm),luas daun (cm) - fase vegetatif,CKR -2,4.1,3.11,2.63,3,,dikeluarkan_D19,
+Karakter kuantitatif,10,D10:F10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Kerinci,2.4,2.63,2.67,3,2.57,rata_rata,
+Karakter kuantitatif,10,G10:I10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Bara,2.5,1.8,2.57,3,2.29,rata_rata,
+Karakter kuantitatif,10,J10:L10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Purbaya,4.3,3.57,3.67,3,3.85,rata_rata,
+Karakter kuantitatif,10,M10:O10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Genie,1.33,1.5,2.0,3,1.61,rata_rata,
+Karakter kuantitatif,10,P10:R10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Balebat,1.2,1.33,1.5,3,1.34,rata_rata,
+Karakter kuantitatif,10,S10:U10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Baja,2.2,1.2,1.67,3,1.69,rata_rata,
+Karakter kuantitatif,10,V10:X10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Red kriss,1.0,1.4,2.57,3,1.66,rata_rata,
+Karakter kuantitatif,10,Y10:AA10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Tangguh 77,1.43,1.8,1.8,3,1.68,rata_rata,
+Karakter kuantitatif,10,AB10:AD10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Pilar,3.1,1.7,2.17,3,2.32,rata_rata,
+Karakter kuantitatif,10,AE10:AG10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Big red,1.83,1.4,1.7,3,1.64,rata_rata,
+Karakter kuantitatif,10,AH10:AJ10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Big top,2.33,1.6,1.97,3,1.97,rata_rata,
+Karakter kuantitatif,10,AK10:AM10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,Thunder long,2.1,1.33,2.0,3,1.81,rata_rata,
+Karakter kuantitatif,10,AN10:AP10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,CKR -1,1.53,1.03,1.4,3,,dikeluarkan_D19,
+Karakter kuantitatif,10,AQ10:AS10,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase vegetatif,CKR -2,1.37,1.17,1.17,3,,dikeluarkan_D19,
+Karakter kuantitatif,11,D11:F11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Kerinci,39.0,34.0,36.0,3,36.33,rata_rata,
+Karakter kuantitatif,11,G11:I11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Bara,42.5,39.0,39.2,3,40.23,rata_rata,
+Karakter kuantitatif,11,J11:L11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Purbaya,60.0,58.0,61.0,3,59.67,rata_rata,
+Karakter kuantitatif,11,M11:O11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Genie,26.0,24.0,25.0,3,25,rata_rata,
+Karakter kuantitatif,11,P11:R11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Balebat,33.0,30.0,35.0,3,32.67,rata_rata,
+Karakter kuantitatif,11,S11:U11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Baja,30.5,23.0,26.0,3,26.5,rata_rata,
+Karakter kuantitatif,11,V11:X11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Red kriss,26.5,25.0,23.0,3,24.83,rata_rata,
+Karakter kuantitatif,11,Y11:AA11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Tangguh 77,20.2,25.0,17.0,3,20.73,rata_rata,
+Karakter kuantitatif,11,AB11:AD11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Pilar,30.0,24.0,30.0,3,28,rata_rata,
+Karakter kuantitatif,11,AE11:AG11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Big red,30.0,30.0,36.0,3,32,rata_rata,
+Karakter kuantitatif,11,AH11:AJ11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Big top,23.0,29.0,29.0,3,27,rata_rata,
+Karakter kuantitatif,11,AK11:AM11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,Thunder long,30.0,23.5,21.0,3,24.83,rata_rata,
+Karakter kuantitatif,11,AN11:AP11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,CKR -1,41.0,24.0,22.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,11,AQ11:AS11,Tinggi Tanaman (cm),Tinggi Tanaman (cm) - fase generatif,CKR -2,25.0,19.5,24.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,12,D12:F12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Kerinci,4.99,4.97,5.9,3,5.29,rata_rata,
+Karakter kuantitatif,12,G12:I12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Bara,5.37,4.63,5.12,3,5.04,rata_rata,
+Karakter kuantitatif,12,J12:L12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Purbaya,8.04,8.03,7.9,3,7.99,rata_rata,
+Karakter kuantitatif,12,M12:O12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Genie,3.98,4.18,19.0,2,4.08,rata_rata,"O12 tidak dipakai: Genie ulangan 3: diameter batang 19,0 mm (ulangan lain 3,98 dan 4,18); tampak tertukar dengan tinggi batang"
+Karakter kuantitatif,12,P12:R12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Balebat,5.53,5.3,5.7,3,5.51,rata_rata,
+Karakter kuantitatif,12,S12:U12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Baja,4.35,4.2,4.19,3,4.25,rata_rata,
+Karakter kuantitatif,12,V12:X12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Red kriss,4.16,2.1,3.3,3,3.19,rata_rata,
+Karakter kuantitatif,12,Y12:AA12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Tangguh 77,2.55,3.19,3.79,3,3.18,rata_rata,
+Karakter kuantitatif,12,AB12:AD12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Pilar,4.22,4.65,5.12,3,4.66,rata_rata,
+Karakter kuantitatif,12,AE12:AG12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Big red,5.14,4.93,4.33,3,4.8,rata_rata,
+Karakter kuantitatif,12,AH12:AJ12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Big top,4.53,4.56,4.26,3,4.45,rata_rata,
+Karakter kuantitatif,12,AK12:AM12,Diameter batang (mm),Diameter batang (mm) - fase generatif,Thunder long,5.7,3.0,3.07,3,3.92,rata_rata,
+Karakter kuantitatif,12,AN12:AP12,Diameter batang (mm),Diameter batang (mm) - fase generatif,CKR -1,4.47,5.27,3.92,3,,dikeluarkan_D19,
+Karakter kuantitatif,12,AQ12:AS12,Diameter batang (mm),Diameter batang (mm) - fase generatif,CKR -2,3.6,3.22,3.7,3,,dikeluarkan_D19,
+Karakter kuantitatif,13,D13:F13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Kerinci,29.0,27.1,29.0,3,28.37,rata_rata,
+Karakter kuantitatif,13,G13:I13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Bara,27.5,21.5,28.0,3,25.67,rata_rata,
+Karakter kuantitatif,13,J13:L13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Purbaya,46.0,47.0,49.0,3,47.33,rata_rata,
+Karakter kuantitatif,13,M13:O13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Genie,20.0,19.0,3.76,2,19.5,rata_rata,"O13 tidak dipakai: Genie ulangan 3: tinggi batang 3,76 cm (ulangan lain 20 dan 19); tampak tertukar dengan diameter batang"
+Karakter kuantitatif,13,P13:R13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Balebat,23.0,23.0,29.0,3,25,rata_rata,
+Karakter kuantitatif,13,S13:U13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Baja,21.0,18.0,17.0,3,18.67,rata_rata,
+Karakter kuantitatif,13,V13:X13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Red kriss,19.0,17.0,35.0,3,23.67,rata_rata,
+Karakter kuantitatif,13,Y13:AA13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Tangguh 77,13.0,16.0,14.0,3,14.33,rata_rata,
+Karakter kuantitatif,13,AB13:AD13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Pilar,18.0,17.0,20.5,3,18.5,rata_rata,
+Karakter kuantitatif,13,AE13:AG13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Big red,25.0,4.03,20.0,2,22.5,rata_rata,"AF13 tidak dipakai: Big red ulangan 2: tinggi batang 4,03 cm (ulangan lain 25 dan 20)"
+Karakter kuantitatif,13,AH13:AJ13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Big top,15.0,20.0,19.0,3,18,rata_rata,
+Karakter kuantitatif,13,AK13:AM13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,Thunder long,25.0,16.5,18.0,3,19.83,rata_rata,
+Karakter kuantitatif,13,AN13:AP13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,CKR -1,25.0,18.0,18.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,13,AQ13:AS13,Tinggi Batang (cm),Tinggi Batang (cm) - fase generatif,CKR -2,17.0,15.4,17.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,14,D14:F14,panjang daun (cm),panjang daun (cm) - fase generatif,Kerinci,8.1,9.0,8.2,3,8.43,rata_rata,
+Karakter kuantitatif,14,G14:I14,panjang daun (cm),panjang daun (cm) - fase generatif,Bara,6.47,7.17,7.57,3,7.07,rata_rata,
+Karakter kuantitatif,14,J14:L14,panjang daun (cm),panjang daun (cm) - fase generatif,Purbaya,12.2,11.9,16.23,3,13.44,rata_rata,
+Karakter kuantitatif,14,M14:O14,panjang daun (cm),panjang daun (cm) - fase generatif,Genie,4.47,4.17,3.93,3,4.19,rata_rata,
+Karakter kuantitatif,14,P14:R14,panjang daun (cm),panjang daun (cm) - fase generatif,Balebat,5.0,6.0,6.4,3,5.8,rata_rata,
+Karakter kuantitatif,14,S14:U14,panjang daun (cm),panjang daun (cm) - fase generatif,Baja,3.5,4.83,3.23,3,3.85,rata_rata,
+Karakter kuantitatif,14,V14:X14,panjang daun (cm),panjang daun (cm) - fase generatif,Red kriss,4.17,4.33,5.0,3,4.5,rata_rata,
+Karakter kuantitatif,14,Y14:AA14,panjang daun (cm),panjang daun (cm) - fase generatif,Tangguh 77,3.1,5.67,4.17,3,4.31,rata_rata,
+Karakter kuantitatif,14,AB14:AD14,panjang daun (cm),panjang daun (cm) - fase generatif,Pilar,4.0,4.63,5.17,3,4.6,rata_rata,
+Karakter kuantitatif,14,AE14:AG14,panjang daun (cm),panjang daun (cm) - fase generatif,Big red,5.2,2.07,5.47,2,5.33,rata_rata,"AF14 tidak dipakai: Big red ulangan 2: panjang daun 2,07 cm lebih kecil dari lebar daun 5,24 cm; blok AF13-AF17 tidak konsisten"
+Karakter kuantitatif,14,AH14:AJ14,panjang daun (cm),panjang daun (cm) - fase generatif,Big top,3.97,3.2,2.87,3,3.35,rata_rata,"AH14 tersimpan sebagai teks '3.97', dibaca sebagai angka"
+Karakter kuantitatif,14,AK14:AM14,panjang daun (cm),panjang daun (cm) - fase generatif,Thunder long,6.73,6.3,4.566666666666666,3,5.87,rata_rata,
+Karakter kuantitatif,14,AN14:AP14,panjang daun (cm),panjang daun (cm) - fase generatif,CKR -1,4.53,3.17,3.6,3,,dikeluarkan_D19,
+Karakter kuantitatif,14,AQ14:AS14,panjang daun (cm),panjang daun (cm) - fase generatif,CKR -2,3.67,3.9333333333333336,4.6000000000000005,3,,dikeluarkan_D19,
+Karakter kuantitatif,15,D15:F15,lebar daun (cm),lebar daun (cm) - fase generatif,Kerinci,3.57,3.8,3.8,3,3.72,rata_rata,
+Karakter kuantitatif,15,G15:I15,lebar daun (cm),lebar daun (cm) - fase generatif,Bara,3.33,3.5,3.53,3,3.45,rata_rata,
+Karakter kuantitatif,15,J15:L15,lebar daun (cm),lebar daun (cm) - fase generatif,Purbaya,7.77,7.43,8.83,3,8.01,rata_rata,
+Karakter kuantitatif,15,M15:O15,lebar daun (cm),lebar daun (cm) - fase generatif,Genie,2.43,2.07,2.1,3,2.2,rata_rata,
+Karakter kuantitatif,15,P15:R15,lebar daun (cm),lebar daun (cm) - fase generatif,Balebat,2.43,2.57,2.93,3,2.64,rata_rata,
+Karakter kuantitatif,15,S15:U15,lebar daun (cm),lebar daun (cm) - fase generatif,Baja,1.53,1.87,1.4,3,1.6,rata_rata,
+Karakter kuantitatif,15,V15:X15,lebar daun (cm),lebar daun (cm) - fase generatif,Red kriss,2.17,2.03,2.3,3,2.17,rata_rata,
+Karakter kuantitatif,15,Y15:AA15,lebar daun (cm),lebar daun (cm) - fase generatif,Tangguh 77,1.4,2.0,1.63,3,1.68,rata_rata,
+Karakter kuantitatif,15,AB15:AD15,lebar daun (cm),lebar daun (cm) - fase generatif,Pilar,1.5,1.83,2.2,3,1.84,rata_rata,
+Karakter kuantitatif,15,AE15:AG15,lebar daun (cm),lebar daun (cm) - fase generatif,Big red,2.8,5.24,3.03,2,2.92,rata_rata,"AF15 tidak dipakai: Big red ulangan 2: lebar daun 5,24 cm lebih besar dari panjang daun 2,07 cm; blok AF13-AF17 tidak konsisten"
+Karakter kuantitatif,15,AH15:AJ15,lebar daun (cm),lebar daun (cm) - fase generatif,Big top,1.83,1.2,1.03,3,1.35,rata_rata,
+Karakter kuantitatif,15,AK15:AM15,lebar daun (cm),lebar daun (cm) - fase generatif,Thunder long,2.4,2.5333333333333337,1.6666666666666667,3,2.2,rata_rata,
+Karakter kuantitatif,15,AN15:AP15,lebar daun (cm),lebar daun (cm) - fase generatif,CKR -1,1.87,1.5,1.6,3,,dikeluarkan_D19,
+Karakter kuantitatif,15,AQ15:AS15,lebar daun (cm),lebar daun (cm) - fase generatif,CKR -2,1.47,1.5999999999999999,1.866666666666667,3,,dikeluarkan_D19,
+Karakter kuantitatif,16,D16:F16,luas daun (cm),luas daun (cm) - fase generatif,Kerinci,15.63,18.56,16.87,3,17.02,rata_rata,
+Karakter kuantitatif,16,G16:I16,luas daun (cm),luas daun (cm) - fase generatif,Bara,11.66,13.57,14.46,3,13.23,rata_rata,
+Karakter kuantitatif,16,J16:L16,luas daun (cm),luas daun (cm) - fase generatif,Purbaya,51.36,47.88,77.69,3,58.98,rata_rata,
+Karakter kuantitatif,16,M16:O16,luas daun (cm),luas daun (cm) - fase generatif,Genie,5.9,4.69,4.51,3,5.03,rata_rata,
+Karakter kuantitatif,16,P16:R16,luas daun (cm),luas daun (cm) - fase generatif,Balebat,7.69,10.02,11.81,3,9.84,rata_rata,
+Karakter kuantitatif,16,S16:U16,luas daun (cm),luas daun (cm) - fase generatif,Baja,3.38,5.67,2.85,3,3.97,rata_rata,
+Karakter kuantitatif,16,V16:X16,luas daun (cm),luas daun (cm) - fase generatif,Red kriss,5.67,5.55,7.26,3,6.16,rata_rata,
+Karakter kuantitatif,16,Y16:AA16,luas daun (cm),luas daun (cm) - fase generatif,Tangguh 77,2.75,7.19,4.21,3,4.72,rata_rata,
+Karakter kuantitatif,16,AB16:AD16,luas daun (cm),luas daun (cm) - fase generatif,Pilar,3.84,5.28,7.12,3,5.41,rata_rata,
+Karakter kuantitatif,16,AE16:AG16,luas daun (cm),luas daun (cm) - fase generatif,Big red,9.15,1.03,10.45,2,9.8,rata_rata,"AF16 tidak dipakai: Big red ulangan 2: luas daun 1,03 cm2 (ulangan lain 9,15 dan 10,45)"
+Karakter kuantitatif,16,AH16:AJ16,luas daun (cm),luas daun (cm) - fase generatif,Big top,4.58,2.45,1.87,3,2.97,rata_rata,
+Karakter kuantitatif,16,AK16:AM16,luas daun (cm),luas daun (cm) - fase generatif,Thunder long,10.28,10.0401,4.788,3,8.37,rata_rata,
+Karakter kuantitatif,16,AN16:AP16,luas daun (cm),luas daun (cm) - fase generatif,CKR -1,5.38,2.99,3.64,3,,dikeluarkan_D19,
+Karakter kuantitatif,16,AQ16:AS16,luas daun (cm),luas daun (cm) - fase generatif,CKR -2,3.39,3.9585000000000004,5.4411,3,,dikeluarkan_D19,
+Karakter kuantitatif,17,D17:F17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Kerinci,3.77,3.8,2.9,3,3.49,rata_rata,
+Karakter kuantitatif,17,G17:I17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Bara,3.13,3.17,4.23,3,3.51,rata_rata,
+Karakter kuantitatif,17,J17:L17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Purbaya,4.83,4.03,5.0,3,4.62,rata_rata,
+Karakter kuantitatif,17,M17:O17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Genie,1.7,1.5,1.17,3,1.46,rata_rata,
+Karakter kuantitatif,17,P17:R17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Balebat,2.17,2.67,2.5,3,2.45,rata_rata,
+Karakter kuantitatif,17,S17:U17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Baja,1.33,2.33,1.97,3,1.88,rata_rata,
+Karakter kuantitatif,17,V17:X17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Red kriss,2.41,1.4,2.73,3,2.18,rata_rata,
+Karakter kuantitatif,17,Y17:AA17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Tangguh 77,1.03,2.17,1.33,3,1.51,rata_rata,
+Karakter kuantitatif,17,AB17:AD17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Pilar,1.77,2.17,2.63,3,2.19,rata_rata,
+Karakter kuantitatif,17,AE17:AG17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Big red,1.7,1.03,2.17,2,1.94,rata_rata,"AF17 tidak dipakai: Big red ulangan 2: panjang tangkai daun 1,03 cm sama persis dengan luas daun AF16; blok AF13-AF17 tidak konsisten"
+Karakter kuantitatif,17,AH17:AJ17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Big top,1.43,1.17,1.33,3,1.31,rata_rata,
+Karakter kuantitatif,17,AK17:AM17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,Thunder long,2.0,2.4,1.5,3,1.97,rata_rata,
+Karakter kuantitatif,17,AN17:AP17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,CKR -1,2.03,1.23,1.67,3,,dikeluarkan_D19,
+Karakter kuantitatif,17,AQ17:AS17,panjang tangkai daun (cm),panjang tangkai daun (cm) - fase generatif,CKR -2,1.0,1.1666666666666667,1.5666666666666667,3,,dikeluarkan_D19,
+Karakter kuantitatif,18,D18:F18,panjang mahkota (mm),panjang mahkota (mm),Kerinci,7.49,6.24,7.03,3,6.92,rata_rata,
+Karakter kuantitatif,18,G18:I18,panjang mahkota (mm),panjang mahkota (mm),Bara,7.83,6.95,6.86,3,7.21,rata_rata,
+Karakter kuantitatif,18,J18:L18,panjang mahkota (mm),panjang mahkota (mm),Purbaya,5.98,6.75,6.97,3,6.57,rata_rata,
+Karakter kuantitatif,18,M18:O18,panjang mahkota (mm),panjang mahkota (mm),Genie,6.593333333333333,6.8566666666666665,6.476666666666667,3,6.64,rata_rata,
+Karakter kuantitatif,18,P18:R18,panjang mahkota (mm),panjang mahkota (mm),Balebat,7.65,7.76,8.77,3,8.06,rata_rata,
+Karakter kuantitatif,18,S18:U18,panjang mahkota (mm),panjang mahkota (mm),Baja,7.78,8.24,9.14,3,8.39,rata_rata,
+Karakter kuantitatif,18,V18:X18,panjang mahkota (mm),panjang mahkota (mm),Red kriss,6.983333333333334,5.75,5.53,3,6.09,rata_rata,
+Karakter kuantitatif,18,Y18:AA18,panjang mahkota (mm),panjang mahkota (mm),Tangguh 77,8.826666666666666,9.543333333333331,9.52,3,9.3,rata_rata,
+Karakter kuantitatif,18,AB18:AD18,panjang mahkota (mm),panjang mahkota (mm),Pilar,9.18,7.726666666666667,7.896666666666667,3,8.27,rata_rata,
+Karakter kuantitatif,18,AE18:AG18,panjang mahkota (mm),panjang mahkota (mm),Big red,8.696666666666667,9.136666666666667,9.966666666666667,3,9.27,rata_rata,
+Karakter kuantitatif,18,AH18:AJ18,panjang mahkota (mm),panjang mahkota (mm),Big top,8.216666666666667,9.303333333333335,8.623333333333333,3,8.71,rata_rata,
+Karakter kuantitatif,18,AK18:AM18,panjang mahkota (mm),panjang mahkota (mm),Thunder long,10.01,11.0,10.92,3,10.64,rata_rata,
+Karakter kuantitatif,18,AN18:AP18,panjang mahkota (mm),panjang mahkota (mm),CKR -1,6.96,6.6866666666666665,5.713333333333334,3,,dikeluarkan_D19,
+Karakter kuantitatif,18,AQ18:AS18,panjang mahkota (mm),panjang mahkota (mm),CKR -2,7.87,8.81,8.066666666666668,3,,dikeluarkan_D19,
+Karakter kuantitatif,19,D19:F19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Kerinci,4.41,3.4,3.84,3,3.88,rata_rata,
+Karakter kuantitatif,19,G19:I19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Bara,4.13,3.6,3.0,3,3.58,rata_rata,
+Karakter kuantitatif,19,J19:L19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Purbaya,3.46,3.86,3.46,3,3.59,rata_rata,
+Karakter kuantitatif,19,M19:O19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Genie,3.2266666666666666,4.010000000000001,3.5500000000000003,3,3.6,rata_rata,
+Karakter kuantitatif,19,P19:R19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Balebat,3.74,4.41,4.42,3,4.19,rata_rata,
+Karakter kuantitatif,19,S19:U19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Baja,3.66,4.68,5.04,3,4.46,rata_rata,
+Karakter kuantitatif,19,V19:X19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Red kriss,3.7133333333333334,3.286666666666667,3.54,3,3.51,rata_rata,
+Karakter kuantitatif,19,Y19:AA19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Tangguh 77,3.483333333333333,5.326666666666667,3.9266666666666663,3,4.25,rata_rata,
+Karakter kuantitatif,19,AB19:AD19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Pilar,4.3566666666666665,4.86,3.9800000000000004,3,4.4,rata_rata,
+Karakter kuantitatif,19,AE19:AG19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Big red,4.873333333333334,4.333333333333333,5.346666666666667,3,4.85,rata_rata,
+Karakter kuantitatif,19,AH19:AJ19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Big top,3.7699999999999996,3.426666666666667,3.6799999999999997,3,3.63,rata_rata,
+Karakter kuantitatif,19,AK19:AM19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),Thunder long,4.29,5.4,5.28,3,4.99,rata_rata,
+Karakter kuantitatif,19,AN19:AP19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),CKR -1,3.223333333333333,3.306666666666667,3.33,3,,dikeluarkan_D19,
+Karakter kuantitatif,19,AQ19:AS19,lebar mahkota bunga (mm),lebar mahkota bunga (mm),CKR -2,4.8,5.376666666666666,4.5,3,,dikeluarkan_D19,
+Karakter kuantitatif,20,D20:F20,jumlah mahkota bunga,jumlah mahkota bunga,Kerinci,5.0,5.0,5.33,3,5.11,rata_rata,
+Karakter kuantitatif,20,G20:I20,jumlah mahkota bunga,jumlah mahkota bunga,Bara,5.33,5.0,5.0,3,5.11,rata_rata,
+Karakter kuantitatif,20,J20:L20,jumlah mahkota bunga,jumlah mahkota bunga,Purbaya,5.0,6.0,5.33,3,5.44,rata_rata,
+Karakter kuantitatif,20,M20:O20,jumlah mahkota bunga,jumlah mahkota bunga,Genie,5.0,5.0,5.0,3,5,rata_rata,
+Karakter kuantitatif,20,P20:R20,jumlah mahkota bunga,jumlah mahkota bunga,Balebat,5.0,5.0,6.0,3,5.33,rata_rata,
+Karakter kuantitatif,20,S20:U20,jumlah mahkota bunga,jumlah mahkota bunga,Baja,6.0,5.0,6.0,3,5.67,rata_rata,
+Karakter kuantitatif,20,V20:X20,jumlah mahkota bunga,jumlah mahkota bunga,Red kriss,5.0,5.0,6.0,3,5.33,rata_rata,
+Karakter kuantitatif,20,Y20:AA20,jumlah mahkota bunga,jumlah mahkota bunga,Tangguh 77,6.0,5.0,6.0,3,5.67,rata_rata,
+Karakter kuantitatif,20,AB20:AD20,jumlah mahkota bunga,jumlah mahkota bunga,Pilar,5.0,5.0,5.0,3,5,rata_rata,
+Karakter kuantitatif,20,AE20:AG20,jumlah mahkota bunga,jumlah mahkota bunga,Big red,5.0,5.0,5.0,3,5,rata_rata,
+Karakter kuantitatif,20,AH20:AJ20,jumlah mahkota bunga,jumlah mahkota bunga,Big top,6.0,6.0,5.0,3,5.67,rata_rata,
+Karakter kuantitatif,20,AK20:AM20,jumlah mahkota bunga,jumlah mahkota bunga,Thunder long,5.0,7.0,7.0,3,6.33,rata_rata,
+Karakter kuantitatif,20,AN20:AP20,jumlah mahkota bunga,jumlah mahkota bunga,CKR -1,5.0,5.0,5.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,20,AQ20:AS20,jumlah mahkota bunga,jumlah mahkota bunga,CKR -2,5.0,5.0,5.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,21,D21:F21,Jumlah benang sari,Jumlah benang sari,Kerinci,5.0,5.0,5.33,3,5.11,rata_rata,
+Karakter kuantitatif,21,G21:I21,Jumlah benang sari,Jumlah benang sari,Bara,5.33,5.0,5.0,3,5.11,rata_rata,
+Karakter kuantitatif,21,J21:L21,Jumlah benang sari,Jumlah benang sari,Purbaya,5.0,6.0,5.33,3,5.44,rata_rata,
+Karakter kuantitatif,21,M21:O21,Jumlah benang sari,Jumlah benang sari,Genie,5.0,5.0,5.0,3,5,rata_rata,
+Karakter kuantitatif,21,P21:R21,Jumlah benang sari,Jumlah benang sari,Balebat,5.0,5.0,6.0,3,5.33,rata_rata,
+Karakter kuantitatif,21,S21:U21,Jumlah benang sari,Jumlah benang sari,Baja,6.0,5.0,6.0,3,5.67,rata_rata,
+Karakter kuantitatif,21,V21:X21,Jumlah benang sari,Jumlah benang sari,Red kriss,5.0,5.0,6.0,3,5.33,rata_rata,
+Karakter kuantitatif,21,Y21:AA21,Jumlah benang sari,Jumlah benang sari,Tangguh 77,6.0,5.0,6.0,3,5.67,rata_rata,
+Karakter kuantitatif,21,AB21:AD21,Jumlah benang sari,Jumlah benang sari,Pilar,5.0,5.0,5.0,3,5,rata_rata,
+Karakter kuantitatif,21,AE21:AG21,Jumlah benang sari,Jumlah benang sari,Big red,5.0,5.0,5.0,3,5,rata_rata,
+Karakter kuantitatif,21,AH21:AJ21,Jumlah benang sari,Jumlah benang sari,Big top,6.0,6.0,5.0,3,5.67,rata_rata,
+Karakter kuantitatif,21,AK21:AM21,Jumlah benang sari,Jumlah benang sari,Thunder long,5.0,7.0,7.0,3,6.33,rata_rata,
+Karakter kuantitatif,21,AN21:AP21,Jumlah benang sari,Jumlah benang sari,CKR -1,5.0,5.0,5.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,21,AQ21:AS21,Jumlah benang sari,Jumlah benang sari,CKR -2,5.0,5.0,7.2,3,,dikeluarkan_D19,
+Karakter kuantitatif,22,D22:F22,panjang putik (mm),panjang putik (mm),Kerinci,8.29,7.46,7.23,3,7.66,rata_rata,
+Karakter kuantitatif,22,G22:I22,panjang putik (mm),panjang putik (mm),Bara,7.65,6.95,6.91,3,7.17,rata_rata,
+Karakter kuantitatif,22,J22:L22,panjang putik (mm),panjang putik (mm),Purbaya,5.72,6.64,6.8,3,6.39,rata_rata,
+Karakter kuantitatif,22,M22:O22,panjang putik (mm),panjang putik (mm),Genie,5.59,7.55,6.69,3,6.61,rata_rata,
+Karakter kuantitatif,22,P22:R22,panjang putik (mm),panjang putik (mm),Balebat,6.54,6.27,7.18,3,6.66,rata_rata,
+Karakter kuantitatif,22,S22:U22,panjang putik (mm),panjang putik (mm),Baja,6.72,5.9,6.71,3,6.44,rata_rata,
+Karakter kuantitatif,22,V22:X22,panjang putik (mm),panjang putik (mm),Red kriss,6.109999999999999,5.243333333333333,6.399999999999999,3,5.92,rata_rata,
+Karakter kuantitatif,22,Y22:AA22,panjang putik (mm),panjang putik (mm),Tangguh 77,6.15,5.34,5.51,3,5.67,rata_rata,
+Karakter kuantitatif,22,AB22:AD22,panjang putik (mm),panjang putik (mm),Pilar,6.65,6.13,6.47,3,6.42,rata_rata,
+Karakter kuantitatif,22,AE22:AG22,panjang putik (mm),panjang putik (mm),Big red,5.98,6.11,7.45,3,6.51,rata_rata,
+Karakter kuantitatif,22,AH22:AJ22,panjang putik (mm),panjang putik (mm),Big top,6.2,5.97,5.76,3,5.98,rata_rata,
+Karakter kuantitatif,22,AK22:AM22,panjang putik (mm),panjang putik (mm),Thunder long,6.48,7.5,7.23,3,7.07,rata_rata,
+Karakter kuantitatif,22,AN22:AP22,panjang putik (mm),panjang putik (mm),CKR -1,6.27,7.04,6.11,3,,dikeluarkan_D19,
+Karakter kuantitatif,22,AQ22:AS22,panjang putik (mm),panjang putik (mm),CKR -2,6.83,8.52,5.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,23,D23:F23,panjang benangsari (mm),panjang benangsari (mm),Kerinci,5.54,5.55,4.59,3,5.23,rata_rata,
+Karakter kuantitatif,23,G23:I23,panjang benangsari (mm),panjang benangsari (mm),Bara,4.63,5.26,5.24,3,5.04,rata_rata,
+Karakter kuantitatif,23,J23:L23,panjang benangsari (mm),panjang benangsari (mm),Purbaya,3.85,4.28,5.0,3,4.38,rata_rata,
+Karakter kuantitatif,23,M23:O23,panjang benangsari (mm),panjang benangsari (mm),Genie,3.393333333333333,5.066666666666666,4.773333333333333,3,4.41,rata_rata,
+Karakter kuantitatif,23,P23:R23,panjang benangsari (mm),panjang benangsari (mm),Balebat,5.03,5.81,5.57,3,5.47,rata_rata,
+Karakter kuantitatif,23,S23:U23,panjang benangsari (mm),panjang benangsari (mm),Baja,5.4,5.01,5.59,3,5.33,rata_rata,
+Karakter kuantitatif,23,V23:X23,panjang benangsari (mm),panjang benangsari (mm),Red kriss,4.243333333333333,3.8833333333333333,4.036666666666666,3,4.05,rata_rata,
+Karakter kuantitatif,23,Y23:AA23,panjang benangsari (mm),panjang benangsari (mm),Tangguh 77,4.696666666666666,4.513333333333333,4.183333333333334,3,4.46,rata_rata,
+Karakter kuantitatif,23,AB23:AD23,panjang benangsari (mm),panjang benangsari (mm),Pilar,5.066666666666666,4.6433333333333335,4.793333333333333,3,4.83,rata_rata,
+Karakter kuantitatif,23,AE23:AG23,panjang benangsari (mm),panjang benangsari (mm),Big red,4.943333333333333,4.543333333333333,6.206666666666667,3,5.23,rata_rata,
+Karakter kuantitatif,23,AH23:AJ23,panjang benangsari (mm),panjang benangsari (mm),Big top,4.740000000000001,4.706666666666667,5.036666666666666,3,4.83,rata_rata,
+Karakter kuantitatif,23,AK23:AM23,panjang benangsari (mm),panjang benangsari (mm),Thunder long,6.05,5.1,3.36,3,4.84,rata_rata,
+Karakter kuantitatif,23,AN23:AP23,panjang benangsari (mm),panjang benangsari (mm),CKR -1,3.7933333333333334,4.126666666666666,4.006666666666667,3,,dikeluarkan_D19,
+Karakter kuantitatif,23,AQ23:AS23,panjang benangsari (mm),panjang benangsari (mm),CKR -2,4.1,5.003333333333333,4.966666666666667,3,,dikeluarkan_D19,
+Karakter kuantitatif,24,D24:F24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Kerinci,16.77,15.93,14.37,3,15.69,rata_rata,
+Karakter kuantitatif,24,G24:I24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Bara,15.45,14.51,16.96,3,15.64,rata_rata,
+Karakter kuantitatif,24,J24:L24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Purbaya,13.15,16.94,21.13,3,17.07,rata_rata,
+Karakter kuantitatif,24,M24:O24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Genie,17.663333333333334,17.88,16.150000000000002,3,17.23,rata_rata,
+Karakter kuantitatif,24,P24:R24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Balebat,16.31,16.84,22.39,3,18.51,rata_rata,
+Karakter kuantitatif,24,S24:U24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Baja,14.25,15.58,14.36,3,14.73,rata_rata,
+Karakter kuantitatif,24,V24:X24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Red kriss,11.38,11.086666666666666,15.589999999999998,3,12.69,rata_rata,
+Karakter kuantitatif,24,Y24:AA24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Tangguh 77,16.76,18.11,20.816666666666666,3,18.56,rata_rata,
+Karakter kuantitatif,24,AB24:AD24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Pilar,13.263333333333334,10.76,14.615,3,12.88,rata_rata,
+Karakter kuantitatif,24,AE24:AG24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Big red,14.503333333333332,14.520000000000001,19.80333333333333,3,16.28,rata_rata,
+Karakter kuantitatif,24,AH24:AJ24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Big top,15.846666666666666,14.910000000000002,13.826666666666666,3,14.86,rata_rata,
+Karakter kuantitatif,24,AK24:AM24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),Thunder long,24.67,20.6,22.68,3,22.65,rata_rata,
+Karakter kuantitatif,24,AN24:AP24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),CKR -1,17.256666666666668,12.383333333333333,14.006666666666668,3,,dikeluarkan_D19,
+Karakter kuantitatif,24,AQ24:AS24,Panjang tangkai bunga (mm),Panjang tangkai bunga (mm),CKR -2,11.03,16.09,16.4,3,,dikeluarkan_D19,
+Karakter kuantitatif,25,D25:F25,jumlah bunga/ketiak,jumlah bunga/ketiak,Kerinci,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,G25:I25,jumlah bunga/ketiak,jumlah bunga/ketiak,Bara,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,J25:L25,jumlah bunga/ketiak,jumlah bunga/ketiak,Purbaya,2.0,2.0,2.0,3,2,rata_rata,
+Karakter kuantitatif,25,M25:O25,jumlah bunga/ketiak,jumlah bunga/ketiak,Genie,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,P25:R25,jumlah bunga/ketiak,jumlah bunga/ketiak,Balebat,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,S25:U25,jumlah bunga/ketiak,jumlah bunga/ketiak,Baja,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,V25:X25,jumlah bunga/ketiak,jumlah bunga/ketiak,Red kriss,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,Y25:AA25,jumlah bunga/ketiak,jumlah bunga/ketiak,Tangguh 77,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,AB25:AD25,jumlah bunga/ketiak,jumlah bunga/ketiak,Pilar,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,AE25:AG25,jumlah bunga/ketiak,jumlah bunga/ketiak,Big red,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,AH25:AJ25,jumlah bunga/ketiak,jumlah bunga/ketiak,Big top,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,AK25:AM25,jumlah bunga/ketiak,jumlah bunga/ketiak,Thunder long,1.0,1.0,1.0,3,1,rata_rata,
+Karakter kuantitatif,25,AN25:AP25,jumlah bunga/ketiak,jumlah bunga/ketiak,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,25,AQ25:AS25,jumlah bunga/ketiak,jumlah bunga/ketiak,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,
+Karakter kuantitatif,26,D26:F26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Kerinci,3.5,3.63,2.73,3,3.29,rata_rata,
+Karakter kuantitatif,26,G26:I26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Bara,3.42,3.36,3.69,3,3.49,rata_rata,
+Karakter kuantitatif,26,J26:L26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Purbaya,2.63,2.9,3.68,3,3.07,rata_rata,
+Karakter kuantitatif,26,M26:O26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Genie,2.76,3.206666666666667,3.3533333333333335,3,3.11,rata_rata,
+Karakter kuantitatif,26,P26:R26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Balebat,2.98,3.66,3.38,3,3.34,rata_rata,
+Karakter kuantitatif,26,S26:U26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Baja,3.21,3.65,3.27,3,3.38,rata_rata,
+Karakter kuantitatif,26,V26:X26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Red kriss,3.3633333333333333,2.693333333333333,3.0149999999999997,3,3.02,rata_rata,
+Karakter kuantitatif,26,Y26:AA26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Tangguh 77,3.36,2.8866666666666667,3.323333333333333,3,3.19,rata_rata,
+Karakter kuantitatif,26,AB26:AD26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Pilar,3.373333333333333,4.223333333333334,3.7466666666666666,3,3.78,rata_rata,
+Karakter kuantitatif,26,AE26:AG26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Big red,3.1466666666666665,3.9433333333333334,3.2933333333333334,3,3.46,rata_rata,
+Karakter kuantitatif,26,AH26:AJ26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Big top,2.9233333333333333,3.176666666666667,2.6,3,2.9,rata_rata,
+Karakter kuantitatif,26,AK26:AM26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),Thunder long,2.95,2.0,3.48,3,2.81,rata_rata,
+Karakter kuantitatif,26,AN26:AP26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),CKR -1,3.2933333333333334,2.9033333333333338,3.236666666666667,3,,dikeluarkan_D19,
+Karakter kuantitatif,26,AQ26:AS26,panjang kelopak bunga (mm),panjang kelopak bunga (mm),CKR -2,3.43,3.703333333333333,3.4333333333333336,3,,dikeluarkan_D19,
+Karakter kuantitatif,27,D27:F27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Kerinci,5.87,5.68,6.95,3,6.17,rata_rata,
+Karakter kuantitatif,27,G27:I27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Bara,6.96,5.54,6.64,3,6.38,rata_rata,
+Karakter kuantitatif,27,J27:L27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Purbaya,5.08,4.8,5.27,3,5.05,rata_rata,
+Karakter kuantitatif,27,M27:O27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,P27:R27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,S27:U27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,V27:X27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,Y27:AA27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,AB27:AD27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,AE27:AG27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,AH27:AJ27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,AK27:AM27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,27,AN27:AP27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,27,AQ27:AS27,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (1),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,28,D28:F28,Panjang Buah muda (mm),Panjang Buah muda (mm),Kerinci,40.85,35.42,41.38,3,39.22,rata_rata,
+Karakter kuantitatif,28,G28:I28,Panjang Buah muda (mm),Panjang Buah muda (mm),Bara,30.6,30.69,27.7,3,29.66,rata_rata,
+Karakter kuantitatif,28,J28:L28,Panjang Buah muda (mm),Panjang Buah muda (mm),Purbaya,30.06,35.35,22.76,3,29.39,rata_rata,
+Karakter kuantitatif,28,M28:O28,Panjang Buah muda (mm),Panjang Buah muda (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,P28:R28,Panjang Buah muda (mm),Panjang Buah muda (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,S28:U28,Panjang Buah muda (mm),Panjang Buah muda (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,V28:X28,Panjang Buah muda (mm),Panjang Buah muda (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,Y28:AA28,Panjang Buah muda (mm),Panjang Buah muda (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,AB28:AD28,Panjang Buah muda (mm),Panjang Buah muda (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,AE28:AG28,Panjang Buah muda (mm),Panjang Buah muda (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,AH28:AJ28,Panjang Buah muda (mm),Panjang Buah muda (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,AK28:AM28,Panjang Buah muda (mm),Panjang Buah muda (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,28,AN28:AP28,Panjang Buah muda (mm),Panjang Buah muda (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,28,AQ28:AS28,Panjang Buah muda (mm),Panjang Buah muda (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,29,D29:F29,Diameter buah muda (mm),Diameter buah muda (mm),Kerinci,9.41,8.38,9.06,3,8.95,rata_rata,
+Karakter kuantitatif,29,G29:I29,Diameter buah muda (mm),Diameter buah muda (mm),Bara,7.32,8.13,7.77,3,7.74,rata_rata,
+Karakter kuantitatif,29,J29:L29,Diameter buah muda (mm),Diameter buah muda (mm),Purbaya,13.39,11.36,10.87,3,11.87,rata_rata,
+Karakter kuantitatif,29,M29:O29,Diameter buah muda (mm),Diameter buah muda (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,P29:R29,Diameter buah muda (mm),Diameter buah muda (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,S29:U29,Diameter buah muda (mm),Diameter buah muda (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,V29:X29,Diameter buah muda (mm),Diameter buah muda (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,Y29:AA29,Diameter buah muda (mm),Diameter buah muda (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,AB29:AD29,Diameter buah muda (mm),Diameter buah muda (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,AE29:AG29,Diameter buah muda (mm),Diameter buah muda (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,AH29:AJ29,Diameter buah muda (mm),Diameter buah muda (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,AK29:AM29,Diameter buah muda (mm),Diameter buah muda (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,29,AN29:AP29,Diameter buah muda (mm),Diameter buah muda (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,29,AQ29:AS29,Diameter buah muda (mm),Diameter buah muda (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,30,D30:F30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Kerinci,31.65,31.6,31.02,3,31.42,rata_rata,
+Karakter kuantitatif,30,G30:I30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Bara,24.68,24.78,23.38,3,24.28,rata_rata,
+Karakter kuantitatif,30,J30:L30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Purbaya,33.3,23.07,23.55,3,26.64,rata_rata,
+Karakter kuantitatif,30,M30:O30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,P30:R30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,S30:U30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,V30:X30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,Y30:AA30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,AB30:AD30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,AE30:AG30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,AH30:AJ30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,AK30:AM30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,30,AN30:AP30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,30,AQ30:AS30,Panjang tangkai buah muda (mm),Panjang tangkai buah muda (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,31,D31:F31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Kerinci,7.69,6.76,5.76,3,6.74,rata_rata,
+Karakter kuantitatif,31,G31:I31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Bara,6.66,6.32,6.14,3,6.37,rata_rata,
+Karakter kuantitatif,31,J31:L31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Purbaya,6.29,6.93,7.02,3,6.75,rata_rata,
+Karakter kuantitatif,31,M31:O31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,P31:R31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,S31:U31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,V31:X31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,Y31:AA31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,AB31:AD31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,AE31:AG31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,AH31:AJ31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,AK31:AM31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,31,AN31:AP31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,31,AQ31:AS31,Diameter kelopak buah muda (mm),Diameter kelopak buah muda (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,32,D32:F32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Kerinci,6.17,6.17,6.52,3,6.29,rata_rata,
+Karakter kuantitatif,32,G32:I32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Bara,6.52,6.97,5.27,3,6.25,rata_rata,
+Karakter kuantitatif,32,J32:L32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Purbaya,5.31,5.54,5.28,3,5.38,rata_rata,
+Karakter kuantitatif,32,M32:O32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,P32:R32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,S32:U32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,V32:X32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,Y32:AA32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,AB32:AD32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,AE32:AG32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,AH32:AJ32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,AK32:AM32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,32,AN32:AP32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,32,AQ32:AS32,Panjang kelopak buah (mm),Panjang kelopak buah (mm) (2),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,33,D33:F33,Panjang Buah masak (mm),Panjang Buah masak (mm),Kerinci,42.57,35.47,42.12,3,40.05,rata_rata,
+Karakter kuantitatif,33,G33:I33,Panjang Buah masak (mm),Panjang Buah masak (mm),Bara,28.22,32.01,31.77,3,30.67,rata_rata,
+Karakter kuantitatif,33,J33:L33,Panjang Buah masak (mm),Panjang Buah masak (mm),Purbaya,30.11,37.14,22.61,3,29.95,rata_rata,
+Karakter kuantitatif,33,M33:O33,Panjang Buah masak (mm),Panjang Buah masak (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,P33:R33,Panjang Buah masak (mm),Panjang Buah masak (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,S33:U33,Panjang Buah masak (mm),Panjang Buah masak (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,V33:X33,Panjang Buah masak (mm),Panjang Buah masak (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,Y33:AA33,Panjang Buah masak (mm),Panjang Buah masak (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,AB33:AD33,Panjang Buah masak (mm),Panjang Buah masak (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,AE33:AG33,Panjang Buah masak (mm),Panjang Buah masak (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,AH33:AJ33,Panjang Buah masak (mm),Panjang Buah masak (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,AK33:AM33,Panjang Buah masak (mm),Panjang Buah masak (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,33,AN33:AP33,Panjang Buah masak (mm),Panjang Buah masak (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,33,AQ33:AS33,Panjang Buah masak (mm),Panjang Buah masak (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,34,D34:F34,Diameter buah masak (mm),Diameter buah masak (mm),Kerinci,8.37,7.7,8.21,3,8.09,rata_rata,
+Karakter kuantitatif,34,G34:I34,Diameter buah masak (mm),Diameter buah masak (mm),Bara,7.08,7.7,8.7,3,7.83,rata_rata,
+Karakter kuantitatif,34,J34:L34,Diameter buah masak (mm),Diameter buah masak (mm),Purbaya,12.37,11.96,13.11,3,12.48,rata_rata,
+Karakter kuantitatif,34,M34:O34,Diameter buah masak (mm),Diameter buah masak (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,P34:R34,Diameter buah masak (mm),Diameter buah masak (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,S34:U34,Diameter buah masak (mm),Diameter buah masak (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,V34:X34,Diameter buah masak (mm),Diameter buah masak (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,Y34:AA34,Diameter buah masak (mm),Diameter buah masak (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,AB34:AD34,Diameter buah masak (mm),Diameter buah masak (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,AE34:AG34,Diameter buah masak (mm),Diameter buah masak (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,AH34:AJ34,Diameter buah masak (mm),Diameter buah masak (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,AK34:AM34,Diameter buah masak (mm),Diameter buah masak (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,34,AN34:AP34,Diameter buah masak (mm),Diameter buah masak (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,34,AQ34:AS34,Diameter buah masak (mm),Diameter buah masak (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,35,D35:F35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Kerinci,34.27,38.67,35.91,3,36.28,rata_rata,
+Karakter kuantitatif,35,G35:I35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Bara,24.84,28.82,26.5,3,26.72,rata_rata,
+Karakter kuantitatif,35,J35:L35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Purbaya,33.96,23.29,24.95,3,27.4,rata_rata,
+Karakter kuantitatif,35,M35:O35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,P35:R35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,S35:U35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,V35:X35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,Y35:AA35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,AB35:AD35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,AE35:AG35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,AH35:AJ35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,AK35:AM35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,35,AN35:AP35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,35,AQ35:AS35,Panjang tangkai buah masak (mm),Panjang tangkai buah masak (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,36,D36:F36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Kerinci,7.1,6.43,6.65,3,6.73,rata_rata,
+Karakter kuantitatif,36,G36:I36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Bara,6.39,5.98,6.03,3,6.13,rata_rata,
+Karakter kuantitatif,36,J36:L36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Purbaya,6.65,7.18,7.85,3,7.23,rata_rata,
+Karakter kuantitatif,36,M36:O36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,P36:R36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,S36:U36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,V36:X36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,Y36:AA36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,AB36:AD36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,AE36:AG36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,AH36:AJ36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,AK36:AM36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,36,AN36:AP36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,36,AQ36:AS36,Diameter kelopak buah masak (mm),Diameter kelopak buah masak (mm),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,37,D37:F37,Ketebalan dinding buah,Ketebalan dinding buah,Kerinci,0.82,0.57,0.77,3,0.72,rata_rata,
+Karakter kuantitatif,37,G37:I37,Ketebalan dinding buah,Ketebalan dinding buah,Bara,0.72,0.71,0.63,3,0.69,rata_rata,
+Karakter kuantitatif,37,J37:L37,Ketebalan dinding buah,Ketebalan dinding buah,Purbaya,1.74,1.88,1.56,3,1.73,rata_rata,
+Karakter kuantitatif,37,M37:O37,Ketebalan dinding buah,Ketebalan dinding buah,Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,P37:R37,Ketebalan dinding buah,Ketebalan dinding buah,Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,S37:U37,Ketebalan dinding buah,Ketebalan dinding buah,Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,V37:X37,Ketebalan dinding buah,Ketebalan dinding buah,Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,Y37:AA37,Ketebalan dinding buah,Ketebalan dinding buah,Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,AB37:AD37,Ketebalan dinding buah,Ketebalan dinding buah,Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,AE37:AG37,Ketebalan dinding buah,Ketebalan dinding buah,Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,AH37:AJ37,Ketebalan dinding buah,Ketebalan dinding buah,Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,AK37:AM37,Ketebalan dinding buah,Ketebalan dinding buah,Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,37,AN37:AP37,Ketebalan dinding buah,Ketebalan dinding buah,CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,37,AQ37:AS37,Ketebalan dinding buah,Ketebalan dinding buah,CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,38,D38:F38,Jumlah biji per buah,Jumlah biji per buah,Kerinci,72.33,59.67,74.67,3,68.89,rata_rata,
+Karakter kuantitatif,38,G38:I38,Jumlah biji per buah,Jumlah biji per buah,Bara,56.33,54.67,53.33,3,54.78,rata_rata,
+Karakter kuantitatif,38,J38:L38,Jumlah biji per buah,Jumlah biji per buah,Purbaya,37.0,47.67,19.67,3,34.78,rata_rata,
+Karakter kuantitatif,38,M38:O38,Jumlah biji per buah,Jumlah biji per buah,Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,P38:R38,Jumlah biji per buah,Jumlah biji per buah,Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,S38:U38,Jumlah biji per buah,Jumlah biji per buah,Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,V38:X38,Jumlah biji per buah,Jumlah biji per buah,Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,Y38:AA38,Jumlah biji per buah,Jumlah biji per buah,Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,AB38:AD38,Jumlah biji per buah,Jumlah biji per buah,Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,AE38:AG38,Jumlah biji per buah,Jumlah biji per buah,Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,AH38:AJ38,Jumlah biji per buah,Jumlah biji per buah,Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,AK38:AM38,Jumlah biji per buah,Jumlah biji per buah,Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,38,AN38:AP38,Jumlah biji per buah,Jumlah biji per buah,CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,38,AQ38:AS38,Jumlah biji per buah,Jumlah biji per buah,CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,39,D39:F39,Berat per buah (g),Berat per buah (g),Kerinci,1.52,1.15,1.45,3,1.37,rata_rata,
+Karakter kuantitatif,39,G39:I39,Berat per buah (g),Berat per buah (g),Bara,0.99,0.82,0.91,3,0.91,rata_rata,
+Karakter kuantitatif,39,J39:L39,Berat per buah (g),Berat per buah (g),Purbaya,1.91,2.34,1.19,3,1.81,rata_rata,
+Karakter kuantitatif,39,M39:O39,Berat per buah (g),Berat per buah (g),Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,P39:R39,Berat per buah (g),Berat per buah (g),Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,S39:U39,Berat per buah (g),Berat per buah (g),Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,V39:X39,Berat per buah (g),Berat per buah (g),Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,Y39:AA39,Berat per buah (g),Berat per buah (g),Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,AB39:AD39,Berat per buah (g),Berat per buah (g),Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,AE39:AG39,Berat per buah (g),Berat per buah (g),Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,AH39:AJ39,Berat per buah (g),Berat per buah (g),Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,AK39:AM39,Berat per buah (g),Berat per buah (g),Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,39,AN39:AP39,Berat per buah (g),Berat per buah (g),CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,39,AQ39:AS39,Berat per buah (g),Berat per buah (g),CKR -2,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,40,D40:F40,Jumlah buah per tanaman,Jumlah buah per tanaman,Kerinci,16.0,18.0,14.0,3,16,rata_rata,
+Karakter kuantitatif,40,G40:I40,Jumlah buah per tanaman,Jumlah buah per tanaman,Bara,14.0,26.0,21.0,3,20.33,rata_rata,
+Karakter kuantitatif,40,J40:L40,Jumlah buah per tanaman,Jumlah buah per tanaman,Purbaya,3.0,6.0,5.0,3,4.67,rata_rata,
+Karakter kuantitatif,40,M40:O40,Jumlah buah per tanaman,Jumlah buah per tanaman,Genie,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,P40:R40,Jumlah buah per tanaman,Jumlah buah per tanaman,Balebat,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,S40:U40,Jumlah buah per tanaman,Jumlah buah per tanaman,Baja,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,V40:X40,Jumlah buah per tanaman,Jumlah buah per tanaman,Red kriss,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,Y40:AA40,Jumlah buah per tanaman,Jumlah buah per tanaman,Tangguh 77,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,AB40:AD40,Jumlah buah per tanaman,Jumlah buah per tanaman,Pilar,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,AE40:AG40,Jumlah buah per tanaman,Jumlah buah per tanaman,Big red,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,AH40:AJ40,Jumlah buah per tanaman,Jumlah buah per tanaman,Big top,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,AK40:AM40,Jumlah buah per tanaman,Jumlah buah per tanaman,Thunder long,,,,0,,kosong_di_sumber,
+Karakter kuantitatif,40,AN40:AP40,Jumlah buah per tanaman,Jumlah buah per tanaman,CKR -1,,,,0,,dikeluarkan_D19,
+Karakter kuantitatif,40,AQ40:AS40,Jumlah buah per tanaman,Jumlah buah per tanaman,CKR -2,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,4,C4:E4,Warna hipokotil,Warna hipokotil,Kerinci,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,F4:H4,Warna hipokotil,Warna hipokotil,Bara,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,I4:K4,Warna hipokotil,Warna hipokotil,Purbaya,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,L4:N4,Warna hipokotil,Warna hipokotil,Genie,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,O4:Q4,Warna hipokotil,Warna hipokotil,CF -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,R4:T4,Warna hipokotil,Warna hipokotil,TMG,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,U4:W4,Warna hipokotil,Warna hipokotil,WNS,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,X4:Z4,Warna hipokotil,Warna hipokotil,Big red,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AA4:AC4,Warna hipokotil,Warna hipokotil,Red kriss,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AD4:AF4,Warna hipokotil,Warna hipokotil,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AG4:AI4,Warna hipokotil,Warna hipokotil,Pilar,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AJ4:AL4,Warna hipokotil,Warna hipokotil,Balebat,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AM4:AO4,Warna hipokotil,Warna hipokotil,Tangguh 77,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AP4:AR4,Warna hipokotil,Warna hipokotil,Big top,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AS4:AU4,Warna hipokotil,Warna hipokotil,Thunder long,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AV4:AX4,Warna hipokotil,Warna hipokotil,Baja,2.0,2.0,2.0,3,Ungu (Purple),kode_ke_teks,kode 2 -> 'Ungu (Purple)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,AY4:BA4,Warna hipokotil,Warna hipokotil,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,4,BB4:BD4,Warna hipokotil,Warna hipokotil,Andalas,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 1: Warna hipokotil (Warna batang bawah bibit sebelum daun sejat)
+Karakter Kualitatif,5,C5:E5,Bulu halus hipokotil,Bulu halus hipokotil,Kerinci,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,F5:H5,Bulu halus hipokotil,Bulu halus hipokotil,Bara,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,I5:K5,Bulu halus hipokotil,Bulu halus hipokotil,Purbaya,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,L5:N5,Bulu halus hipokotil,Bulu halus hipokotil,Genie,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,O5:Q5,Bulu halus hipokotil,Bulu halus hipokotil,CF -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,R5:T5,Bulu halus hipokotil,Bulu halus hipokotil,TMG,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,U5:W5,Bulu halus hipokotil,Bulu halus hipokotil,WNS,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,X5:Z5,Bulu halus hipokotil,Bulu halus hipokotil,Big red,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AA5:AC5,Bulu halus hipokotil,Bulu halus hipokotil,Red kriss,0.0,0.0,0.0,3,Tidak ada (Glabrous),kode_ke_teks,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AD5:AF5,Bulu halus hipokotil,Bulu halus hipokotil,CKR -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AG5:AI5,Bulu halus hipokotil,Bulu halus hipokotil,Pilar,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AJ5:AL5,Bulu halus hipokotil,Bulu halus hipokotil,Balebat,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AM5:AO5,Bulu halus hipokotil,Bulu halus hipokotil,Tangguh 77,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AP5:AR5,Bulu halus hipokotil,Bulu halus hipokotil,Big top,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AS5:AU5,Bulu halus hipokotil,Bulu halus hipokotil,Thunder long,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AV5:AX5,Bulu halus hipokotil,Bulu halus hipokotil,Baja,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,AY5:BA5,Bulu halus hipokotil,Bulu halus hipokotil,CKR -2,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,5,BB5:BD5,Bulu halus hipokotil,Bulu halus hipokotil,Andalas,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 2: Bulu halus hipokotil (Kerapatan bulu halus pada batang bibit)
+Karakter Kualitatif,6,C6:E6,Warna daun kotiledon,Warna daun kotiledon,Kerinci,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,F6:H6,Warna daun kotiledon,Warna daun kotiledon,Bara,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,I6:K6,Warna daun kotiledon,Warna daun kotiledon,Purbaya,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,L6:N6,Warna daun kotiledon,Warna daun kotiledon,Genie,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,O6:Q6,Warna daun kotiledon,Warna daun kotiledon,CF -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,R6:T6,Warna daun kotiledon,Warna daun kotiledon,TMG,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,U6:W6,Warna daun kotiledon,Warna daun kotiledon,WNS,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,X6:Z6,Warna daun kotiledon,Warna daun kotiledon,Big red,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AA6:AC6,Warna daun kotiledon,Warna daun kotiledon,Red kriss,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AD6:AF6,Warna daun kotiledon,Warna daun kotiledon,CKR -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AG6:AI6,Warna daun kotiledon,Warna daun kotiledon,Pilar,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AJ6:AL6,Warna daun kotiledon,Warna daun kotiledon,Balebat,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AM6:AO6,Warna daun kotiledon,Warna daun kotiledon,Tangguh 77,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AP6:AR6,Warna daun kotiledon,Warna daun kotiledon,Big top,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AS6:AU6,Warna daun kotiledon,Warna daun kotiledon,Thunder long,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AV6:AX6,Warna daun kotiledon,Warna daun kotiledon,Baja,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,AY6:BA6,Warna daun kotiledon,Warna daun kotiledon,CKR -2,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,6,BB6:BD6,Warna daun kotiledon,Warna daun kotiledon,Andalas,2.0,2.0,2.0,3,Hijau,kode_ke_teks,kode 2 -> 'Hijau' (sheet kode no. 3: Warna daun kotiledon (Warna dari dua helai daun pertama hasi)
+Karakter Kualitatif,7,C7:E7,Bentuk daun kotiledon,Bentuk daun kotiledon,Kerinci,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,F7:H7,Bentuk daun kotiledon,Bentuk daun kotiledon,Bara,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,I7:K7,Bentuk daun kotiledon,Bentuk daun kotiledon,Purbaya,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,L7:N7,Bentuk daun kotiledon,Bentuk daun kotiledon,Genie,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,O7:Q7,Bentuk daun kotiledon,Bentuk daun kotiledon,CF -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,R7:T7,Bentuk daun kotiledon,Bentuk daun kotiledon,TMG,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,U7:W7,Bentuk daun kotiledon,Bentuk daun kotiledon,WNS,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,X7:Z7,Bentuk daun kotiledon,Bentuk daun kotiledon,Big red,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AA7:AC7,Bentuk daun kotiledon,Bentuk daun kotiledon,Red kriss,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AD7:AF7,Bentuk daun kotiledon,Bentuk daun kotiledon,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AG7:AI7,Bentuk daun kotiledon,Bentuk daun kotiledon,Pilar,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AJ7:AL7,Bentuk daun kotiledon,Bentuk daun kotiledon,Balebat,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AM7:AO7,Bentuk daun kotiledon,Bentuk daun kotiledon,Tangguh 77,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AP7:AR7,Bentuk daun kotiledon,Bentuk daun kotiledon,Big top,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AS7:AU7,Bentuk daun kotiledon,Bentuk daun kotiledon,Thunder long,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AV7:AX7,Bentuk daun kotiledon,Bentuk daun kotiledon,Baja,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,AY7:BA7,Bentuk daun kotiledon,Bentuk daun kotiledon,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,7,BB7:BD7,Bentuk daun kotiledon,Bentuk daun kotiledon,Andalas,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 4: Bentuk daun kotiledon (Bentuk geometri daun pertama bibit))
+Karakter Kualitatif,8,C8:E8,Warna batang muda,Warna batang muda,Kerinci,2.0,2.0,2.0,3,Hijau dengan Garis Ungu (Green with purple stripes),kode_ke_teks,kode 2 -> 'Hijau dengan Garis Ungu (Green with purple stripes)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,F8:H8,Warna batang muda,Warna batang muda,Bara,2.0,2.0,2.0,3,Hijau dengan Garis Ungu (Green with purple stripes),kode_ke_teks,kode 2 -> 'Hijau dengan Garis Ungu (Green with purple stripes)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,I8:K8,Warna batang muda,Warna batang muda,Purbaya,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,L8:N8,Warna batang muda,Warna batang muda,Genie,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,O8:Q8,Warna batang muda,Warna batang muda,CF -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,R8:T8,Warna batang muda,Warna batang muda,TMG,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,U8:W8,Warna batang muda,Warna batang muda,WNS,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,X8:Z8,Warna batang muda,Warna batang muda,Big red,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AA8:AC8,Warna batang muda,Warna batang muda,Red kriss,2.0,2.0,2.0,3,Hijau dengan Garis Ungu (Green with purple stripes),kode_ke_teks,kode 2 -> 'Hijau dengan Garis Ungu (Green with purple stripes)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AD8:AF8,Warna batang muda,Warna batang muda,CKR -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau dengan Garis Ungu (Green with purple stripes)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AG8:AI8,Warna batang muda,Warna batang muda,Pilar,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AJ8:AL8,Warna batang muda,Warna batang muda,Balebat,2.0,2.0,2.0,3,Hijau dengan Garis Ungu (Green with purple stripes),kode_ke_teks,kode 2 -> 'Hijau dengan Garis Ungu (Green with purple stripes)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AM8:AO8,Warna batang muda,Warna batang muda,Tangguh 77,2.0,2.0,2.0,3,Hijau dengan Garis Ungu (Green with purple stripes),kode_ke_teks,kode 2 -> 'Hijau dengan Garis Ungu (Green with purple stripes)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AP8:AR8,Warna batang muda,Warna batang muda,Big top,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AS8:AU8,Warna batang muda,Warna batang muda,Thunder long,2.0,2.0,2.0,3,Hijau dengan Garis Ungu (Green with purple stripes),kode_ke_teks,kode 2 -> 'Hijau dengan Garis Ungu (Green with purple stripes)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AV8:AX8,Warna batang muda,Warna batang muda,Baja,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,AY8:BA8,Warna batang muda,Warna batang muda,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,8,BB8:BD8,Warna batang muda,Warna batang muda,Andalas,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 5: Warna batang muda)
+Karakter Kualitatif,9,C9:E9,Bulu halus batang,Bulu halus batang,Kerinci,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,F9:H9,Bulu halus batang,Bulu halus batang,Bara,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,I9:K9,Bulu halus batang,Bulu halus batang,Purbaya,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,L9:N9,Bulu halus batang,Bulu halus batang,Genie,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,O9:Q9,Bulu halus batang,Bulu halus batang,CF -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,R9:T9,Bulu halus batang,Bulu halus batang,TMG,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,U9:W9,Bulu halus batang,Bulu halus batang,WNS,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,X9:Z9,Bulu halus batang,Bulu halus batang,Big red,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AA9:AC9,Bulu halus batang,Bulu halus batang,Red kriss,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AD9:AF9,Bulu halus batang,Bulu halus batang,CKR -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AG9:AI9,Bulu halus batang,Bulu halus batang,Pilar,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AJ9:AL9,Bulu halus batang,Bulu halus batang,Balebat,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AM9:AO9,Bulu halus batang,Bulu halus batang,Tangguh 77,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AP9:AR9,Bulu halus batang,Bulu halus batang,Big top,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AS9:AU9,Bulu halus batang,Bulu halus batang,Thunder long,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AV9:AX9,Bulu halus batang,Bulu halus batang,Baja,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,AY9:BA9,Bulu halus batang,Bulu halus batang,CKR -2,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,9,BB9:BD9,Bulu halus batang,Bulu halus batang,Andalas,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 6: Bulu halus batang (Kerapatan bulu halus pada internodus bata)
+Karakter Kualitatif,10,C10:E10,Bentuk batang,Bentuk batang,Kerinci,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,F10:H10,Bentuk batang,Bentuk batang,Bara,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,I10:K10,Bentuk batang,Bentuk batang,Purbaya,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,L10:N10,Bentuk batang,Bentuk batang,Genie,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,O10:Q10,Bentuk batang,Bentuk batang,CF -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,R10:T10,Bentuk batang,Bentuk batang,TMG,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,U10:W10,Bentuk batang,Bentuk batang,WNS,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,X10:Z10,Bentuk batang,Bentuk batang,Big red,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AA10:AC10,Bentuk batang,Bentuk batang,Red kriss,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AD10:AF10,Bentuk batang,Bentuk batang,CKR -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AG10:AI10,Bentuk batang,Bentuk batang,Pilar,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AJ10:AL10,Bentuk batang,Bentuk batang,Balebat,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AM10:AO10,Bentuk batang,Bentuk batang,Tangguh 77,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AP10:AR10,Bentuk batang,Bentuk batang,Big top,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AS10:AU10,Bentuk batang,Bentuk batang,Thunder long,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AV10:AX10,Bentuk batang,Bentuk batang,Baja,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,AY10:BA10,Bentuk batang,Bentuk batang,CKR -2,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,10,BB10:BD10,Bentuk batang,Bentuk batang,Andalas,2.0,2.0,2.0,3,Bersegi (Angled),kode_ke_teks,kode 2 -> 'Bersegi (Angled)' (sheet kode no. 7: Bentuk batang (Penampang potong melintang bentuk fisik batan)
+Karakter Kualitatif,11,C11:E11,Warna batang utama,Warna batang utama,Kerinci,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,F11:H11,Warna batang utama,Warna batang utama,Bara,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,I11:K11,Warna batang utama,Warna batang utama,Purbaya,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,L11:N11,Warna batang utama,Warna batang utama,Genie,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,O11:Q11,Warna batang utama,Warna batang utama,CF -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,R11:T11,Warna batang utama,Warna batang utama,TMG,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,U11:W11,Warna batang utama,Warna batang utama,WNS,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,X11:Z11,Warna batang utama,Warna batang utama,Big red,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AA11:AC11,Warna batang utama,Warna batang utama,Red kriss,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AD11:AF11,Warna batang utama,Warna batang utama,CKR -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AG11:AI11,Warna batang utama,Warna batang utama,Pilar,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AJ11:AL11,Warna batang utama,Warna batang utama,Balebat,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AM11:AO11,Warna batang utama,Warna batang utama,Tangguh 77,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AP11:AR11,Warna batang utama,Warna batang utama,Big top,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AS11:AU11,Warna batang utama,Warna batang utama,Thunder long,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AV11:AX11,Warna batang utama,Warna batang utama,Baja,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,AY11:BA11,Warna batang utama,Warna batang utama,CKR -2,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,11,BB11:BD11,Warna batang utama,Warna batang utama,Andalas,2.0,2.0,2.0,3,Berkayu abu-abu (Gray/Woody),kode_ke_teks,kode 2 -> 'Berkayu abu-abu (Gray/Woody)' (sheet kode no. 8: Warna batang utama (Warna kulit kayu luar batang bawah dekat)
+Karakter Kualitatif,12,C12:E12,Warna buku batang,Warna buku batang,Kerinci,3.0,3.0,3.0,3,Ungu tua (Dark purple,kode_ke_teks,kode 3 -> 'Ungu tua (Dark purple' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,F12:H12,Warna buku batang,Warna buku batang,Bara,3.0,3.0,3.0,3,Ungu tua (Dark purple,kode_ke_teks,kode 3 -> 'Ungu tua (Dark purple' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,I12:K12,Warna buku batang,Warna buku batang,Purbaya,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,L12:N12,Warna buku batang,Warna buku batang,Genie,2.0,2.0,2.0,3,Ungu muda (Purple),kode_ke_teks,kode 2 -> 'Ungu muda (Purple)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,O12:Q12,Warna buku batang,Warna buku batang,CF -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Ungu muda (Purple)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,R12:T12,Warna buku batang,Warna buku batang,TMG,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,U12:W12,Warna buku batang,Warna buku batang,WNS,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,X12:Z12,Warna buku batang,Warna buku batang,Big red,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AA12:AC12,Warna buku batang,Warna buku batang,Red kriss,2.0,2.0,2.0,3,Ungu muda (Purple),kode_ke_teks,kode 2 -> 'Ungu muda (Purple)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AD12:AF12,Warna buku batang,Warna buku batang,CKR -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Ungu tua (Dark purple' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AG12:AI12,Warna buku batang,Warna buku batang,Pilar,2.0,2.0,2.0,3,Ungu muda (Purple),kode_ke_teks,kode 2 -> 'Ungu muda (Purple)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AJ12:AL12,Warna buku batang,Warna buku batang,Balebat,3.0,3.0,3.0,3,Ungu tua (Dark purple,kode_ke_teks,kode 3 -> 'Ungu tua (Dark purple' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AM12:AO12,Warna buku batang,Warna buku batang,Tangguh 77,3.0,3.0,3.0,3,Ungu tua (Dark purple,kode_ke_teks,kode 3 -> 'Ungu tua (Dark purple' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AP12:AR12,Warna buku batang,Warna buku batang,Big top,2.0,2.0,2.0,3,Ungu muda (Purple),kode_ke_teks,kode 2 -> 'Ungu muda (Purple)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AS12:AU12,Warna buku batang,Warna buku batang,Thunder long,3.0,3.0,3.0,3,Ungu tua (Dark purple,kode_ke_teks,kode 3 -> 'Ungu tua (Dark purple' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AV12:AX12,Warna buku batang,Warna buku batang,Baja,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,AY12:BA12,Warna buku batang,Warna buku batang,CKR -2,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Ungu tua (Dark purple' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,12,BB12:BD12,Warna buku batang,Warna buku batang,Andalas,2.0,2.0,2.0,3,Ungu muda (Purple),kode_ke_teks,kode 2 -> 'Ungu muda (Purple)' (sheet kode no. 9: Warna buku batang (Warna spesifik pada bagian nodus/tempat c)
+Karakter Kualitatif,13,C13:E13,Perawakan tanaman,Perawakan tanaman,Kerinci,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,F13:H13,Perawakan tanaman,Perawakan tanaman,Bara,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,I13:K13,Perawakan tanaman,Perawakan tanaman,Purbaya,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,L13:N13,Perawakan tanaman,Perawakan tanaman,Genie,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,O13:Q13,Perawakan tanaman,Perawakan tanaman,CF -1,7.0,7.0,7.0,3,,dikeluarkan_D19,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,R13:T13,Perawakan tanaman,Perawakan tanaman,TMG,7.0,7.0,7.0,3,,dikeluarkan_D19,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,U13:W13,Perawakan tanaman,Perawakan tanaman,WNS,7.0,7.0,7.0,3,,dikeluarkan_D19,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,X13:Z13,Perawakan tanaman,Perawakan tanaman,Big red,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AA13:AC13,Perawakan tanaman,Perawakan tanaman,Red kriss,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AD13:AF13,Perawakan tanaman,Perawakan tanaman,CKR -1,7.0,7.0,7.0,3,,dikeluarkan_D19,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AG13:AI13,Perawakan tanaman,Perawakan tanaman,Pilar,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AJ13:AL13,Perawakan tanaman,Perawakan tanaman,Balebat,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AM13:AO13,Perawakan tanaman,Perawakan tanaman,Tangguh 77,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AP13:AR13,Perawakan tanaman,Perawakan tanaman,Big top,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AS13:AU13,Perawakan tanaman,Perawakan tanaman,Thunder long,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AV13:AX13,Perawakan tanaman,Perawakan tanaman,Baja,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,AY13:BA13,Perawakan tanaman,Perawakan tanaman,CKR -2,7.0,7.0,7.0,3,,dikeluarkan_D19,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,13,BB13:BD13,Perawakan tanaman,Perawakan tanaman,Andalas,7.0,7.0,7.0,3,Erect ( tegak),kode_ke_teks,kode 7 -> 'Erect ( tegak)' (sheet kode no. 10: Perawakan tanaman( Bentuk pertumbuhan tajuk tanaman secara k)
+Karakter Kualitatif,14,C14:E14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Kerinci,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,F14:H14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Bara,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,I14:K14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Purbaya,0.0,0.0,0.0,3,Tidak ada (Absence),kode_ke_teks,kode 0 -> 'Tidak ada (Absence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,L14:N14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Genie,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,O14:Q14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,CF -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,R14:T14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,TMG,0.0,0.0,0.0,3,,dikeluarkan_D19,kode 0 -> 'Tidak ada (Absence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,U14:W14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,WNS,0.0,0.0,0.0,3,,dikeluarkan_D19,kode 0 -> 'Tidak ada (Absence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,X14:Z14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Big red,0.0,0.0,0.0,3,Tidak ada (Absence),kode_ke_teks,kode 0 -> 'Tidak ada (Absence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AA14:AC14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Red kriss,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AD14:AF14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AG14:AI14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Pilar,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AJ14:AL14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Balebat,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AM14:AO14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Tangguh 77,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AP14:AR14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Big top,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AS14:AU14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Thunder long,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AV14:AX14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Baja,0.0,0.0,0.0,3,Tidak ada (Absence),kode_ke_teks,kode 0 -> 'Tidak ada (Absence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,AY14:BA14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,14,BB14:BD14,Antosianin Buku Batang Dewasa,Antosianin Buku Batang Dewasa,Andalas,1.0,1.0,1.0,3,Ada (Presence),kode_ke_teks,kode 1 -> 'Ada (Presence)' (sheet kode no. 11: Antosianin Buku Batang Dewasa (Ada/absennya warna ungu pada )
+Karakter Kualitatif,15,C15:E15,Bulu halus daun,Bulu halus daun,Kerinci,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,F15:H15,Bulu halus daun,Bulu halus daun,Bara,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,I15:K15,Bulu halus daun,Bulu halus daun,Purbaya,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,L15:N15,Bulu halus daun,Bulu halus daun,Genie,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,O15:Q15,Bulu halus daun,Bulu halus daun,CF -1,5.0,5.0,5.0,3,,dikeluarkan_D19,kode 5 -> 'Sedang (Intermediate)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,R15:T15,Bulu halus daun,Bulu halus daun,TMG,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,U15:W15,Bulu halus daun,Bulu halus daun,WNS,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,X15:Z15,Bulu halus daun,Bulu halus daun,Big red,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AA15:AC15,Bulu halus daun,Bulu halus daun,Red kriss,0.0,0.0,0.0,3,Tidak ada (Glabrous),kode_ke_teks,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AD15:AF15,Bulu halus daun,Bulu halus daun,CKR -1,0.0,0.0,0.0,3,,dikeluarkan_D19,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AG15:AI15,Bulu halus daun,Bulu halus daun,Pilar,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AJ15:AL15,Bulu halus daun,Bulu halus daun,Balebat,0.0,0.0,0.0,3,Tidak ada (Glabrous),kode_ke_teks,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AM15:AO15,Bulu halus daun,Bulu halus daun,Tangguh 77,0.0,0.0,0.0,3,Tidak ada (Glabrous),kode_ke_teks,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AP15:AR15,Bulu halus daun,Bulu halus daun,Big top,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AS15:AU15,Bulu halus daun,Bulu halus daun,Thunder long,3.0,3.0,3.0,3,Jarang (Sparse),kode_ke_teks,kode 3 -> 'Jarang (Sparse)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AV15:AX15,Bulu halus daun,Bulu halus daun,Baja,0.0,0.0,0.0,3,Tidak ada (Glabrous),kode_ke_teks,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,AY15:BA15,Bulu halus daun,Bulu halus daun,CKR -2,0.0,0.0,0.0,3,,dikeluarkan_D19,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,15,BB15:BD15,Bulu halus daun,Bulu halus daun,Andalas,0.0,0.0,0.0,3,Tidak ada (Glabrous),kode_ke_teks,kode 0 -> 'Tidak ada (Glabrous)' (sheet kode no. 12: Bulu halus daun (Kerapatan bulu di bagian bawah daun dekat t)
+Karakter Kualitatif,16,C16:E16,Warna daun,Warna daun,Kerinci,2.0,2.0,2.0,3,Hijau (Green),kode_ke_teks,kode 2 -> 'Hijau (Green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,F16:H16,Warna daun,Warna daun,Bara,2.0,2.0,2.0,3,Hijau (Green),kode_ke_teks,kode 2 -> 'Hijau (Green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,I16:K16,Warna daun,Warna daun,Purbaya,2.0,2.0,2.0,3,Hijau (Green),kode_ke_teks,kode 2 -> 'Hijau (Green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,L16:N16,Warna daun,Warna daun,Genie,1.0,1.0,1.0,3,Hijau muda (Light green),kode_ke_teks,kode 1 -> 'Hijau muda (Light green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,O16:Q16,Warna daun,Warna daun,CF -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau (Green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,R16:T16,Warna daun,Warna daun,TMG,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau (Green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,U16:W16,Warna daun,Warna daun,WNS,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Hijau (Green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,X16:Z16,Warna daun,Warna daun,Big red,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AA16:AC16,Warna daun,Warna daun,Red kriss,2.0,2.0,2.0,3,Hijau (Green),kode_ke_teks,kode 2 -> 'Hijau (Green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AD16:AF16,Warna daun,Warna daun,CKR -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AG16:AI16,Warna daun,Warna daun,Pilar,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AJ16:AL16,Warna daun,Warna daun,Balebat,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AM16:AO16,Warna daun,Warna daun,Tangguh 77,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AP16:AR16,Warna daun,Warna daun,Big top,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AS16:AU16,Warna daun,Warna daun,Thunder long,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AV16:AX16,Warna daun,Warna daun,Baja,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,AY16:BA16,Warna daun,Warna daun,CKR -2,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,16,BB16:BD16,Warna daun,Warna daun,Andalas,3.0,3.0,3.0,3,Hijau tua (Dark green),kode_ke_teks,kode 3 -> 'Hijau tua (Dark green)' (sheet kode no. 13: Warna daun (Tingkat kepekatan warna permukaan atas daun dewa)
+Karakter Kualitatif,17,C17:E17,Bentuk ujung daun,Bentuk ujung daun,Kerinci,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,F17:H17,Bentuk ujung daun,Bentuk ujung daun,Bara,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,I17:K17,Bentuk ujung daun,Bentuk ujung daun,Purbaya,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,L17:N17,Bentuk ujung daun,Bentuk ujung daun,Genie,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,O17:Q17,Bentuk ujung daun,Bentuk ujung daun,CF -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,R17:T17,Bentuk ujung daun,Bentuk ujung daun,TMG,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,U17:W17,Bentuk ujung daun,Bentuk ujung daun,WNS,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,X17:Z17,Bentuk ujung daun,Bentuk ujung daun,Big red,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AA17:AC17,Bentuk ujung daun,Bentuk ujung daun,Red kriss,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AD17:AF17,Bentuk ujung daun,Bentuk ujung daun,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AG17:AI17,Bentuk ujung daun,Bentuk ujung daun,Pilar,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AJ17:AL17,Bentuk ujung daun,Bentuk ujung daun,Balebat,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AM17:AO17,Bentuk ujung daun,Bentuk ujung daun,Tangguh 77,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AP17:AR17,Bentuk ujung daun,Bentuk ujung daun,Big top,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AS17:AU17,Bentuk ujung daun,Bentuk ujung daun,Thunder long,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AV17:AX17,Bentuk ujung daun,Bentuk ujung daun,Baja,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,AY17:BA17,Bentuk ujung daun,Bentuk ujung daun,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,17,BB17:BD17,Bentuk ujung daun,Bentuk ujung daun,Andalas,1.0,1.0,1.0,3,Runcing (Acuminate/Acute),kode_ke_teks,kode 1 -> 'Runcing (Acuminate/Acute)' (sheet kode no. 14: Bentuk ujung daun (Morfologi ujung paling depan dari helaian)
+Karakter Kualitatif,18,C18:E18,Bentuk pangkal daun,Bentuk pangkal daun,Kerinci,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,F18:H18,Bentuk pangkal daun,Bentuk pangkal daun,Bara,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,I18:K18,Bentuk pangkal daun,Bentuk pangkal daun,Purbaya,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,L18:N18,Bentuk pangkal daun,Bentuk pangkal daun,Genie,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,O18:Q18,Bentuk pangkal daun,Bentuk pangkal daun,CF -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,R18:T18,Bentuk pangkal daun,Bentuk pangkal daun,TMG,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,U18:W18,Bentuk pangkal daun,Bentuk pangkal daun,WNS,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,X18:Z18,Bentuk pangkal daun,Bentuk pangkal daun,Big red,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AA18:AC18,Bentuk pangkal daun,Bentuk pangkal daun,Red kriss,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AD18:AF18,Bentuk pangkal daun,Bentuk pangkal daun,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AG18:AI18,Bentuk pangkal daun,Bentuk pangkal daun,Pilar,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AJ18:AL18,Bentuk pangkal daun,Bentuk pangkal daun,Balebat,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AM18:AO18,Bentuk pangkal daun,Bentuk pangkal daun,Tangguh 77,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AP18:AR18,Bentuk pangkal daun,Bentuk pangkal daun,Big top,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AS18:AU18,Bentuk pangkal daun,Bentuk pangkal daun,Thunder long,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AV18:AX18,Bentuk pangkal daun,Bentuk pangkal daun,Baja,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,AY18:BA18,Bentuk pangkal daun,Bentuk pangkal daun,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,18,BB18:BD18,Bentuk pangkal daun,Bentuk pangkal daun,Andalas,1.0,1.0,1.0,3,Runcing / Menajam (Attenuate / Acute),kode_ke_teks,kode 1 -> 'Runcing / Menajam (Attenuate / Acute)' (sheet kode no. 15: Bentuk pangkal daun (Bentuk pertemuan bagian bawah helaian d)
+Karakter Kualitatif,19,C19:E19,Bentuk daun,Bentuk daun,Kerinci,2.0,2.0,2.0,3,Oval / Oval Telur (Ovate),kode_ke_teks,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,F19:H19,Bentuk daun,Bentuk daun,Bara,2.0,2.0,2.0,3,Oval / Oval Telur (Ovate),kode_ke_teks,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,I19:K19,Bentuk daun,Bentuk daun,Purbaya,2.0,2.0,2.0,3,Oval / Oval Telur (Ovate),kode_ke_teks,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,L19:N19,Bentuk daun,Bentuk daun,Genie,2.0,2.0,2.0,3,Oval / Oval Telur (Ovate),kode_ke_teks,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,O19:Q19,Bentuk daun,Bentuk daun,CF -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,R19:T19,Bentuk daun,Bentuk daun,TMG,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,U19:W19,Bentuk daun,Bentuk daun,WNS,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,X19:Z19,Bentuk daun,Bentuk daun,Big red,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AA19:AC19,Bentuk daun,Bentuk daun,Red kriss,2.0,2.0,2.0,3,Oval / Oval Telur (Ovate),kode_ke_teks,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AD19:AF19,Bentuk daun,Bentuk daun,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AG19:AI19,Bentuk daun,Bentuk daun,Pilar,2.0,2.0,2.0,3,Oval / Oval Telur (Ovate),kode_ke_teks,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AJ19:AL19,Bentuk daun,Bentuk daun,Balebat,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AM19:AO19,Bentuk daun,Bentuk daun,Tangguh 77,2.0,2.0,2.0,3,Oval / Oval Telur (Ovate),kode_ke_teks,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AP19:AR19,Bentuk daun,Bentuk daun,Big top,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AS19:AU19,Bentuk daun,Bentuk daun,Thunder long,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AV19:AX19,Bentuk daun,Bentuk daun,Baja,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,AY19:BA19,Bentuk daun,Bentuk daun,CKR -2,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Oval / Oval Telur (Ovate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,19,BB19:BD19,Bentuk daun,Bentuk daun,Andalas,1.0,1.0,1.0,3,Lanset (Lanceolate),kode_ke_teks,kode 1 -> 'Lanset (Lanceolate)' (sheet kode no. 16: Bentuk daun (Pola geometri helaian daun secara keseluruhan))
+Karakter Kualitatif,20,C20:E20,Tepi daun,Tepi daun,Kerinci,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,F20:H20,Tepi daun,Tepi daun,Bara,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,I20:K20,Tepi daun,Tepi daun,Purbaya,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,L20:N20,Tepi daun,Tepi daun,Genie,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,O20:Q20,Tepi daun,Tepi daun,CF -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Berbulu halus (Ciliata)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,R20:T20,Tepi daun,Tepi daun,TMG,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Berbulu halus (Ciliata)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,U20:W20,Tepi daun,Tepi daun,WNS,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Bergelombang (Undulate)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,X20:Z20,Tepi daun,Tepi daun,Big red,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AA20:AC20,Tepi daun,Tepi daun,Red kriss,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AD20:AF20,Tepi daun,Tepi daun,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AG20:AI20,Tepi daun,Tepi daun,Pilar,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AJ20:AL20,Tepi daun,Tepi daun,Balebat,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AM20:AO20,Tepi daun,Tepi daun,Tangguh 77,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AP20:AR20,Tepi daun,Tepi daun,Big top,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AS20:AU20,Tepi daun,Tepi daun,Thunder long,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AV20:AX20,Tepi daun,Tepi daun,Baja,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,AY20:BA20,Tepi daun,Tepi daun,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,20,BB20:BD20,Tepi daun,Tepi daun,Andalas,1.0,1.0,1.0,3,Rata (Entire),kode_ke_teks,kode 1 -> 'Rata (Entire)' (sheet kode no. 17: Tepi daun (Penilaian kerataan struktur di sepanjang pinggira)
+Karakter Kualitatif,21,C21:E21,Kedudukan daun,Kedudukan daun,Kerinci,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,F21:H21,Kedudukan daun,Kedudukan daun,Bara,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,I21:K21,Kedudukan daun,Kedudukan daun,Purbaya,7.0,7.0,7.0,3,Tegak (Erect),kode_ke_teks,kode 7 -> 'Tegak (Erect)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,L21:N21,Kedudukan daun,Kedudukan daun,Genie,7.0,7.0,7.0,3,Tegak (Erect),kode_ke_teks,kode 7 -> 'Tegak (Erect)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,O21:Q21,Kedudukan daun,Kedudukan daun,CF -1,5.0,5.0,5.0,3,,dikeluarkan_D19,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,R21:T21,Kedudukan daun,Kedudukan daun,TMG,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,U21:W21,Kedudukan daun,Kedudukan daun,WNS,7.0,7.0,7.0,3,,dikeluarkan_D19,kode 7 -> 'Tegak (Erect)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,X21:Z21,Kedudukan daun,Kedudukan daun,Big red,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AA21:AC21,Kedudukan daun,Kedudukan daun,Red kriss,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AD21:AF21,Kedudukan daun,Kedudukan daun,CKR -1,5.0,5.0,5.0,3,,dikeluarkan_D19,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AG21:AI21,Kedudukan daun,Kedudukan daun,Pilar,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AJ21:AL21,Kedudukan daun,Kedudukan daun,Balebat,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AM21:AO21,Kedudukan daun,Kedudukan daun,Tangguh 77,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AP21:AR21,Kedudukan daun,Kedudukan daun,Big top,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AS21:AU21,Kedudukan daun,Kedudukan daun,Thunder long,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AV21:AX21,Kedudukan daun,Kedudukan daun,Baja,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,AY21:BA21,Kedudukan daun,Kedudukan daun,CKR -2,5.0,5.0,5.0,3,,dikeluarkan_D19,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,21,BB21:BD21,Kedudukan daun,Kedudukan daun,Andalas,5.0,5.0,5.0,3,Mendatar (Horizontal),kode_ke_teks,kode 5 -> 'Mendatar (Horizontal)' (sheet kode no. 18: Kedudukan daun (Arah orientasi duduk daun pada percabangan))
+Karakter Kualitatif,22,C22:E22,Posisi bunga,Posisi bunga,Kerinci,7.0,7.0,7.0,3,Tegak (Erect),kode_ke_teks,kode 7 -> 'Tegak (Erect)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,F22:H22,Posisi bunga,Posisi bunga,Bara,7.0,7.0,7.0,3,Tegak (Erect),kode_ke_teks,kode 7 -> 'Tegak (Erect)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,I22:K22,Posisi bunga,Posisi bunga,Purbaya,7.0,7.0,7.0,3,Tegak (Erect),kode_ke_teks,kode 7 -> 'Tegak (Erect)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,L22:N22,Posisi bunga,Posisi bunga,Genie,7.0,7.0,7.0,3,Tegak (Erect),kode_ke_teks,kode 7 -> 'Tegak (Erect)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,O22:Q22,Posisi bunga,Posisi bunga,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,22,R22:T22,Posisi bunga,Posisi bunga,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,22,U22:W22,Posisi bunga,Posisi bunga,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,22,X22:Z22,Posisi bunga,Posisi bunga,Big red,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AA22:AC22,Posisi bunga,Posisi bunga,Red kriss,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AD22:AF22,Posisi bunga,Posisi bunga,CKR -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AG22:AI22,Posisi bunga,Posisi bunga,Pilar,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AJ22:AL22,Posisi bunga,Posisi bunga,Balebat,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AM22:AO22,Posisi bunga,Posisi bunga,Tangguh 77,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AP22:AR22,Posisi bunga,Posisi bunga,Big top,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AS22:AU22,Posisi bunga,Posisi bunga,Thunder long,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AV22:AX22,Posisi bunga,Posisi bunga,Baja,3.0,3.0,3.0,3,Merunduk (Pendant),kode_ke_teks,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,AY22:BA22,Posisi bunga,Posisi bunga,CKR -2,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Merunduk (Pendant)' (sheet kode no. 19: Posisi bunga (Arah orientasi kuntum bunga saat mekar penuh d)
+Karakter Kualitatif,22,BB22:BD22,Posisi bunga,Posisi bunga,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,23,C23:E23,Warna mahkota bunga,Warna mahkota bunga,Kerinci,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,F23:H23,Warna mahkota bunga,Warna mahkota bunga,Bara,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,I23:K23,Warna mahkota bunga,Warna mahkota bunga,Purbaya,4.0,4.0,4.0,3,Hijau Kekuningan (Yellow-green),kode_ke_teks,kode 4 -> 'Hijau Kekuningan (Yellow-green)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,L23:N23,Warna mahkota bunga,Warna mahkota bunga,Genie,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,O23:Q23,Warna mahkota bunga,Warna mahkota bunga,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,23,R23:T23,Warna mahkota bunga,Warna mahkota bunga,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,23,U23:W23,Warna mahkota bunga,Warna mahkota bunga,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,23,X23:Z23,Warna mahkota bunga,Warna mahkota bunga,Big red,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AA23:AC23,Warna mahkota bunga,Warna mahkota bunga,Red kriss,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AD23:AF23,Warna mahkota bunga,Warna mahkota bunga,CKR -1,7.0,7.0,7.0,3,,dikeluarkan_D19,kode 7 -> 'Putih dengan Tepi Ungu (White with purple margin)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AG23:AI23,Warna mahkota bunga,Warna mahkota bunga,Pilar,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AJ23:AL23,Warna mahkota bunga,Warna mahkota bunga,Balebat,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AM23:AO23,Warna mahkota bunga,Warna mahkota bunga,Tangguh 77,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AP23:AR23,Warna mahkota bunga,Warna mahkota bunga,Big top,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AS23:AU23,Warna mahkota bunga,Warna mahkota bunga,Thunder long,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AV23:AX23,Warna mahkota bunga,Warna mahkota bunga,Baja,2.0,2.0,2.0,3,Putih Susu / Krem (Off-white / Cream),kode_ke_teks,kode 2 -> 'Putih Susu / Krem (Off-white / Cream)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,AY23:BA23,Warna mahkota bunga,Warna mahkota bunga,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Putih (White)' (sheet kode no. 20: Warna mahkota bunga (Warna dasar dominan dari petal mahkota/)
+Karakter Kualitatif,23,BB23:BD23,Warna mahkota bunga,Warna mahkota bunga,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,24,C24:E24,Warna bercak mahkota,Warna bercak mahkota,Kerinci,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,F24:H24,Warna bercak mahkota,Warna bercak mahkota,Bara,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,I24:K24,Warna bercak mahkota,Warna bercak mahkota,Purbaya,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,L24:N24,Warna bercak mahkota,Warna bercak mahkota,Genie,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,O24:Q24,Warna bercak mahkota,Warna bercak mahkota,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,24,R24:T24,Warna bercak mahkota,Warna bercak mahkota,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,24,U24:W24,Warna bercak mahkota,Warna bercak mahkota,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,24,X24:Z24,Warna bercak mahkota,Warna bercak mahkota,Big red,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AA24:AC24,Warna bercak mahkota,Warna bercak mahkota,Red kriss,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AD24:AF24,Warna bercak mahkota,Warna bercak mahkota,CKR -1,4.0,4.0,4.0,3,,dikeluarkan_D19,kode 4 -> 'Ungu (Purple)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AG24:AI24,Warna bercak mahkota,Warna bercak mahkota,Pilar,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AJ24:AL24,Warna bercak mahkota,Warna bercak mahkota,Balebat,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AM24:AO24,Warna bercak mahkota,Warna bercak mahkota,Tangguh 77,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AP24:AR24,Warna bercak mahkota,Warna bercak mahkota,Big top,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AS24:AU24,Warna bercak mahkota,Warna bercak mahkota,Thunder long,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AV24:AX24,Warna bercak mahkota,Warna bercak mahkota,Baja,0.0,0.0,0.0,3,Tidak Ada (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,AY24:BA24,Warna bercak mahkota,Warna bercak mahkota,CKR -2,0.0,0.0,0.0,3,,dikeluarkan_D19,kode 0 -> 'Tidak Ada (Absent)' (sheet kode no. 21: Warna bercak mahkota (Ada/tidaknya warna sekunder di dasar c)
+Karakter Kualitatif,24,BB24:BD24,Warna bercak mahkota,Warna bercak mahkota,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,25,C25:E25,Bentuk mahkota bunga,Bentuk mahkota bunga,Kerinci,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,F25:H25,Bentuk mahkota bunga,Bentuk mahkota bunga,Bara,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,I25:K25,Bentuk mahkota bunga,Bentuk mahkota bunga,Purbaya,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,L25:N25,Bentuk mahkota bunga,Bentuk mahkota bunga,Genie,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,O25:Q25,Bentuk mahkota bunga,Bentuk mahkota bunga,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,25,R25:T25,Bentuk mahkota bunga,Bentuk mahkota bunga,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,25,U25:W25,Bentuk mahkota bunga,Bentuk mahkota bunga,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,25,X25:Z25,Bentuk mahkota bunga,Bentuk mahkota bunga,Big red,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AA25:AC25,Bentuk mahkota bunga,Bentuk mahkota bunga,Red kriss,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AD25:AF25,Bentuk mahkota bunga,Bentuk mahkota bunga,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AG25:AI25,Bentuk mahkota bunga,Bentuk mahkota bunga,Pilar,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AJ25:AL25,Bentuk mahkota bunga,Bentuk mahkota bunga,Balebat,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AM25:AO25,Bentuk mahkota bunga,Bentuk mahkota bunga,Tangguh 77,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AP25:AR25,Bentuk mahkota bunga,Bentuk mahkota bunga,Big top,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AS25:AU25,Bentuk mahkota bunga,Bentuk mahkota bunga,Thunder long,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AV25:AX25,Bentuk mahkota bunga,Bentuk mahkota bunga,Baja,1.0,1.0,1.0,3,Rotat/Bintang (Rotate),kode_ke_teks,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,AY25:BA25,Bentuk mahkota bunga,Bentuk mahkota bunga,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Rotat/Bintang (Rotate)' (sheet kode no. 22: Bentuk mahkota bunga (Tipe simetri lingkaran mahkota bunga))
+Karakter Kualitatif,25,BB25:BD25,Bentuk mahkota bunga,Bentuk mahkota bunga,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,26,C26:E26,Warna Kepala putik,Warna Kepala putik,Kerinci,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,F26:H26,Warna Kepala putik,Warna Kepala putik,Bara,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,I26:K26,Warna Kepala putik,Warna Kepala putik,Purbaya,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,L26:N26,Warna Kepala putik,Warna Kepala putik,Genie,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,O26:Q26,Warna Kepala putik,Warna Kepala putik,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,26,R26:T26,Warna Kepala putik,Warna Kepala putik,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,26,U26:W26,Warna Kepala putik,Warna Kepala putik,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,26,X26:Z26,Warna Kepala putik,Warna Kepala putik,Big red,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AA26:AC26,Warna Kepala putik,Warna Kepala putik,Red kriss,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AD26:AF26,Warna Kepala putik,Warna Kepala putik,CKR -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AG26:AI26,Warna Kepala putik,Warna Kepala putik,Pilar,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AJ26:AL26,Warna Kepala putik,Warna Kepala putik,Balebat,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AM26:AO26,Warna Kepala putik,Warna Kepala putik,Tangguh 77,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AP26:AR26,Warna Kepala putik,Warna Kepala putik,Big top,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AS26:AU26,Warna Kepala putik,Warna Kepala putik,Thunder long,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AV26:AX26,Warna Kepala putik,Warna Kepala putik,Baja,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,AY26:BA26,Warna Kepala putik,Warna Kepala putik,CKR -2,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 23: Warna kepala putik (Warna pada ujung paling pucuk/atas organ)
+Karakter Kualitatif,26,BB26:BD26,Warna Kepala putik,Warna Kepala putik,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,27,C27:E27,Warna tangkai putik,Warna tangkai putik,Kerinci,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,F27:H27,Warna tangkai putik,Warna tangkai putik,Bara,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,I27:K27,Warna tangkai putik,Warna tangkai putik,Purbaya,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,L27:N27,Warna tangkai putik,Warna tangkai putik,Genie,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,O27:Q27,Warna tangkai putik,Warna tangkai putik,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,27,R27:T27,Warna tangkai putik,Warna tangkai putik,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,27,U27:W27,Warna tangkai putik,Warna tangkai putik,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,27,X27:Z27,Warna tangkai putik,Warna tangkai putik,Big red,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AA27:AC27,Warna tangkai putik,Warna tangkai putik,Red kriss,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AD27:AF27,Warna tangkai putik,Warna tangkai putik,CKR -1,4.0,4.0,4.0,3,,dikeluarkan_D19,kode 4 -> 'Ungu (Purple)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AG27:AI27,Warna tangkai putik,Warna tangkai putik,Pilar,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AJ27:AL27,Warna tangkai putik,Warna tangkai putik,Balebat,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AM27:AO27,Warna tangkai putik,Warna tangkai putik,Tangguh 77,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AP27:AR27,Warna tangkai putik,Warna tangkai putik,Big top,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AS27:AU27,Warna tangkai putik,Warna tangkai putik,Thunder long,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AV27:AX27,Warna tangkai putik,Warna tangkai putik,Baja,1.0,1.0,1.0,3,Putih / Krem (White / Cream),kode_ke_teks,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,AY27:BA27,Warna tangkai putik,Warna tangkai putik,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Putih / Krem (White / Cream)' (sheet kode no. 24: Warna tangkai putik (Warna pada organ style yang mendukung k)
+Karakter Kualitatif,27,BB27:BD27,Warna tangkai putik,Warna tangkai putik,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,28,C28:E28,Warna kepala sari,Warna kepala sari,Kerinci,5.0,5.0,5.0,3,Ungu / Kebiruan (Purple / Bluish),kode_ke_teks,kode 5 -> 'Ungu / Kebiruan (Purple / Bluish)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,F28:H28,Warna kepala sari,Warna kepala sari,Bara,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,I28:K28,Warna kepala sari,Warna kepala sari,Purbaya,2.0,2.0,2.0,3,Kuning (Yellow),kode_ke_teks,kode 2 -> 'Kuning (Yellow)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,L28:N28,Warna kepala sari,Warna kepala sari,Genie,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,O28:Q28,Warna kepala sari,Warna kepala sari,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,28,R28:T28,Warna kepala sari,Warna kepala sari,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,28,U28:W28,Warna kepala sari,Warna kepala sari,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,28,X28:Z28,Warna kepala sari,Warna kepala sari,Big red,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AA28:AC28,Warna kepala sari,Warna kepala sari,Red kriss,4.0,4.0,4.0,3,Biru / Pucat (Blue / Pale),kode_ke_teks,kode 4 -> 'Biru / Pucat (Blue / Pale)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AD28:AF28,Warna kepala sari,Warna kepala sari,CKR -1,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AG28:AI28,Warna kepala sari,Warna kepala sari,Pilar,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AJ28:AL28,Warna kepala sari,Warna kepala sari,Balebat,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AM28:AO28,Warna kepala sari,Warna kepala sari,Tangguh 77,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AP28:AR28,Warna kepala sari,Warna kepala sari,Big top,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AS28:AU28,Warna kepala sari,Warna kepala sari,Thunder long,5.0,5.0,5.0,3,Ungu / Kebiruan (Purple / Bluish),kode_ke_teks,kode 5 -> 'Ungu / Kebiruan (Purple / Bluish)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AV28:AX28,Warna kepala sari,Warna kepala sari,Baja,3.0,3.0,3.0,3,Hijau (Green),kode_ke_teks,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,AY28:BA28,Warna kepala sari,Warna kepala sari,CKR -2,3.0,3.0,3.0,3,,dikeluarkan_D19,kode 3 -> 'Hijau (Green)' (sheet kode no. 25: warna kepala sari)
+Karakter Kualitatif,28,BB28:BD28,Warna kepala sari,Warna kepala sari,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,29,C29:E29,Warna tangkai sari,Warna tangkai sari,Kerinci,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,F29:H29,Warna tangkai sari,Warna tangkai sari,Bara,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,I29:K29,Warna tangkai sari,Warna tangkai sari,Purbaya,4.0,4.0,4.0,3,Ungu (Purple),kode_ke_teks,kode 4 -> 'Ungu (Purple)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,L29:N29,Warna tangkai sari,Warna tangkai sari,Genie,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,O29:Q29,Warna tangkai sari,Warna tangkai sari,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,29,R29:T29,Warna tangkai sari,Warna tangkai sari,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,29,U29:W29,Warna tangkai sari,Warna tangkai sari,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,29,X29:Z29,Warna tangkai sari,Warna tangkai sari,Big red,4.0,4.0,4.0,3,Ungu (Purple),kode_ke_teks,kode 4 -> 'Ungu (Purple)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AA29:AC29,Warna tangkai sari,Warna tangkai sari,Red kriss,5.0,5.0,5.0,3,Lainnya (Other),kode_ke_teks,kode 5 -> 'Lainnya (Other)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AD29:AF29,Warna tangkai sari,Warna tangkai sari,CKR -1,4.0,4.0,4.0,3,,dikeluarkan_D19,kode 4 -> 'Ungu (Purple)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AG29:AI29,Warna tangkai sari,Warna tangkai sari,Pilar,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AJ29:AL29,Warna tangkai sari,Warna tangkai sari,Balebat,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AM29:AO29,Warna tangkai sari,Warna tangkai sari,Tangguh 77,4.0,4.0,4.0,3,Ungu (Purple),kode_ke_teks,kode 4 -> 'Ungu (Purple)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AP29:AR29,Warna tangkai sari,Warna tangkai sari,Big top,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AS29:AU29,Warna tangkai sari,Warna tangkai sari,Thunder long,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AV29:AX29,Warna tangkai sari,Warna tangkai sari,Baja,1.0,1.0,1.0,3,Putih (White),kode_ke_teks,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,AY29:BA29,Warna tangkai sari,Warna tangkai sari,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Putih (White)' (sheet kode no. 26: Warna tangkai sari (Benang halus/filament penopang anther))
+Karakter Kualitatif,29,BB29:BD29,Warna tangkai sari,Warna tangkai sari,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,30,C30:E30,Warna gagang bunga,Warna gagang bunga,Kerinci,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,F30:H30,Warna gagang bunga,Warna gagang bunga,Bara,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,I30:K30,Warna gagang bunga,Warna gagang bunga,Purbaya,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,L30:N30,Warna gagang bunga,Warna gagang bunga,Genie,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,O30:Q30,Warna gagang bunga,Warna gagang bunga,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,30,R30:T30,Warna gagang bunga,Warna gagang bunga,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,30,U30:W30,Warna gagang bunga,Warna gagang bunga,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,30,X30:Z30,Warna gagang bunga,Warna gagang bunga,Big red,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AA30:AC30,Warna gagang bunga,Warna gagang bunga,Red kriss,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AD30:AF30,Warna gagang bunga,Warna gagang bunga,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AG30:AI30,Warna gagang bunga,Warna gagang bunga,Pilar,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AJ30:AL30,Warna gagang bunga,Warna gagang bunga,Balebat,2.0,2.0,2.0,3,Hijau Keungguan / Ungu (Purplish green / Purple),kode_ke_teks,kode 2 -> 'Hijau Keungguan / Ungu (Purplish green / Purple)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AM30:AO30,Warna gagang bunga,Warna gagang bunga,Tangguh 77,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AP30:AR30,Warna gagang bunga,Warna gagang bunga,Big top,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AS30:AU30,Warna gagang bunga,Warna gagang bunga,Thunder long,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AV30:AX30,Warna gagang bunga,Warna gagang bunga,Baja,1.0,1.0,1.0,3,Hijau (Green),kode_ke_teks,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,AY30:BA30,Warna gagang bunga,Warna gagang bunga,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Hijau (Green)' (sheet kode no. 27: Warna tangkai bunga (Warna tangkai kecil penopang organ bung)
+Karakter Kualitatif,30,BB30:BD30,Warna gagang bunga,Warna gagang bunga,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,31,C31:E31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Kerinci,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,F31:H31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Bara,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,I31:K31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Purbaya,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,L31:N31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Genie,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,O31:Q31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,31,R31:T31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,31,U31:W31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,31,X31:Z31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Big red,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AA31:AC31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Red kriss,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AD31:AF31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,CKR -1,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AG31:AI31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Pilar,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AJ31:AL31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Balebat,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AM31:AO31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Tangguh 77,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AP31:AR31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Big top,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AS31:AU31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Thunder long,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AV31:AX31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Baja,2.0,2.0,2.0,3,Dentat / Bergigi (Dentate),kode_ke_teks,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,AY31:BA31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,CKR -2,2.0,2.0,2.0,3,,dikeluarkan_D19,kode 2 -> 'Dentat / Bergigi (Dentate)' (sheet kode no. 28: Tepi Kelopak Bunga (Struktur pinggiran cawan kelopak bunga))
+Karakter Kualitatif,31,BB31:BD31,Tepi Kelopak Bunga,Tepi Kelopak Bunga,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,32,C32:E32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Kerinci,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,F32:H32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Bara,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,I32:K32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Purbaya,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,L32:N32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Genie,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,O32:Q32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,32,R32:T32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,32,U32:W32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,32,X32:Z32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Big red,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AA32:AC32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Red kriss,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AD32:AF32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,CKR -1,0.0,0.0,0.0,3,,dikeluarkan_D19,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AG32:AI32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Pilar,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AJ32:AL32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Balebat,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AM32:AO32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Tangguh 77,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AP32:AR32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Big top,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AS32:AU32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Thunder long,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AV32:AX32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Baja,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,AY32:BA32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,CKR -2,0.0,0.0,0.0,3,,dikeluarkan_D19,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 29: Penyempitan Melingkar Kelopak Bunga (Ada/tidaknya kerutan se)
+Karakter Kualitatif,32,BB32:BD32,Penyempitan Melingkar Kelopak,Penyempitan Melingkar Kelopak,Andalas,,,,0,,kosong_di_sumber,
+Karakter Kualitatif,33,C33:E33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Kerinci,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,F33:H33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Bara,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,I33:K33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Purbaya,0.0,0.0,0.0,3,Tidak Ada / Absen (Absent),kode_ke_teks,kode 0 -> 'Tidak Ada / Absen (Absent)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,L33:N33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Genie,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,O33:Q33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,CF -1,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,33,R33:T33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,TMG,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,33,U33:W33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,WNS,,,,0,,dikeluarkan_D19,
+Karakter Kualitatif,33,X33:Z33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Big red,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AA33:AC33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Red kriss,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AD33:AF33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,CKR -1,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AG33:AI33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Pilar,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AJ33:AL33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Balebat,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AM33:AO33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Tangguh 77,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AP33:AR33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Big top,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AS33:AU33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Thunder long,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AV33:AX33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Baja,1.0,1.0,1.0,3,Ada (Present),kode_ke_teks,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,AY33:BA33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,CKR -2,1.0,1.0,1.0,3,,dikeluarkan_D19,kode 1 -> 'Ada (Present)' (sheet kode no. 30: Gigi Kelopak Bunga (Ada tidaknya tonjolan kecil runcing di t)
+Karakter Kualitatif,33,BB33:BD33,Gigi Kelopak Bunga,Gigi Kelopak Bunga,Andalas,,,,0,,kosong_di_sumber,

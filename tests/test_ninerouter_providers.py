@@ -58,9 +58,9 @@ def test_live_image_fixture_is_a_safe_64px_png():
     assert struct.unpack(">II", raw[16:24]) == (64, 64)
 
 
-def test_configuration_uses_octa_gateway_and_one_gemini_model(ninerouter_env):
+def test_configuration_uses_default_gateway_and_one_gemini_model(ninerouter_env):
     config = NinerouterConfig.from_env()
-    assert config.base_url == "https://octa.telkomsel.com/v1"
+    assert config.base_url == NINEROUTER_DEFAULT_BASE_URL == "https://api.gater.ai.id/v1"
     assert NINEROUTER_REQUIRED_TEXT_MODEL == NINEROUTER_REQUIRED_VISION_MODEL == "gemini-3.8-flash"
     assert config.text_model == NINEROUTER_REQUIRED_TEXT_MODEL
     assert config.vision_model == NINEROUTER_REQUIRED_VISION_MODEL
@@ -258,3 +258,50 @@ def test_ninerouter_consensus_does_not_call_second_voter(monkeypatch, ninerouter
         second_voter_call=lambda **_: pytest.fail("second voter called"),
     )
     assert result is primary
+
+
+def test_reasoning_effort_is_not_sent_by_default(monkeypatch, ninerouter_env):
+    captured = {}
+    monkeypatch.delenv("NINEROUTER_REASONING_EFFORT", raising=False)
+    monkeypatch.setattr("src.llm.providers.ninerouter_instructor_client",
+                        lambda config: _client(lambda **kw: captured.update(kw) or _TextResult(answer="ok")))
+    call_ninerouter_text(response_model=_TextResult, messages=[])
+    assert "reasoning_effort" not in captured
+    assert "reasoning_effort" not in drain_provider_calls()[-1]
+
+
+def test_reasoning_effort_is_sent_and_traced(monkeypatch, ninerouter_env):
+    captured = {}
+    monkeypatch.setenv("NINEROUTER_REASONING_EFFORT", "Medium")
+    monkeypatch.setattr("src.llm.providers.ninerouter_instructor_client",
+                        lambda config: _client(lambda **kw: captured.update(kw) or _TextResult(answer="ok")))
+    call_ninerouter_text(response_model=_TextResult, messages=[])
+    assert captured["reasoning_effort"] == "medium"
+    assert drain_provider_calls()[-1]["reasoning_effort"] == "medium"
+
+
+def test_invalid_reasoning_effort_fails_configuration(monkeypatch, ninerouter_env):
+    monkeypatch.setenv("NINEROUTER_REASONING_EFFORT", "extreme")
+    with pytest.raises(ProviderCallError):
+        NinerouterConfig.from_env(require_role="text")
+
+
+def test_transient_error_wrapped_by_instructor_stays_retryable():
+    import httpx
+    import instructor
+    from openai import OpenAI
+
+    from src.reliability.provider_failures import classify_ninerouter_exception, classify_provider_exception
+
+    def handler(request):
+        return httpx.Response(503, json={"error": {"message": "katalog tidak tersedia"}})
+
+    raw = OpenAI(base_url="http://gateway.test/v1", api_key="k", max_retries=0,
+                 http_client=httpx.Client(transport=httpx.MockTransport(handler)))
+    client = instructor.from_openai(raw, mode=instructor.Mode.MD_JSON)
+    with pytest.raises(Exception) as caught:
+        client.chat.completions.create(model="m", messages=[{"role": "user", "content": "hi"}],
+                                       response_model=_TextResult, max_retries=2)
+    assert type(caught.value).__name__ == "InstructorRetryException"
+    assert ProviderCallError("x", failure_kind=classify_ninerouter_exception(caught.value)).retryable
+    assert ProviderCallError("x", failure_kind=classify_provider_exception(caught.value)).retryable
