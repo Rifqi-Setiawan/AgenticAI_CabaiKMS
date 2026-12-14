@@ -237,6 +237,31 @@ def process_mapping(
     return append_error_trace(state, item.reason)
 
 
+def rebind_pending_schema(
+    run_id: str,
+    *,
+    schema_version: str,
+    template_hash: str,
+    queue_path: Path | str = DEFAULT_QUEUE_PATH,
+) -> int:
+    """Re-bind a run's pending items to the run's final schema (event-log style: appends one line per item).
+
+    Schema extension changes the run schema after some items were already queued; replay requires every item to
+    carry the schema of the finished run. Returns the number of items re-bound.
+    """
+    queue = Path(queue_path)
+    n = 0
+    for item in _latest_per_item(_read_all(queue)).values():
+        if item.run_id != run_id or item.status != "pending":
+            continue
+        if item.schema_version == schema_version and item.template_hash == template_hash:
+            continue
+        rebound = item.model_copy(update={"schema_version": schema_version, "template_hash": template_hash})
+        _append_line(queue, json.loads(rebound.model_dump_json()))
+        n += 1
+    return n
+
+
 # -- simple human-facing API --------------------------------------------
 
 

@@ -1,0 +1,120 @@
+{
+  "model": [
+    "cc/claude-haiku-5-5",
+    "gh/gpt-4o"
+  ],
+  "pemetaan": {
+    "P01": {
+      "penulis~cc/claude-haiku-5-5": {
+        "n": 218,
+        "sepakat": 202,
+        "kappa": 0.842
+      },
+      "penulis~gh/gpt-4o": {
+        "n": 218,
+        "sepakat": 196,
+        "kappa": 0.772
+      },
+      "cc/claude-haiku-5-5~gh/gpt-4o": {
+        "n": 218,
+        "sepakat": 196,
+        "kappa": 0.775
+      },
+      "panel_sepakat_beda_dari_penulis": 7
+    },
+    "B01": {
+      "penulis~cc/claude-haiku-5-5": {
+        "n": 67,
+        "sepakat": 54,
+        "kappa": 0.744
+      },
+      "penulis~gh/gpt-4o": {
+        "n": 67,
+        "sepakat": 50,
+        "kappa": 0.652
+      },
+      "cc/claude-haiku-5-5~gh/gpt-4o": {
+        "n": 67,
+        "sepakat": 59,
+        "kappa": 0.838
+      },
+      "panel_sepakat_beda_dari_penulis": 10
+    }
+  },
+  "baris_baru": {
+    "cc/claude-haiku-5-5": {
+      "C1": {
+        "n": 70,
+        "sepakat": 67,
+        "kappa": 0.0,
+        "ya_penulis": 70,
+        "ya_model": 67
+      },
+      "C2": {
+        "n": 70,
+        "sepakat": 66,
+        "kappa": 0.569,
+        "ya_penulis": 65,
+        "ya_model": 65
+      },
+      "C3": {
+        "n": 70,
+        "sepakat": 62,
+        "kappa": 0.371,
+        "ya_penulis": 61,
+        "ya_model": 65
+      },
+      "C4": {
+        "n": 70,
+        "sepakat": 65,
+        "kappa": -0.023,
+        "ya_penulis": 66,
+        "ya_model": 69
+      },
+      "lolos": {
+        "n": 70,
+        "sepakat": 58,
+        "kappa": 0.318,
+        "ya_penulis": 56,
+        "ya_model": 64
+      }
+    },
+    "gh/gpt-4o": {
+      "C1": {
+        "n": 70,
+        "sepakat": 70,
+        "kappa": 1.0,
+        "ya_penulis": 70,
+        "ya_model": 70
+      },
+      "C2": {
+        "n": 70,
+        "sepakat": 66,
+        "kappa": 0.317,
+        "ya_penulis": 65,
+        "ya_model": 69
+      },
+      "C3": {
+        "n": 70,
+        "sepakat": 61,
+        "kappa": 0.142,
+        "ya_penulis": 61,
+        "ya_model": 68
+      },
+      "C4": {
+        "n": 70,
+        "sepakat": 67,
+        "kappa": 0.386,
+        "ya_penulis": 66,
+        "ya_model": 69
+      },
+      "lolos": {
+        "n": 70,
+        "sepakat": 56,
+        "kappa": 0.079,
+        "ya_penulis": 56,
+        "ya_model": 68
+      }
+    }
+  }
+}

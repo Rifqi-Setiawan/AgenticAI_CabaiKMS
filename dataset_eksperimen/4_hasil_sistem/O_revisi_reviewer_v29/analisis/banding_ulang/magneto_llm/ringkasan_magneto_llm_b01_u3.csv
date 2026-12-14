@@ -1,0 +1,2 @@
+metode,dataset,ulangan,ambang_dev_d27,detik,llm_panggilan,llm_coba_ulang,reasoning_effort,uji_precision,uji_recall,uji_f1,uji_recall_null,uji_oracle_precision,uji_oracle_recall,uji_oracle_f1,uji_oracle_recall_null,ambang_oracle_uji
+MagnetoLLM (bge-m3 + Gemini),B01,u3,0.85,11400.8,101,34,medium,0.653,0.941,0.771,0.545,0.763,0.853,0.806,0.727,0.9

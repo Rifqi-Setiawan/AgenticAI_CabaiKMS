@@ -1,0 +1,1168 @@
+{
+  "error_trace": [
+    "atribut \"Spesies\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Nilai contoh berisi nama ilmiah spesies (Capsicum frutescens, Capsicum annuum), sedangkan tidak ada baris kanonik yang mewakili atribut spesies. Kandidat terdekat seperti r_1 (habitus: perdu/terna) mengukur bentuk pertumbuhan, bukan taksonomi, sehingga tidak cocok secara meyakinkan.",
+    "atribut \"Diameter batang (mm) - fase vegetatif\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mengukur diameter batang (mm) pada fase vegetatif, sedangkan kandidat batang yang ada hanya mencakup 'batang' (pubescence/berbulu) dan 'Gambar Batang' (gambar, bukan ukuran), serta tinggi tanaman yang berbeda metrik. Tidak ada baris kanonik yang mewakili diameter batang, jadi tidak ada yang cocok secara meyakinkan.",
+    "atribut \"Diameter batang (mm) - fase generatif\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mengukur diameter batang (numerik, mm). Kandidat yang berdomain batang hanya r_5 (bulu/gundul batang) dan r_58 (gambar batang), yang keduanya bukan pengukuran diameter batang. Tidak ada baris kanonik yang cocok secara meyakinkan.",
+    "atribut \"Jumlah benang sari\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini menghitung jumlah benang sari (stamen count), sedangkan kandidat bunga yang tersedia hanya mencakup panjang benangsari (r_28), warna kepala sari (r_26), dan warna tangkai sari (r_27) — tidak ada baris kanonik untuk jumlah benang sari, sehingga tidak dapat dipetakan.",
+    "atribut \"Panjang kelopak buah (mm) (1)\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut mengukur panjang kelopak buah, tetapi kandidat kanonik hanya tersedia untuk kondisi masak (r_51) dan muda (r_40) tanpa penanda kondisi pada atribut sumber. Nilai contoh (0,5-0,64 cm) masuk rentang kedua kandidat sehingga tidak bisa ditentukan secara meyakinkan.",
+    "atribut \"Diameter buah muda (mm)\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Diameter buah adalah ukuran melintang, berbeda secara semantik dari kandidat yang tersedia: keliling buah muda (r_38), panjang buah muda (r_37), panjang tangkai (r_39), dan ukuran kelopak (r_40, r_41). Tidak ada baris kanonik yang menyatakan diameter buah, sehingga memetakan ke keliling atau panjang akan keliru.",
+    "atribut \"Panjang kelopak buah (mm) (2)\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut sumber hanya menyebut 'panjang kelopak buah' tanpa menentukan tahap 'muda' atau 'masak'. Nilai contoh (5,38–6,29 mm) cocok dengan rentang kedua kandidat terdekat (r_40 dan r_51), sehingga tidak ada pemetaan yang meyakinkan; karena itu target_canonical_row = NULL.",
+    "atribut \"Diameter buah masak (mm)\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Tidak ada baris kanonik untuk diameter buah masak. Kandidat terdekat (r_50 keliling buah masak, r_49 panjang buah masak) mengukur dimensi berbeda, bukan diameter, sehingga tidak cocok secara meyakinkan.",
+    "atribut \"Diameter kelopak buah masak (mm)\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Tidak ada baris kanonik untuk diameter kelopak buah masak. Kandidat terdekat adalah keliling kelopak buah masak (r_52) atau panjang kelopak buah masak (r_51), tetapi diameter bukan keliling maupun panjang, sehingga pemetaan tidak meyakinkan.",
+    "atribut \"Ketebalan dinding buah\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut 'ketebalan dinding buah' mengukur ketebalan dinding/perikarp buah, tetapi tidak ada kandidat baris kanonik yang mewakili ukuran tersebut. Kandidat buah yang ada hanya mencakup keliling, panjang tangkai/kelopak, bentuk, dan posisi buah, sehingga tidak ada kecocokan yang meyakinkan.",
+    "atribut \"Berat per buah (g)\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mengukur berat buah dalam gram, sedangkan semua kandidat kanonik mencakup dimensi panjang/keliling, warna, bentuk, jumlah biji, atau habitus — tidak ada baris untuk berat buah. Karena tidak ada kandidat yang secara meyakinkan mewakili berat per buah, hasilnya NULL.",
+    "atribut \"Jumlah buah per tanaman\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini menghitung jumlah buah per tanaman, sedangkan kandidat terdekat (r_55) adalah jumlah biji per buah masak yang merupakan ukuran berbeda. Tidak ada baris kanonik yang benar-benar merepresentasikan jumlah buah per tanaman, sehingga lebih aman memetakan ke NULL daripada menebak.",
+    "atribut \"Warna hipokotil\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Warna hipokotil (hypocotyl color) adalah karakter kualitatif pada bibit/daun kotiledon yang tidak terdapat pada daftar baris kanonik. Kandidat terdekat, r_5 \"batang\", hanya merekam sifat bulu/tidak berbulu pada batang, bukan warna hipokotil, sehingga tidak ada kandidat yang cocok secara meyakinkan.",
+    "atribut \"Bulu halus hipokotil\" -> r_5 punya confidence 0.45 di bawah ambang 0.6",
+    "atribut \"Warna batang muda\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mendeskripsikan warna pada batang muda, namun kandidat yang tersedia tidak mencakup atribut warna batang: r_5 hanya mengukur keberbuluan batang, r_58 adalah kolom gambar, dan r_44 meski berlabel 'warna buah muda' berada pada domain buah, bukan batang. Karena tidak ada baris kanonik yang secara meyakinkan mewakili warna batang, lebih tepat mengembalikan NULL daripada menebak.",
+    "atribut \"Bentuk batang\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut 'Bentuk batang' merujuk pada bentuk batang (misalnya bersegi), sedangkan kandidat r_5 hanya mencakup keberbuluan batang dan r_58 adalah gambar batang. Tidak ada baris kanonik yang secara meyakinkan mewakili bentuk batang.",
+    "atribut \"Warna batang utama\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini merekam warna batang utama (mis. 'Berkayu abu-abu'), sedangkan kandidat yang menyentuh domain batang hanya r_5 'batang' (berbulu/gundul) dan r_58 'Gambar Batang' (gambar) yang jelas berbeda makna. Tidak ada baris kanonik yang mewakili warna batang, sehingga lebih tepat NULL daripada memaksakan pemetaan.",
+    "atribut \"Warna buku batang\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mendeskripsikan warna buku (nodus) pada batang, sedangkan kandidat berdomain vegetatif yang tersedia (r_5) hanya mencakup tingkat kebuluan batang, dan seluruh kandidat berwarna lainnya berdomain daun, bunga, atau buah. Tidak ada baris kanonik yang secara meyakinkan memetakan warna buku batang, sehingga lebih aman mengembalikan NULL daripada menebak.",
+    "atribut \"Antosianin Buku Batang Dewasa\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mengukur keberadaan antosianin pada buku batang tanaman dewasa (kategorik Ada/Tidak ada). Kandidat 'batang' (r_5) hanya mencakup bulu/keberbuluan batang, sedangkan r_58 adalah gambar batang; tidak ada baris kanonik yang mewakili antosianin atau warna batang.",
+    "atribut \"Warna bercak mahkota\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: \"Warna bercak mahkota\" describes the colour of spots/marks on the corolla (values are presence-based: Absent / Green), whereas the closest candidate r_19 is \"warna mahkota\" (overall corolla colour with values like ungu, white, yellow-green). No canonical row captures spot colour on the corolla, so mapping to r_19 would conflate two distinct descriptors.",
+    "atribut \"Warna Kepala putik\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: \"Kepala putik\" means stigma, but the closest flower-organ color candidates are r_24 (warna tangkai putik = style color) and r_26 (warna kepala sari = anther color), which are different organs. No canonical row describes stigma color, so no confident match exists.",
+    "atribut \"Tepi Kelopak Bunga\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mendeskripsikan tepi/margin kelopak bunga (dentate), sedangkan kandidat bunga yang ada hanya mencakup bentuk (r_33), warna (r_35), panjang (r_34), posisi (r_32), dan gambar kelopak. Tidak ada baris kanonik untuk tepi kelopak, dan memetakan ke 'bentuk kelopak' akan mencampur sifat margin dengan bentuk sehingga lebih aman mengeluarkan NULL.",
+    "atribut \"Penyempitan Melingkar Kelopak\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini mendeskripsikan ada/tidaknya penyempitan melingkar pada kelopak (sifat biner morfologi kelopak), sedangkan kandidat yang tersedia hanya mencakup bentuk, panjang, warna, atau keliling kelopak yang bersifat kuantitatif/kategorik dengan contoh nilai yang berbeda (mis. 'cup', '0,2 - 0,5 cm'). Tidak ada baris kanonik yang secara meyakinkan merepresentasikan sifat penyempitan melingkar, sehingga lebih aman mengembalikan NULL daripada menebak ke r_33 atau r_42.",
+    "atribut \"Gigi Kelopak Bunga\" tidak punya padanan baris kanonik yang meyakinkan (target=NULL); reasoning LLM: Atribut ini menggambarkan ada/tidaknya gerigi (serration) pada tepi kelopak bunga, yaitu sifat kehadiran (kategorik Ada/Tidak Ada). Kandidat canonical yang ada seperti r_33 (bentuk kelopak bunga) berisi nilai bentuk ('cup'), r_34 panjang kelopak, r_35 warna kelopak, sehingga tidak ada baris kanonik yang secara meyakinkan merepresentasikan ada/tidaknya gigi kelopak bunga."
+  ],
+  "agent_status": {
+    "text_rate_limit": "disabled",
+    "vision_rate_limit": "disabled",
+    "source_ingestion": "legacy — authoritative parser",
+    "retrieval": "chroma — HNSW cosine, k=8",
+    "schema_matching": "selesai — 68 atribut: 44 AUTO_ACCEPT, 24 REVIEW, 0 NO_WRITE; methods: 12 exact_name, 56 retrieve_rerank",
+    "write_gate": "D31: 0 AUTO_ACCEPT ditahan ke review (cek satuan=off, approve-before-use=off)",
+    "mapping_verifier": "verifier PASS=45, REVIEW=23, REJECT=0; hard-blocked=0",
+    "orchestrator": "LangGraph runtime selesai (thread_id=f3e95cd9f10c480f89723992cdb21d5c)",
+    "drive_crawler": "dilewati (tidak ada folder Drive)",
+    "vision_classification": "dilewati (tidak ada folder Drive)"
+  },
+  "provider_trace": [
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6538,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3381,
+        "completion_tokens": 199,
+        "total_tokens": 3580,
+        "reasoning_tokens": 50
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5533,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3677,
+        "completion_tokens": 218,
+        "total_tokens": 3895,
+        "reasoning_tokens": 44
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 8395,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3829,
+        "completion_tokens": 265,
+        "total_tokens": 4094,
+        "reasoning_tokens": 98
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 7438,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3679,
+        "completion_tokens": 233,
+        "total_tokens": 3912,
+        "reasoning_tokens": 83
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4947,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3809,
+        "completion_tokens": 233,
+        "total_tokens": 4042,
+        "reasoning_tokens": 52
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5241,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3790,
+        "completion_tokens": 355,
+        "total_tokens": 4145,
+        "reasoning_tokens": 179
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 10667,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3670,
+        "completion_tokens": 388,
+        "total_tokens": 4058,
+        "reasoning_tokens": 216
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4497,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3769,
+        "completion_tokens": 272,
+        "total_tokens": 4041,
+        "reasoning_tokens": 92
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 8614,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3806,
+        "completion_tokens": 201,
+        "total_tokens": 4007,
+        "reasoning_tokens": 47
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5479,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 4049,
+        "completion_tokens": 226,
+        "total_tokens": 4275,
+        "reasoning_tokens": 77
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 25580,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3869,
+        "completion_tokens": 2008,
+        "total_tokens": 5877,
+        "reasoning_tokens": 1841
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 3275,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3802,
+        "completion_tokens": 212,
+        "total_tokens": 4014,
+        "reasoning_tokens": 68
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6425,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3776,
+        "completion_tokens": 457,
+        "total_tokens": 4233,
+        "reasoning_tokens": 281
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4183,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3807,
+        "completion_tokens": 215,
+        "total_tokens": 4022,
+        "reasoning_tokens": 46
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5123,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3849,
+        "completion_tokens": 285,
+        "total_tokens": 4134,
+        "reasoning_tokens": 81
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6677,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 4018,
+        "completion_tokens": 202,
+        "total_tokens": 4220,
+        "reasoning_tokens": 49
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 13223,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3751,
+        "completion_tokens": 191,
+        "total_tokens": 3942,
+        "reasoning_tokens": 57
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5956,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3441,
+        "completion_tokens": 306,
+        "total_tokens": 3747,
+        "reasoning_tokens": 154
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4664,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3944,
+        "completion_tokens": 241,
+        "total_tokens": 4185,
+        "reasoning_tokens": 107
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4999,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3952,
+        "completion_tokens": 178,
+        "total_tokens": 4130,
+        "reasoning_tokens": 45
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5631,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3708,
+        "completion_tokens": 375,
+        "total_tokens": 4083,
+        "reasoning_tokens": 212
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 11934,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3369,
+        "completion_tokens": 375,
+        "total_tokens": 3744,
+        "reasoning_tokens": 229
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6309,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3746,
+        "completion_tokens": 225,
+        "total_tokens": 3971,
+        "reasoning_tokens": 69
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 18425,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3585,
+        "completion_tokens": 692,
+        "total_tokens": 4277,
+        "reasoning_tokens": 539
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5595,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3843,
+        "completion_tokens": 218,
+        "total_tokens": 4061,
+        "reasoning_tokens": 73
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 16738,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3947,
+        "completion_tokens": 341,
+        "total_tokens": 4288,
+        "reasoning_tokens": 183
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6699,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3845,
+        "completion_tokens": 276,
+        "total_tokens": 4121,
+        "reasoning_tokens": 149
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 33760,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3635,
+        "completion_tokens": 5832,
+        "total_tokens": 9467,
+        "reasoning_tokens": 5707
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 35818,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3712,
+        "completion_tokens": 6479,
+        "total_tokens": 10191,
+        "reasoning_tokens": 6326
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4670,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3638,
+        "completion_tokens": 180,
+        "total_tokens": 3818,
+        "reasoning_tokens": 44
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6819,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3524,
+        "completion_tokens": 230,
+        "total_tokens": 3754,
+        "reasoning_tokens": 102
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4796,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3674,
+        "completion_tokens": 200,
+        "total_tokens": 3874,
+        "reasoning_tokens": 43
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6886,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3584,
+        "completion_tokens": 473,
+        "total_tokens": 4057,
+        "reasoning_tokens": 331
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4053,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3850,
+        "completion_tokens": 233,
+        "total_tokens": 4083,
+        "reasoning_tokens": 80
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 5901,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3620,
+        "completion_tokens": 209,
+        "total_tokens": 3829,
+        "reasoning_tokens": 50
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 3222,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3963,
+        "completion_tokens": 223,
+        "total_tokens": 4186,
+        "reasoning_tokens": 79
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 3309,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 194,
+        "total_tokens": 3783,
+        "reasoning_tokens": 52
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 7578,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3438,
+        "completion_tokens": 274,
+        "total_tokens": 3712,
+        "reasoning_tokens": 111
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 7382,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3290,
+        "completion_tokens": 266,
+        "total_tokens": 3556,
+        "reasoning_tokens": 95
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4988,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3467,
+        "completion_tokens": 325,
+        "total_tokens": 3792,
+        "reasoning_tokens": 182
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 18307,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3322,
+        "completion_tokens": 326,
+        "total_tokens": 3648,
+        "reasoning_tokens": 162
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 4739,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3519,
+        "completion_tokens": 267,
+        "total_tokens": 3786,
+        "reasoning_tokens": 90
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6829,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3237,
+        "completion_tokens": 212,
+        "total_tokens": 3449,
+        "reasoning_tokens": 48
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 18926,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3138,
+        "completion_tokens": 418,
+        "total_tokens": 3556,
+        "reasoning_tokens": 281
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 7531,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3534,
+        "completion_tokens": 330,
+        "total_tokens": 3864,
+        "reasoning_tokens": 162
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6366,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3506,
+        "completion_tokens": 302,
+        "total_tokens": 3808,
+        "reasoning_tokens": 133
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 9029,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3174,
+        "completion_tokens": 326,
+        "total_tokens": 3500,
+        "reasoning_tokens": 137
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6840,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3323,
+        "completion_tokens": 274,
+        "total_tokens": 3597,
+        "reasoning_tokens": 114
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 8037,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3287,
+        "completion_tokens": 596,
+        "total_tokens": 3883,
+        "reasoning_tokens": 331
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 9929,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3570,
+        "completion_tokens": 232,
+        "total_tokens": 3802,
+        "reasoning_tokens": 36
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 11286,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3430,
+        "completion_tokens": 772,
+        "total_tokens": 4202,
+        "reasoning_tokens": 610
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 20317,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3335,
+        "completion_tokens": 417,
+        "total_tokens": 3752,
+        "reasoning_tokens": 217
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 18094,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3473,
+        "completion_tokens": 267,
+        "total_tokens": 3740,
+        "reasoning_tokens": 130
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 10837,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3337,
+        "completion_tokens": 674,
+        "total_tokens": 4011,
+        "reasoning_tokens": 494
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 8302,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3453,
+        "completion_tokens": 389,
+        "total_tokens": 3842,
+        "reasoning_tokens": 178
+      }
+    },
+    {
+      "gateway": "9router",
+      "provider_route": "api.gater.ai.id",
+      "requested_model": "gemini-3.8-flash",
+      "model_id": "gemini-3.8-flash",
+      "role": "text",
+      "attempt": 1,
+      "selected_account": "unknown",
+      "reasoning_effort": "medium",
+      "latency_ms": 6830,
+      "success": true,
+      "failure_kind": null,
+      "structured_output_valid": true,
+      "usage": {
+        "prompt_tokens": 3405,
+        "completion_tokens": 334,
+        "total_tokens": 3739,
+        "reasoning_tokens": 154
+      }
+    }
+  ],
+  "retrieval_backend": "chroma",
+  "retrieval_k": 8,
+  "schema_version": "cabai-kms-canonical-v1",
+  "template_hash": "8ba7cf35b2de23dedad5d5b639f1cef06846c304f18809de8dfec34e0bf397d9",
+  "embedding_model_name": "BAAI/bge-m3",
+  "run_id": "f3e95cd9f10c480f89723992cdb21d5c"
+}

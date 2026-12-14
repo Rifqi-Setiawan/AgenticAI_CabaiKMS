@@ -23,6 +23,18 @@ def dynamic_schema_enabled() -> bool:
     return os.getenv(ENV_FLAG, "false").strip().lower() in {"1", "true", "yes"}
 
 
+APPROVAL_ENV_FLAG = "KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL"
+
+
+def acquired_rows_require_approval() -> bool:
+    """D31 approve-before-use: values for an acquired row that is not yet approved go to curator review.
+
+    On by default. KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL=0 restores the pre-D31 behaviour (provisional rows written at
+    once), which reproduces the schema-extension run of 17 Nov 2026.
+    """
+    return os.getenv(APPROVAL_ENV_FLAG, "1").strip().lower() not in {"0", "false", "no", "off"}
+
+
 @dataclass(frozen=True)
 class ExtensionRow:
     """One acquired canonical row as stored in kms.schema_rows_ext."""

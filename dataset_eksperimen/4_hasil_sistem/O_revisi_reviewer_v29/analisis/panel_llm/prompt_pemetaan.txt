@@ -1,0 +1,79 @@
+You are an independent annotator for an agricultural data-standardization study on chili (Capsicum) variety
+descriptions. Decide which characteristic of a canonical template a source spreadsheet attribute expresses.
+Use only the source label, its structural context, its sample values, and the canonical reference list.
+
+Decision categories:
+- ONE_TO_ONE: the attribute expresses exactly one canonical characteristic. Give exactly one key. A spelling variant
+  or an established synonym is still one-to-one when context and values agree. Units and formatting do not create a
+  different concept; use them only as semantic evidence.
+- NO_MATCH: a valid attribute, but no canonical characteristic represents its meaning (e.g. identity or administrative
+  fields, or a plant characteristic the template does not contain). Do not force a broad or lexically close key.
+- AMBIGUOUS: the evidence is insufficient to choose among two or more plausible keys; list them as candidates.
+  Difficulty alone is not ambiguity: if only one candidate remains after using context, values, units and the
+  canonical examples, use ONE_TO_ONE.
+- COMPOSITE: one attribute contains several canonical concepts (e.g. "length x width"); give every key.
+- EXCLUDE: malformed or unusable item (parser artifact, unreadable); explain why.
+A characteristic measured differently from the canonical one (for example a diameter versus a circumference, or a
+different plant part or growth stage) is a different concept.
+
+Answer with one JSON object only, no prose:
+{"status": "ONE_TO_ONE|NO_MATCH|AMBIGUOUS|COMPOSITE|EXCLUDE", "keys": ["<canonical_key>", ...], "reason": "<max 25 words>"}
+"keys" holds the single key for ONE_TO_ONE, all keys for COMPOSITE, the candidate keys for AMBIGUOUS, and is empty
+otherwise. Use canonical keys exactly as written in the reference list.
+
+Canonical reference list (key | label | domain | examples):
+- habitus | label: habitus | domain: vegetatif | examples: perdu; terna
+- tinggi_tanaman | label: tinggi tanaman | domain: vegetatif | examples: ˃ 100 cm; 20 cm; 60 - 89 cm; 60 - 155 cm
+- umur | label: umur | domain: vegetatif | examples: bertahunan/perennial; semusim; semi bertahunan
+- adaptasi_ekologi | label: adaptasi ekologi | domain: vegetatif | examples: dataran tinggi ˃ 2000 m; dataran rendah-tinggi
+- batang | label: batang | domain: vegetatif | examples: berbulu; gundul/tidak berbulu
+- tekstur_daun | label: tekstur daun | domain: daun | examples: kasap; halus
+- warna_daun | label: warna daun | domain: daun | examples: green group 139 B; green group 137 A; green group  143 A
+- panjang_daun | label: panjang daun | domain: daun | examples: 11 - 12 cm; 8,7 - 14,5 cm; 10 -14,5 cm
+- lebar_daun | label: lebar daun | domain: daun | examples: 7,5 cm; 3,2 - 5,3 cm; 5,6 - 11,2 cm
+- luas_daun | label: luas daun | domain: daun | examples: 36,788 - 57,509 cm²; 137,016 - 165,396 cm²; 31,851 - 38,264 cm²
+- panjang_tangkai_daun | label: panjang tangkai daun | domain: daun | examples: 4 - 5 cm; 2,1 -11,5 cm; 2 -7 cm
+- warna_pangkal_tangkai_daun_bag_atas | label: warna pangkal tangkai daun bag atas | domain: daun | examples: green group 137 C; violet-blue group 89 C; green group 137 B; green group 136  C
+- warna_pangkal_tangkai_daun_bag_bawah | label: warna pangkal tangkai daun bag bawah | domain: daun | examples: green group 138 C; violet-blue group 89 C; green group 138 B; green group  136 D
+- bentuk_ujung_daun | label: bentuk ujung daun | domain: daun | examples: luncip (acuminate); lancip (acute)
+- bentuk_pangkal_daun | label: bentuk pangkal daun | domain: daun | examples: lancip (acute); attenuate
+- bentuk_daun | label: bentuk daun | domain: daun | examples: membulat, membulat telur (ovate); ovate; deltoid
+- tepi_daun | label: tepi daun | domain: daun | examples: entire
+- kedudukan_daun | label: kedudukan daun | domain: daun | examples: bersilang; bersilang berhadapan
+- warna_mahkota | label: warna mahkota | domain: bunga | examples: ungu; white group 155 A; yellow-green group 151 C
+- panjang_mahkota | label: panjang mahkota | domain: bunga | examples: 2 - 2,5 cm; 1,1 -1,5 cm; 1 -  2,6  cm
+- lebar_mahkota_bunga | label: lebar mahkota bunga | domain: bunga | examples: 1 - 1,2 cm; 0,8 -1,2 cm; 0,5 - 1,5 cm
+- jumlah_mahkota_bunga | label: jumlah mahkota bunga | domain: bunga | examples: 7; 5 -7; 5 - 6
+- bentuk_bunga | label: bentuk bunga | domain: bunga | examples: seperti bintang
+- warna_tangkai_putik | label: warna tangkai putik | domain: bunga | examples: ungu; greyed-yellow group 160 B; grey-white group 156 B
+- panjang_putik | label: panjang putik | domain: bunga | examples: 0,5 - 0,6 cm; 0,1 - 0,4 cm; 0,4 -0,6 cm
+- warna_kepala_sari | label: warna kepala sari | domain: bunga | examples: ungu; black group 202 B; grey ed purple group N187 A; greyed purple group N 187 C; violet-blue group N89D
+- warna_tangkai_sari | label: warna tangkai sari | domain: bunga | examples: ungu; white group 155  A; greyed-purple group 186 D; greyed yellow group 160 B; violet blue group 90 C
+- panjang_benangsari | label: panjang benangsari | domain: bunga | examples: 0,6 cm; 0,5 cm; 0,7 cm
+- warna_gagang_bunga | label: warna gagang bunga | domain: bunga | examples: green group 137 B; green group 138 B; green group 141 C
+- panjang_gagang_bunga | label: panjang gagang bunga | domain: bunga | examples: 1,7 - 2,5 cm; 2,5 - 2,7 cm; 2 - 3,5 cm
+- jumlah_gagang_bunga_ruas | label: jumlah gagang bunga/ruas | domain: bunga | examples: 1; 2 - 5; 1 - '2
+- posisi_bunga | label: posisi bunga | domain: bunga | examples: tegak; menggantung
+- bentuk_kelopak_bunga | label: bentuk kelopak bunga | domain: bunga | examples: cup
+- panjang_kelopak_bunga | label: panjang kelopak bunga | domain: bunga | examples: 0,2 - 0,5 cm; 0,3 - 0,5 cm; 0,3 -  0,6 cm
+- warna_kelopak_bunga | label: warna kelopak bunga | domain: bunga | examples: green group 137 B; green group 141 C; green group 143 A
+- kedudukan_kelopak_bunga | label: kedudukan kelopak bunga | domain: bunga | examples: tetap melekat pada buah
+- panjang_buah_muda | label: panjang buah muda | domain: buah | examples: 5 1,; 8,2 - 11 cm; 3,5 - 3,8 cm
+- keliling_buah_muda | label: keliling buah muda | domain: buah | examples: 4 ,1; 3,2 -3,9 cm; 8,7 - 8,9 cm
+- panjang_tangkai_buah_muda | label: panjang tangkai buah muda | domain: buah | examples: 1; 3,3 - 4,5 cm; 2,9 - 3,6 cm
+- panjang_kelopak_buah_muda | label: panjang kelopak buah muda | domain: buah | examples: 0,4 -  0,7 cm; 0,5 - 0,9 cm; 0,5 - 0,8 cm
+- keliling_kelopak_buah_muda | label: keliling kelopak buah muda | domain: buah | examples: 2; 3 - 3,6 cm; 2 - 2,7 cm
+- bentuk_kelopak_buah_muda | label: bentuk kelopak buah muda | domain: buah | examples: cup; united
+- bentuk_buah | label: bentuk buah | domain: buah | examples: kapsul; kapsul dengan kulit buah mulus; kapsul dengan kulit buah beralur
+- warna_buah_muda | label: warna buah  muda | domain: buah | examples: hijau - hijau dengan bercak ungu; grreen group 139 A; green group 140 B
+- warna_buah_masak | label: warna buah  masak | domain: buah | examples: merah; red group 40A; red group 40 A
+- posisi_buah_muda | label: posisi buah muda | domain: buah | examples: menggantung; horizontal; tegak
+- posisi_buah_masak | label: posisi buah masak | domain: buah | examples: menggantung; tegak
+- panjang_tangkai_buah_masak | label: panjang tangkai buah masak | domain: buah | examples: 1,5 - 3,3; 3 - 4 cm; 2 - 3,9 cm
+- panjang_buah_masak | label: panjang buah masak | domain: buah | examples: 5 - 9; 10,2 - 10,8 cm; 5 - 6,5 cm
+- keliling_buah_masak | label: keliling buah masak | domain: buah | examples: 5  -; 3,2 - 5,3 cm; 8,7 - 13,8 cm
+- panjang_kelopak_buah_masak | label: panjang kelopak buah masak | domain: buah | examples: 0,6 - 0,8 cm; 0,6 - 0,9 cm; 0,3 - 0,5 cm
+- keliling_kelopak_buah_masak | label: keliling kelopak buah masak | domain: buah | examples: 2; 3,8 - 4 cm; 0,8 - 1,5 cm
+- bentuk_ujung_buah | label: bentuk ujung buah | domain: buah | examples: tumpul; membulat; meruncing
+- warna_biji | label: warna biji | domain: biji | examples: yellow; yellow-orange group 23 C; yellow-orange group 23D
+- jumlah_biji_buah_masak | label: jumlah biji/buah masak | domain: biji | examples: 8 - 71; 43 - 96; 22 -52

@@ -1,0 +1,68 @@
+metode,dataset,atribut,gold_status,gold_key,top1,skor,pred_dengan_ambang_dev
+MagnetoLLM (bge-m3 + Gemini),B01,Spesies,NO_MATCH,,habitus,0.1,
+MagnetoLLM (bge-m3 + Gemini),B01,Tinggi Tanaman (cm) - fase vegetatif,NO_MATCH,,tinggi_tanaman,0.98,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),B01,Diameter batang (mm) - fase vegetatif,NO_MATCH,,tinggi_tanaman,0.18,
+MagnetoLLM (bge-m3 + Gemini),B01,Tinggi Batang (cm) - fase vegetatif,NO_MATCH,,tinggi_tanaman,0.88,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),B01,panjang daun (cm) - fase vegetatif,NO_MATCH,,panjang_daun,0.98,panjang_daun
+MagnetoLLM (bge-m3 + Gemini),B01,lebar daun (cm) - fase vegetatif,NO_MATCH,,lebar_daun,0.95,lebar_daun
+MagnetoLLM (bge-m3 + Gemini),B01,luas daun (cm) - fase vegetatif,NO_MATCH,,luas_daun,0.85,luas_daun
+MagnetoLLM (bge-m3 + Gemini),B01,panjang tangkai daun (cm) - fase vegetatif,NO_MATCH,,panjang_tangkai_daun,0.92,panjang_tangkai_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Tinggi Tanaman (cm) - fase generatif,ONE_TO_ONE,tinggi_tanaman,tinggi_tanaman,0.97,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),B01,Diameter batang (mm) - fase generatif,NO_MATCH,,keliling_buah_muda,0.19,
+MagnetoLLM (bge-m3 + Gemini),B01,Tinggi Batang (cm) - fase generatif,NO_MATCH,,tinggi_tanaman,0.86,tinggi_tanaman
+MagnetoLLM (bge-m3 + Gemini),B01,panjang daun (cm) - fase generatif,ONE_TO_ONE,panjang_daun,panjang_daun,0.85,panjang_daun
+MagnetoLLM (bge-m3 + Gemini),B01,lebar daun (cm) - fase generatif,ONE_TO_ONE,lebar_daun,lebar_daun,0.91,lebar_daun
+MagnetoLLM (bge-m3 + Gemini),B01,luas daun (cm) - fase generatif,ONE_TO_ONE,luas_daun,luas_daun,0.85,luas_daun
+MagnetoLLM (bge-m3 + Gemini),B01,panjang tangkai daun (cm) - fase generatif,ONE_TO_ONE,panjang_tangkai_daun,panjang_tangkai_daun,0.98,panjang_tangkai_daun
+MagnetoLLM (bge-m3 + Gemini),B01,panjang mahkota (mm),ONE_TO_ONE,panjang_mahkota,panjang_mahkota,0.9,panjang_mahkota
+MagnetoLLM (bge-m3 + Gemini),B01,lebar mahkota bunga (mm),ONE_TO_ONE,lebar_mahkota_bunga,lebar_mahkota_bunga,0.95,lebar_mahkota_bunga
+MagnetoLLM (bge-m3 + Gemini),B01,jumlah mahkota bunga,ONE_TO_ONE,jumlah_mahkota_bunga,jumlah_mahkota_bunga,0.95,jumlah_mahkota_bunga
+MagnetoLLM (bge-m3 + Gemini),B01,Jumlah benang sari,NO_MATCH,,jumlah_mahkota_bunga,0.8,
+MagnetoLLM (bge-m3 + Gemini),B01,panjang putik (mm),ONE_TO_ONE,panjang_putik,panjang_putik,0.95,panjang_putik
+MagnetoLLM (bge-m3 + Gemini),B01,panjang benangsari (mm),ONE_TO_ONE,panjang_benangsari,panjang_benangsari,0.97,panjang_benangsari
+MagnetoLLM (bge-m3 + Gemini),B01,Panjang tangkai bunga (mm),ONE_TO_ONE,panjang_gagang_bunga,panjang_gagang_bunga,0.9,panjang_gagang_bunga
+MagnetoLLM (bge-m3 + Gemini),B01,jumlah bunga/ketiak,ONE_TO_ONE,jumlah_gagang_bunga_ruas,jumlah_gagang_bunga_ruas,0.86,jumlah_gagang_bunga_ruas
+MagnetoLLM (bge-m3 + Gemini),B01,panjang kelopak bunga (mm),ONE_TO_ONE,panjang_kelopak_bunga,panjang_kelopak_bunga,0.92,panjang_kelopak_bunga
+MagnetoLLM (bge-m3 + Gemini),B01,Panjang kelopak buah (mm) (1),ONE_TO_ONE,panjang_kelopak_buah_muda,panjang_kelopak_buah_masak,0.9,panjang_kelopak_buah_masak
+MagnetoLLM (bge-m3 + Gemini),B01,Panjang Buah muda (mm),ONE_TO_ONE,panjang_buah_muda,panjang_buah_muda,0.98,panjang_buah_muda
+MagnetoLLM (bge-m3 + Gemini),B01,Diameter buah muda (mm),NO_MATCH,,panjang_buah_muda,0.55,
+MagnetoLLM (bge-m3 + Gemini),B01,Panjang tangkai buah muda (mm),ONE_TO_ONE,panjang_tangkai_buah_muda,panjang_tangkai_buah_muda,0.95,panjang_tangkai_buah_muda
+MagnetoLLM (bge-m3 + Gemini),B01,Diameter kelopak buah muda (mm),NO_MATCH,,panjang_kelopak_buah_muda,0.6,
+MagnetoLLM (bge-m3 + Gemini),B01,Panjang kelopak buah (mm) (2),ONE_TO_ONE,panjang_kelopak_buah_masak,panjang_kelopak_buah_muda,0.88,panjang_kelopak_buah_muda
+MagnetoLLM (bge-m3 + Gemini),B01,Panjang Buah masak (mm),ONE_TO_ONE,panjang_buah_masak,panjang_buah_masak,0.85,panjang_buah_masak
+MagnetoLLM (bge-m3 + Gemini),B01,Diameter buah masak (mm),NO_MATCH,,keliling_buah_masak,0.85,keliling_buah_masak
+MagnetoLLM (bge-m3 + Gemini),B01,Panjang tangkai buah masak (mm),ONE_TO_ONE,panjang_tangkai_buah_masak,panjang_tangkai_buah_masak,0.97,panjang_tangkai_buah_masak
+MagnetoLLM (bge-m3 + Gemini),B01,Diameter kelopak buah masak (mm),NO_MATCH,,panjang_kelopak_buah_masak,0.8,
+MagnetoLLM (bge-m3 + Gemini),B01,Ketebalan dinding buah,NO_MATCH,,panjang_kelopak_buah_muda,0.32,
+MagnetoLLM (bge-m3 + Gemini),B01,Jumlah biji per buah,ONE_TO_ONE,jumlah_biji_buah_masak,jumlah_biji_buah_masak,0.92,jumlah_biji_buah_masak
+MagnetoLLM (bge-m3 + Gemini),B01,Berat per buah (g),NO_MATCH,,panjang_kelopak_buah_muda,0.2,
+MagnetoLLM (bge-m3 + Gemini),B01,Jumlah buah per tanaman,NO_MATCH,,jumlah_biji_buah_masak,0.86,jumlah_biji_buah_masak
+MagnetoLLM (bge-m3 + Gemini),B01,Warna hipokotil,NO_MATCH,,warna_mahkota,0.92,warna_mahkota
+MagnetoLLM (bge-m3 + Gemini),B01,Bulu halus hipokotil,NO_MATCH,,batang,0.78,
+MagnetoLLM (bge-m3 + Gemini),B01,Warna daun kotiledon,NO_MATCH,,warna_daun,0.95,warna_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Bentuk daun kotiledon,NO_MATCH,,bentuk_daun,0.85,bentuk_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Warna batang muda,NO_MATCH,,,0.85,
+MagnetoLLM (bge-m3 + Gemini),B01,Bulu halus batang,ONE_TO_ONE,batang,batang,0.78,
+MagnetoLLM (bge-m3 + Gemini),B01,Bentuk batang,NO_MATCH,,batang,0.92,batang
+MagnetoLLM (bge-m3 + Gemini),B01,Warna batang utama,NO_MATCH,,batang,0.5,
+MagnetoLLM (bge-m3 + Gemini),B01,Warna buku batang,NO_MATCH,,,0.85,
+MagnetoLLM (bge-m3 + Gemini),B01,Perawakan tanaman,ONE_TO_ONE,habitus,habitus,0.88,habitus
+MagnetoLLM (bge-m3 + Gemini),B01,Antosianin Buku Batang Dewasa,NO_MATCH,,batang,0.15,
+MagnetoLLM (bge-m3 + Gemini),B01,Warna daun,ONE_TO_ONE,warna_daun,warna_daun,0.95,warna_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Bentuk ujung daun,ONE_TO_ONE,bentuk_ujung_daun,bentuk_ujung_daun,0.98,bentuk_ujung_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Bentuk pangkal daun,ONE_TO_ONE,bentuk_pangkal_daun,bentuk_pangkal_daun,0.98,bentuk_pangkal_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Bentuk daun,ONE_TO_ONE,bentuk_daun,bentuk_daun,0.98,bentuk_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Tepi daun,ONE_TO_ONE,tepi_daun,tepi_daun,0.98,tepi_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Kedudukan daun,NO_MATCH,,kedudukan_daun,0.95,kedudukan_daun
+MagnetoLLM (bge-m3 + Gemini),B01,Posisi bunga,ONE_TO_ONE,posisi_bunga,posisi_bunga,0.95,posisi_bunga
+MagnetoLLM (bge-m3 + Gemini),B01,Warna mahkota bunga,ONE_TO_ONE,warna_mahkota,warna_mahkota,0.98,warna_mahkota
+MagnetoLLM (bge-m3 + Gemini),B01,Warna bercak mahkota,NO_MATCH,,warna_mahkota,0.92,warna_mahkota
+MagnetoLLM (bge-m3 + Gemini),B01,Bentuk mahkota bunga,ONE_TO_ONE,bentuk_bunga,bentuk_bunga,0.92,bentuk_bunga
+MagnetoLLM (bge-m3 + Gemini),B01,Warna Kepala putik,NO_MATCH,,warna_kepala_sari,0.82,
+MagnetoLLM (bge-m3 + Gemini),B01,Warna tangkai putik,ONE_TO_ONE,warna_tangkai_putik,warna_tangkai_putik,0.98,warna_tangkai_putik
+MagnetoLLM (bge-m3 + Gemini),B01,Warna kepala sari,ONE_TO_ONE,warna_kepala_sari,warna_kepala_sari,1.0,warna_kepala_sari
+MagnetoLLM (bge-m3 + Gemini),B01,Warna tangkai sari,ONE_TO_ONE,warna_tangkai_sari,warna_tangkai_sari,0.98,warna_tangkai_sari
+MagnetoLLM (bge-m3 + Gemini),B01,Warna gagang bunga,ONE_TO_ONE,warna_gagang_bunga,warna_gagang_bunga,1.0,warna_gagang_bunga
+MagnetoLLM (bge-m3 + Gemini),B01,Tepi Kelopak Bunga,NO_MATCH,,tepi_daun,0.5,
+MagnetoLLM (bge-m3 + Gemini),B01,Penyempitan Melingkar Kelopak,NO_MATCH,,bentuk_kelopak_bunga,0.1,
+MagnetoLLM (bge-m3 + Gemini),B01,Gigi Kelopak Bunga,NO_MATCH,,tepi_daun,0.3,

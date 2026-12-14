@@ -1,0 +1,177 @@
+{
+  "kriteria": {
+    "C1": 70,
+    "C2": 65,
+    "C3": 61,
+    "C4": 66,
+    "lolos": 56,
+    "dinilai": 70
+  },
+  "per_workbook": {
+    "R02": {
+      "tulis": 44,
+      "ditahan": 25,
+      "ditahan_ke_baris_gagal_cek": 7,
+      "ditahan_gold_one_to_one": [],
+      "f1_adaptif": {
+        "n_target": 18,
+        "n_tanpa_target": 31,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      },
+      "f1_abu": {
+        "n_target": 18,
+        "n_tanpa_target": 31,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      }
+    },
+    "N07": {
+      "tulis": 60,
+      "ditahan": 39,
+      "ditahan_ke_baris_gagal_cek": 13,
+      "ditahan_gold_one_to_one": [],
+      "f1_adaptif": {
+        "n_target": 20,
+        "n_tanpa_target": 44,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      },
+      "f1_abu": {
+        "n_target": 20,
+        "n_tanpa_target": 44,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      }
+    },
+    "N08": {
+      "tulis": 21,
+      "ditahan": 12,
+      "ditahan_ke_baris_gagal_cek": 2,
+      "ditahan_gold_one_to_one": [],
+      "f1_adaptif": {
+        "n_target": 9,
+        "n_tanpa_target": 11,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      },
+      "f1_abu": {
+        "n_target": 9,
+        "n_tanpa_target": 11,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      }
+    },
+    "N09": {
+      "tulis": 72,
+      "ditahan": 45,
+      "ditahan_ke_baris_gagal_cek": 12,
+      "ditahan_gold_one_to_one": [],
+      "f1_adaptif": {
+        "n_target": 24,
+        "n_tanpa_target": 48,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      },
+      "f1_abu": {
+        "n_target": 24,
+        "n_tanpa_target": 48,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "recall_atribut_baru": 1.0
+      }
+    },
+    "P01": {
+      "tulis": 200,
+      "ditahan": 150,
+      "ditahan_ke_baris_gagal_cek": 48,
+      "ditahan_gold_one_to_one": [
+        [
+          "Orientasi tanaman",
+          "habitus",
+          "habitus",
+          "MERGED_TO"
+        ],
+        [
+          "Gelombang tepi daun",
+          "tepi_daun",
+          "undulasi_tepi_daun",
+          "MERGED_TO"
+        ],
+        [
+          "Warna filamen",
+          "warna_tangkai_sari",
+          "warna_tangkai_sari",
+          "MERGED_TO"
+        ],
+        [
+          "Bulu pada buku",
+          "batang",
+          "bulu_pada_buku_batang",
+          "NEW_ROW"
+        ],
+        [
+          "Undulasi tepi daun",
+          "tepi_daun",
+          "undulasi_tepi_daun",
+          "NEW_ROW"
+        ],
+        [
+          "Lepuhan daun",
+          "tekstur_daun",
+          "lepuhan_daun",
+          "NEW_ROW"
+        ],
+        [
+          "Orientasi pedunkel bunga",
+          "posisi_bunga",
+          "orientasi_pedunkulus",
+          ""
+        ],
+        [
+          "Posisi tangkai bunga",
+          "posisi_bunga",
+          "orientasi_pedunkulus",
+          ""
+        ]
+      ],
+      "f1_adaptif": {
+        "n_target": 58,
+        "n_tanpa_target": 159,
+        "precision": 0.9795918367346939,
+        "recall": 0.8275862068965517,
+        "f1": 0.897196261682243,
+        "recall_atribut_baru": 0.9937106918238994
+      },
+      "f1_abu": {
+        "n_target": 58,
+        "n_tanpa_target": 159,
+        "precision": 0.9787234042553191,
+        "recall": 0.7931034482758621,
+        "f1": 0.8761904761904762,
+        "recall_atribut_baru": 0.9937106918238994
+      }
+    }
+  },
+  "total": {
+    "tulis": 397,
+    "tahan": 271,
+    "tahan_gagal": 82,
+    "tahan_o2o": 8
+  }
+}

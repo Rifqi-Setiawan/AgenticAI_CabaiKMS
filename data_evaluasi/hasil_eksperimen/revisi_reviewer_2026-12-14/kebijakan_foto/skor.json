@@ -1,0 +1,304 @@
+{
+  "cek_reproduksi": {
+    "cocok": 759,
+    "total": 759
+  },
+  "per_set": {
+    "pvt40_netral": {
+      "produksi τ=0.85": {
+        "foto": 120,
+        "tautan": 22,
+        "benar": 8,
+        "salah": 14,
+        "known": 57
+      },
+      "produksi τ=0.9": {
+        "foto": 120,
+        "tautan": 5,
+        "benar": 1,
+        "salah": 4,
+        "known": 57
+      },
+      "produksi τ=0.95": {
+        "foto": 120,
+        "tautan": 2,
+        "benar": 0,
+        "salah": 2,
+        "known": 57
+      },
+      "dua sinyal": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      },
+      "review saja": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      }
+    },
+    "pvt40_benar": {
+      "produksi τ=0.85": {
+        "foto": 120,
+        "tautan": 15,
+        "benar": 11,
+        "salah": 4,
+        "known": 57
+      },
+      "produksi τ=0.9": {
+        "foto": 120,
+        "tautan": 11,
+        "benar": 11,
+        "salah": 0,
+        "known": 57
+      },
+      "produksi τ=0.95": {
+        "foto": 120,
+        "tautan": 11,
+        "benar": 11,
+        "salah": 0,
+        "known": 57
+      },
+      "dua sinyal": {
+        "foto": 120,
+        "tautan": 11,
+        "benar": 11,
+        "salah": 0,
+        "known": 57
+      },
+      "review saja": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      }
+    },
+    "pvt40_salah_terdaftar": {
+      "produksi τ=0.85": {
+        "foto": 120,
+        "tautan": 6,
+        "benar": 0,
+        "salah": 6,
+        "known": 57
+      },
+      "produksi τ=0.9": {
+        "foto": 120,
+        "tautan": 6,
+        "benar": 0,
+        "salah": 6,
+        "known": 57
+      },
+      "produksi τ=0.95": {
+        "foto": 120,
+        "tautan": 6,
+        "benar": 0,
+        "salah": 6,
+        "known": 57
+      },
+      "dua sinyal": {
+        "foto": 120,
+        "tautan": 6,
+        "benar": 0,
+        "salah": 6,
+        "known": 57
+      },
+      "review saja": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      }
+    },
+    "pvt_tertutup": {
+      "produksi τ=0.85": {
+        "foto": 120,
+        "tautan": 17,
+        "benar": 7,
+        "salah": 10,
+        "known": 57
+      },
+      "produksi τ=0.9": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      },
+      "produksi τ=0.95": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      },
+      "dua sinyal": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      },
+      "review saja": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      }
+    },
+    "pvt_terlihat": {
+      "produksi τ=0.85": {
+        "foto": 120,
+        "tautan": 37,
+        "benar": 24,
+        "salah": 13,
+        "known": 57
+      },
+      "produksi τ=0.9": {
+        "foto": 120,
+        "tautan": 20,
+        "benar": 14,
+        "salah": 6,
+        "known": 57
+      },
+      "produksi τ=0.95": {
+        "foto": 120,
+        "tautan": 8,
+        "benar": 5,
+        "salah": 3,
+        "known": 57
+      },
+      "dua sinyal": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      },
+      "review saja": {
+        "foto": 120,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 57
+      }
+    },
+    "commons": {
+      "produksi τ=0.85": {
+        "foto": 105,
+        "tautan": 20,
+        "benar": 17,
+        "salah": 3,
+        "known": 21
+      },
+      "produksi τ=0.9": {
+        "foto": 105,
+        "tautan": 11,
+        "benar": 10,
+        "salah": 1,
+        "known": 21
+      },
+      "produksi τ=0.95": {
+        "foto": 105,
+        "tautan": 8,
+        "benar": 8,
+        "salah": 0,
+        "known": 21
+      },
+      "dua sinyal": {
+        "foto": 105,
+        "tautan": 7,
+        "benar": 7,
+        "salah": 0,
+        "known": 21
+      },
+      "review saja": {
+        "foto": 105,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 21
+      }
+    },
+    "indonesia": {
+      "produksi τ=0.85": {
+        "foto": 54,
+        "tautan": 39,
+        "benar": 36,
+        "salah": 3,
+        "known": 48
+      },
+      "produksi τ=0.9": {
+        "foto": 54,
+        "tautan": 25,
+        "benar": 25,
+        "salah": 0,
+        "known": 48
+      },
+      "produksi τ=0.95": {
+        "foto": 54,
+        "tautan": 18,
+        "benar": 18,
+        "salah": 0,
+        "known": 48
+      },
+      "dua sinyal": {
+        "foto": 54,
+        "tautan": 11,
+        "benar": 11,
+        "salah": 0,
+        "known": 48
+      },
+      "review saja": {
+        "foto": 54,
+        "tautan": 0,
+        "benar": 0,
+        "salah": 0,
+        "known": 48
+      }
+    }
+  },
+  "total_berpasangan": {
+    "produksi τ=0.85": {
+      "tautan": 43,
+      "benar": 19,
+      "salah": 24,
+      "known": 171,
+      "foto": 360
+    },
+    "produksi τ=0.9": {
+      "tautan": 22,
+      "benar": 12,
+      "salah": 10,
+      "known": 171,
+      "foto": 360
+    },
+    "produksi τ=0.95": {
+      "tautan": 19,
+      "benar": 11,
+      "salah": 8,
+      "known": 171,
+      "foto": 360
+    },
+    "dua sinyal": {
+      "tautan": 17,
+      "benar": 11,
+      "salah": 6,
+      "known": 171,
+      "foto": 360
+    },
+    "review saja": {
+      "tautan": 0,
+      "benar": 0,
+      "salah": 0,
+      "known": 171,
+      "foto": 360
+    }
+  }
+}

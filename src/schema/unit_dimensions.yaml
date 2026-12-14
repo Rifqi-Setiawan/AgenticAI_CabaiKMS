@@ -1,0 +1,42 @@
+# Satuan dan dimensi untuk pemeriksaan satuan sebelum penulisan (D31, revisi reviewer v29 R1.5).
+#
+# units: token satuan (huruf kecil, tanpa spasi) -> dimensi. Token dicocokkan setelah normalisasi
+#   (cm^2/cm2/cm² -> cm2, gr -> g). Satuan yang tidak tercantum dianggap "tidak dikenal" dan tidak memicu review.
+# label_keywords: kata pada label (template, baris akuisisi, atau header sumber) yang menyiratkan dimensi.
+#   Dipakai untuk menangkap header yang satuannya bertentangan dengan maknanya, mis. "Bobot 1000 biji (cm)".
+# Komoditas lain cukup mengubah berkas ini; kode tidak menyimpan daftar satuan sendiri.
+
+units:
+  um: panjang
+  mm: panjang
+  cm: panjang
+  m: panjang
+  mm2: luas
+  cm2: luas
+  m2: luas
+  ha: luas
+  mg: massa
+  g: massa
+  kg: massa
+  ton: massa
+  hari: waktu
+  hst: waktu
+  minggu: waktu
+  bulan: waktu
+  tahun: waktu
+  day: waktu
+  days: waktu
+  week: waktu
+  weeks: waktu
+  month: waktu
+  months: waktu
+  "%": persen
+  persen: persen
+  c: suhu
+  brix: brix
+
+label_keywords:
+  panjang: [panjang, lebar, tinggi, diameter, keliling, tebal, length, width, height, circumference, thickness]
+  luas: [luas, area]
+  massa: [bobot, berat, weight, mass]
+  waktu: [umur, lama, age, days to, duration]

@@ -1,0 +1,48 @@
+{
+  "baris_template": {
+    "persis": 25,
+    "tidak_ada": 29,
+    "dekat": 6
+  },
+  "n_baris": 60,
+  "R02": {
+    "n": 18,
+    "persis": 15,
+    "tidak_ada": 2,
+    "dekat": 1
+  },
+  "N07": {
+    "n": 20,
+    "persis": 17,
+    "dekat": 2,
+    "tidak_ada": 1
+  },
+  "N08": {
+    "n": 9,
+    "persis": 9
+  },
+  "N09": {
+    "n": 24,
+    "persis": 19,
+    "dekat": 3,
+    "tidak_ada": 2
+  },
+  "P01": {
+    "n": 58,
+    "persis": 47,
+    "tidak_ada": 6,
+    "dekat": 5
+  },
+  "B01": {
+    "n": 34,
+    "persis": 18,
+    "tidak_ada": 13,
+    "dekat": 3
+  },
+  "total": {
+    "n": 163,
+    "persis": 125,
+    "tidak_ada": 24,
+    "dekat": 14
+  }
+}

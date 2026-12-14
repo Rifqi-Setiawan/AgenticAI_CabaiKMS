@@ -175,9 +175,9 @@ Yang diuji    - Data lapangan nyata dengan istilah deskriptor IPGRI/UPOV berbaha
               - Berkas mentah tanpa penyesuaian: apakah parser menolaknya dengan aman.
 Output harapan  Karakter fase generatif dipetakan ke baris template; fase vegetatif, karakter bibit, dan "Kedudukan daun"
               NULL (gold 34 bertarget, 33 tanpa pasangan, 1 ambigu). Berkas mentah ditolak parser.
-Hasil aktual  Lihat KETERANGAN_DATA.txt bagian 4 (N_brin_045f153). Ringkas: F1 S4 0,800 (2 rep); recall tinggi
-              (32/34), tetapi 11-14 atribut tanpa pasangan ditulis otomatis (terutama fase vegetatif dan karakter
-              bibit). Berkas mentah ditolak parser di semua rep.
+Hasil aktual  Lihat KETERANGAN_DATA.txt bagian 4 (N_brin_045f153, O_revisi_reviewer_v29). Ringkas: F1 0,816 +- 0,027
+              (3 run, tau 0,6; 0,851 pada tau 0,85); recall tinggi, tetapi 11-14 atribut tanpa pasangan ditulis otomatis
+              (terutama fase vegetatif dan karakter bibit). Berkas mentah ditolak parser di semua rep.
 
 
 #####################################################################

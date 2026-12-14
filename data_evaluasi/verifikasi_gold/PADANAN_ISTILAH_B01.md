@@ -5,6 +5,11 @@ Gold v2 menggantikan usulan v1: makna setiap karakter kini dicek terhadap empat 
 
 ## Sumber rujukan
 
+> **Koreksi 14 Des 2026 (revisi v29):** tiga kutipan UPOV dicek ulang terhadap teks PDF TG/76/9: "attitude of peduncle"
+> menjadi "Flower: attitude of pedicel" (karakteristik 21), "color of corolla" menjadi "Flower: color" (22), dan
+> "Leaf blade: shape" dihapus karena TG/76/9 tidak punya karakteristik itu. Label gold tidak berubah. Padanan standar
+> untuk semua baris template ada di `jangkar_deskriptor_template.csv`.
+
 1. **Legenda kode BRIN** (sheet "Kode scoring karakter kualitati" di berkas asli). Definisi singkat dan skala skornya
    (0/3/5/7, 0/1, istilah Inggris seperti Glabrous, Rotate, Dentate, Annular constriction) mengikuti IPGRI 1995.
 2. **IPGRI, AVRDC, CATIE (1995).** *Descriptors for Capsicum (Capsicum spp.)*. International Plant Genetic Resources
@@ -96,11 +101,11 @@ daun (kasap/halus, padanan UPOV blistering). Tetapi bulu bisa membuat daun teras
 | 51 | Warna daun | ONE_TO_ONE | `warna_daun` | H | N | IPGRI 1995 7.1.2.14 Leaf colour |
 | 52 | Bentuk ujung daun | ONE_TO_ONE | `bentuk_ujung_daun` | H | N | deskripsi varietas |
 | 53 | Bentuk pangkal daun | ONE_TO_ONE | `bentuk_pangkal_daun` | H | N | deskripsi varietas |
-| 54 | Bentuk daun | ONE_TO_ONE | `bentuk_daun` | H | N | IPGRI 1995 7.1.2.15 Leaf shape; UPOV TG/76/9 Leaf blade: shape |
+| 54 | Bentuk daun | ONE_TO_ONE | `bentuk_daun` | H | N | IPGRI 1995 7.1.2.15 Leaf shape |
 | 55 | Tepi daun | ONE_TO_ONE | `tepi_daun` | H | N | IPGRI 1995 7.1.2.16 Lamina margin |
 | 56 | Kedudukan daun | NO_MATCH | `-` | M | Y | IPGRI/UPOV: tidak ada; filotaksis (morfologi tumbuhan) |
-| 57 | Posisi bunga | ONE_TO_ONE | `posisi_bunga` | H | N | IPGRI 1995 7.2.1.3 Flower position; UPOV TG/76/9 Flower: attitude of peduncle |
-| 58 | Warna mahkota bunga | ONE_TO_ONE | `warna_mahkota` | H | N | IPGRI 1995 7.2.1.4 Corolla colour; UPOV TG/76/9 Flower: color of corolla |
+| 57 | Posisi bunga | ONE_TO_ONE | `posisi_bunga` | H | N | IPGRI 1995 7.2.1.3 Flower position; UPOV TG/76/9 Flower: attitude of pedicel |
+| 58 | Warna mahkota bunga | ONE_TO_ONE | `warna_mahkota` | H | N | IPGRI 1995 7.2.1.4 Corolla colour; UPOV TG/76/9 Flower: color |
 | 59 | Warna bercak mahkota | NO_MATCH | `-` | H | N | IPGRI 1995 7.2.1.5 Corolla spot colour |
 | 60 | Bentuk mahkota bunga | ONE_TO_ONE | `bentuk_bunga` | H | N | IPGRI 1995 7.2.1.6 Corolla shape |
 | 61 | Warna Kepala putik | NO_MATCH | `-` | H | N | istilah: stigma |

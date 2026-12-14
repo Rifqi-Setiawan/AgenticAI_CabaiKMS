@@ -295,6 +295,8 @@ Penemuan sel dilakukan secara sparse terhadap sel openpyxl yang benar-benar teri
 
 Tidak ada konversi satuan otomatis, penghitungan rerata, penerjemahan warna bebas ke kode RHS, atau penyusunan koordinat `Lokasi` secara terstruktur. Nilai ambigu dapat dipertahankan dengan catatan. Untuk write `AUTO_ACCEPT`, runner mempertahankan catatan tersebut pada provenance sel dan `error_trace`; catatan informasional tidak mengubah write menjadi `REVIEW`.
 
+**Gerbang tulis D31.** Sebelum ditulis, setiap mapping `AUTO_ACCEPT` dicek satuannya (`unit_check.py`, kamus `src/schema/unit_dimensions.yaml`): satuan header/nilai yang berdimensi lain, satuan berbeda pada dimensi sama (mm ke baris cm), header yang bertentangan dengan labelnya, atau nilai jauh di luar rentang contoh baris menjadi `REVIEW` dengan kode di `acceptance_reason`. Tidak ada konversi otomatis. Nilai ke baris akuisisi yang belum disetujui kurator juga menjadi `REVIEW` dan ditulis lewat replay setelah disetujui (D31).
+
 ## 6. Kontrak data dan hasil
 
 | Struktur | Field penting dan arti |
@@ -380,6 +382,8 @@ Jika environment sudah tersedia, gunakan terlebih dahulu; jangan membuat ulang a
 | `GOOGLE_DRIVE_FOLDER_ID` | Folder default bagi `list_images()` | Boleh ID/URL; UI tetap perlu input folder secara eksplisit |
 | `CABAI_KMS_TEXT_RPM` | Batas attempt provider schema-matching per menit | Kosong/tidak ada: disabled; wajib angka positif bila diisi |
 | `CABAI_KMS_VISION_RPM` | Batas attempt provider klasifikasi vision per menit | Kosong/tidak ada: disabled; wajib angka positif bila diisi |
+| `KMS_UNIT_CHECK` | Cek satuan/rentang sebelum write `AUTO_ACCEPT` (D31) | Nyala; `0` mematikan (reproduksi hasil sebelum D31) |
+| `KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL` | Nilai ke baris akuisisi menunggu persetujuan kurator (D31) | Nyala; `0` = perilaku D25/D26 (ditulis langsung) |
 
 `CHROMA_PERSIST_DIR` dari contoh konfigurasi lama **tidak dibaca kode** dan telah dihapus dari `.env.example`. Default sebenarnya adalah `data/.chroma/`, ditentukan di `indexing.py`. API indexing/retrieval menerima parameter lokasi penyimpanan; UI tidak menyediakan pengaturan lokasi tersebut.
 
@@ -713,10 +717,10 @@ Batas implementasi saat ini:
 7. **Observability tetap lokal dan sederhana.** Trace mencakup terminal provider failure, note normalisasi, dan alasan vision non-write, tetapi belum merupakan distributed tracing atau event system persisten.
 8. **Pengenalan varietas dari foto masih lemah untuk varietas yang mirip.** Pada foto PVT kecil dengan kartu nama tertutup Top-1 hanya 0,175; ambang AUTO_LINK 0,85 belum aman untuk foto seperti itu. Nama file yang menyebut varietas tidak terdaftar belum dipakai sebagai sinyal CANDIDATE.
 9. **Lokasi belum disusun sesuai rancangan komposit.** Pemetaan beberapa atribut ke `Lokasi` baru menggabungkan nilai, belum merakit nama/koordinat/elevasi dengan semantik khusus.
-10. **Skema dinamis belum aman sepenuhnya.** Penggabungan oleh akuisisi melewati verifier dan ambang, baris akuisisi dipakai sebelum disetujui kurator, dan duplikat baris template belum dideteksi (lihat evaluasi 17 Nov 2026).
-11. **Gold diverifikasi oleh satu penulis.** Anotasi ulang buta mengukur konsistensi intra-anotator (kappa 0,97), bukan validitas independen; anotator pakar independen belum ada. Evaluasi memakai harness yang memanggil fungsi pipeline produksi, sehingga unduhan Drive, commit KMS, dan replay koreksi kurator belum dievaluasi.
+10. **Skema dinamis belum aman sepenuhnya.** Sejak D31 nilai ke baris akuisisi menunggu persetujuan kurator, tetapi duplikat semantik terhadap baris template baru dicek lewat kecocokan label persis, dan belum ada revert per run untuk nilai yang sudah di-commit ke KMS (riwayat perubahan sudah append-only).
+11. **Gold diverifikasi oleh satu penulis.** Anotasi ulang buta mengukur konsistensi intra-anotator (kappa 0,97), bukan validitas independen; anotator pakar independen belum ada. Revisi v29 menambah jangkar deskriptor IPGRI/UPOV, panel anotator LLM lintas keluarga, dan analisis sensitivitas gold B01 sebagai pengganti sementara. Hasil panel (14 Des 2026, Claude Haiku 5.5 dan GPT-4o): kappa terhadap referensi 0,77-0,84 (P01) dan 0,65-0,74 (B01); 17 butir yang disanggah kedua model semuanya bertahan setelah adjudikasi terhadap deskriptor (lihat `SKOR METRIKS EVALUASI.md` 6.15). Evaluasi memakai harness yang memanggil fungsi pipeline produksi, sehingga unduhan Drive, commit KMS, dan replay koreksi kurator belum dievaluasi.
 12. **Belum siap produksi.** Belum tersedia lockfile dependensi, autentikasi aplikasi, job queue, isolation per pengguna untuk review/checkpoint, kebijakan retensi, deployment teruji, dan monitoring layanan.
-13. **Gateway LLM hanya bisa diakses dari Indonesia (D28).** Run yang memanggil LLM harus dijalankan dari PC; dari VPS hanya skor dan pembanding tanpa LLM.
+13. **Cek satuan D31 hanya mengenali satuan di kamus `unit_dimensions.yaml`.** Satuan lain lolos tanpa tanda; rentang nilai hanya untuk baris yang contoh nilainya numerik.
 
 Prioritas lanjutan yang masuk akal adalah kampanye anotasi nyata dan evaluasi terukur, perluasan parser yang tervalidasi di luar parity legacy, persistensi review/checkpoint multi-user, serta hardening deployment dan monitoring. Perubahan semantik penelitian tetap perlu keputusan pemilik proyek.
 

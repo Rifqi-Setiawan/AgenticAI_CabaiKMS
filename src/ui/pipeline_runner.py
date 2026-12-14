@@ -48,7 +48,8 @@ from src.agents.schema_matching.mapping_verifier import (
 )
 from src.agents.schema_matching.normalize import normalize
 from src.agents.schema_matching import review_queue
-from src.agents.schema_matching.review_queue import AcceptanceStatus, decide_mapping_acceptance
+from src.agents.schema_matching.review_queue import AcceptanceStatus, MappingAcceptance, decide_mapping_acceptance
+from src.agents.schema_matching import unit_check
 from src.agents.schema_matching.retrieval import (
     DEFAULT_K,
     MAX_K,
@@ -79,6 +80,7 @@ from src.agents.schema_matching import acquisition
 from src.schema.dynamic import (
     ExtensionAlias,
     ExtensionRow,
+    acquired_rows_require_approval,
     build_run_schema,
     collection_name_for,
     dynamic_schema_enabled,
@@ -208,6 +210,35 @@ def _load_extension_rows_for_run() -> tuple[tuple[ExtensionRow, ...], tuple[Exte
         return tuple(rows), tuple(aliases), None
     except Exception as exc:  # noqa: BLE001 - degrade to the template, but say so
         return (), (), f"PERINGATAN: baris skema dinamis tidak dapat dimuat ({type(exc).__name__}); memakai template saja"
+
+
+def _write_gate(
+    attr: Any,
+    grouped: dict,
+    target_row: Any,
+    *,
+    ext_status: dict[str, str],
+    require_approval: bool,
+    check_units: bool,
+) -> str | None:
+    """D31: the reason an otherwise AUTO_ACCEPT mapping must still go to curator review, or None.
+
+    1. approve-before-use: the target is an acquired row that a curator has not approved yet;
+    2. unit/magnitude check (unit_check.py): source units or values disagree with the target row.
+    """
+    if require_approval:
+        status = ext_status.get(target_row.canonical_key)
+        if status is not None and status != "approved":
+            return (
+                f"ACQUIRED_ROW_PENDING_APPROVAL: baris akuisisi {target_row.canonical_key!r} berstatus {status}; "
+                "nilai ditahan sampai kurator menyetujui baris"
+            )
+    if check_units:
+        raw = [item.raw_value for contributions in grouped.values() for item in contributions]
+        result = unit_check.check_attribute_units(attr.display_name, raw, target_row)
+        if not result.ok:
+            return f"{result.code}: {result.reason}"
+    return None
 
 
 def _retrieve_with_header_fallback(
@@ -421,6 +452,10 @@ def _run_tabular_stage_impl(
     verifier_counts = {status: 0 for status in MappingVerificationStatus}
     n_hard_blocked = 0
     acquire_enabled = dynamic_schema_enabled()
+    require_approval = acquired_rows_require_approval()
+    check_units = unit_check.unit_check_enabled()
+    ext_status = {row.canonical_key: row.status for row in ext_rows}
+    n_gated = 0
     acq_candidates: list[acquisition.Candidate] = []
     acq_info: dict[int, dict] = {}
 
@@ -595,6 +630,16 @@ def _run_tabular_stage_impl(
         mapping_rows.append(mapping_row)
 
         grouped = group_attribute_contributions_by_variety(attr, position_to_variety)
+        if acceptance.status is AcceptanceStatus.AUTO_ACCEPT and target_row is not None:
+            gate_reason = _write_gate(
+                attr, grouped, target_row, ext_status=ext_status,
+                require_approval=require_approval, check_units=check_units,
+            )
+            if gate_reason is not None:
+                n_gated += 1
+                acceptance = MappingAcceptance(AcceptanceStatus.REVIEW, gate_reason)
+                mapping_row["acceptance_status"] = acceptance.status.value
+                mapping_row["acceptance_reason"] = acceptance.reason
         acq_index = None
         if (
             acquire_enabled
@@ -769,14 +814,33 @@ def _run_tabular_stage_impl(
                 if target_row is not None:
                     mapping_row["acquisition_status"] = f"MERGED_TO:{target_row.canonical_key}"
                 reason_text = "ACQUIRED_DUPLICATE_OF_EXISTING (provisional)"
+            binding = {"schema_version": schema.schema_version, "template_hash": schema.template_hash}
             if target_row is None:
                 deferred = info.get("enqueue")
                 if deferred is not None:
                     enqueue_call, review_reason = deferred
-                    mapping_row["review_item_id"] = enqueue_call().item_id
+                    mapping_row["review_item_id"] = enqueue_call(**binding).item_id
                     state.update(review_queue.append_error_trace(state, review_reason))
                 if outcome.note:
                     state.update(review_queue.append_error_trace(state, f"akuisisi {attr.display_name!r}: {outcome.status} {outcome.note}"))
+                continue
+            if require_approval:
+                # D31 approve-before-use: the row exists (provisional) but its values wait for the curator; after
+                # approval the review item is replayed deterministically into the row, without a model call.
+                hold_reason = f"{reason_text}: menunggu persetujuan kurator (D31)"
+                mapping_row.update({
+                    "predicted_row": target_row.id, "proposed_target_canonical_key": target_row.canonical_key,
+                    "predicted_label": target_row.label, "target_domain": target_row.domain,
+                    "acceptance_status": AcceptanceStatus.REVIEW.value,
+                    "acceptance_reason": hold_reason, "canonical_write": False,
+                })
+                deferred = info.get("enqueue")
+                if deferred is not None:
+                    enqueue_call, _ = deferred
+                    mapping_row["review_item_id"] = enqueue_call(
+                        reason=hold_reason, proposed_canonical_key=target_row.canonical_key, **binding,
+                    ).item_id
+                    state.update(review_queue.append_error_trace(state, f"{attr.display_name!r}: {hold_reason}"))
                 continue
             mapping_row.update({
                 "predicted_row": target_row.id, "proposed_target_canonical_key": target_row.canonical_key,
@@ -812,6 +876,12 @@ def _run_tabular_stage_impl(
                 n_acquired += 1
         n_no_write -= n_acquired
         n_auto_accept += n_acquired
+        if new_rows:
+            # Items queued before acquisition carry the pre-acquisition schema; replay needs the final one.
+            review_queue.rebind_pending_schema(
+                run_id, schema_version=schema.schema_version, template_hash=schema.template_hash,
+                queue_path=review_queue_path,
+            )
         agent_status["acquisition"] = f"{len(acq_candidates)} kandidat: " + ", ".join(
             f"{status}={sum(o.status == status for o in outcomes)}"
             for status in ("NEW_ROW", "DUPLICATE_OF", "REJECTED_BEFORE", "NOT_CHARACTERISTIC", "FAILED")
@@ -821,6 +891,10 @@ def _run_tabular_stage_impl(
         f"selesai — {len(mapping_rows)} atribut: {n_auto_accept} AUTO_ACCEPT, "
         f"{n_review} REVIEW, {n_no_write} NO_WRITE; methods: "
         f"{n_exact_name} exact_name, {n_retrieve_rerank} retrieve_rerank"
+    )
+    agent_status["write_gate"] = (
+        f"D31: {n_gated} AUTO_ACCEPT ditahan ke review (cek satuan={'on' if check_units else 'off'}, "
+        f"approve-before-use={'on' if require_approval else 'off'})"
     )
     if not retrieval_initialized:
         agent_status["retrieval"] = (

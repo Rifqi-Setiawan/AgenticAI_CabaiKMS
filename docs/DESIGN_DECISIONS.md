@@ -472,3 +472,54 @@ mapping problems that sit above "which variant is this":
 - **Keputusan:** gateway hanya jalur akses ke model; 9Router dan Gater diperlakukan setara dan hasilnya tidak dibedakan. Model dicatat sebagai Gemini 3.8 Flash dengan tingkat penalaran (teks medium, visi high), bukan nama rute gateway. Default `NINEROUTER_BASE_URL` menjadi Gater; variabel opsional baru `NINEROUTER_REASONING_EFFORT` (low/medium/high, evaluasi memakai medium) dikirim ke panggilan teks dan dicatat di `provider_trace`. Kosong berarti tidak dikirim.
 - **Perbaikan keandalan:** galat gateway sementara (503, 504, koneksi putus) dibungkus Instructor sebagai `InstructorRetryException`, sehingga dulu dianggap galat permanen dan tidak diulang. `provider_failures.py` kini membuka pembungkus itu sebelum klasifikasi, jadi galat sementara diulang sesuai `run_with_retry` (3 kali). Tes: `test_transient_error_wrapped_by_instructor_stays_retryable`.
 - **Menggantikan:** bagian gateway dan model di D28. Run dari VPS tidak lagi terhalang geoblok.
+
+## (ad) D31: gerbang tulis sebelum KMS — cek satuan dan persetujuan baris baru (14 Des 2026) [FINAL]
+
+- **Konteks:** review konferensi atas paper v28. R1.5: satuan sumber yang salah diterima tanpa pemeriksaan.
+  R1.3: hanya 56 dari 70 baris baru lolos keempat kriteria manual, padahal baris itu langsung dipakai workbook
+  berikutnya. User menyetujui rekomendasi implementasi pada 14 Des 2026.
+- **Keputusan 1, cek satuan (`KMS_UNIT_CHECK`, default nyala, `0` mematikan):** setiap mapping AUTO_ACCEPT dicek
+  `src/agents/schema_matching/unit_check.py` sebelum ditulis. Satuan dan dimensi baris diturunkan dari contoh nilai
+  baris pada template (atau baris akuisisi), bukan dari daftar per baris; kamus satuan dan kata kunci label ada di
+  `src/schema/unit_dimensions.yaml`. Kode tolak, dalam urutan pemeriksaan:
+  - `UNIT_LABEL_CONFLICT`: satuan di header berdimensi lain dari kata label (mis. "luas daun (cm)").
+  - `UNIT_INCOMPATIBLE`: satuan nilai atau header berdimensi lain dari baris tujuan.
+  - `UNIT_DIFFERENT`: dimensi sama tetapi satuan berbeda (mm ke baris cm). Tidak ada konversi otomatis: kurator yang
+    memutuskan, sesuai prinsip normalisasi deterministik tanpa mengubah nilai.
+  - `VALUE_OUT_OF_RANGE`: nilai numerik tanpa satuan di luar 1/5 sampai 5 kali rentang contoh baris.
+  Mapping yang tertandai menjadi REVIEW dengan kode di `acceptance_reason`; nilai sumber tidak diubah.
+- **Keputusan 2, approve-before-use (`KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL`, default nyala, `0` = perilaku D25/D26):**
+  - Nilai hasil akuisisi (NEW_ROW dan MERGED_TO/duplikat) tidak ditulis pada run yang membuat baris. Barisnya tetap
+    dibuat (status provisional), nilainya masuk antrean review dengan kunci usulan baris itu.
+  - Mapping AUTO_ACCEPT dari run lain ke baris akuisisi yang belum `approved` juga menjadi REVIEW
+    (`ACQUIRED_ROW_PENDING_APPROVAL`).
+  - Setelah kurator menyetujui, replay deterministik menulis nilainya tanpa panggilan model.
+  - Perbaikan ikutan: item review yang diantrekan sebelum akuisisi kini di-rebind ke skema akhir run
+    (`review_queue.rebind_pending_schema`); sebelumnya replay item itu gagal karena versi skema berbeda.
+- **Bukti (tanpa LLM):** replay offline cek satuan pada semua run yang ada (`data_evaluasi/hasil_eksperimen/
+  revisi_reviewer_2026-12-14/cek_satuan/`): R02, N07, N08, N09, dan P01 tidak tertandai sama sekali; B01 tertandai
+  12 dan 14 mapping per ulangan, 10 di antaranya pemetaan benar yang menulis nilai mm ke baris bersatuan cm.
+  Kontrafaktual approve-before-use pada evaluasi 17 Nov 2026 (`.../approve_before_use/`) menahan 271 dari 397
+  tulisan adaptif, 82 di antaranya ke baris yang gagal cek manual.
+- **Pencatatan biaya:** `provider_trace` teks kini menyimpan `usage` (token prompt, completion, total, reasoning)
+  bila gateway melaporkannya, untuk mengukur biaya per workbook (R1.8).
+- **Reproduksi hasil lama:** run evaluasi pembanding (konfigurasi sama dengan v28) memakai `KMS_UNIT_CHECK=0` dan
+  `KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL=0`.
+- **Menggantikan:** bagian D25/D26 yang menulis nilai akuisisi langsung pada run yang sama.
+
+## (ae) D32: verifikasi referensi tanpa pakar — jangkar deskriptor dan panel LLM buta (14 Des 2026) [FINAL]
+
+- **Konteks:** R1.6 meminta pakar independen memverifikasi referensi dan baris baru. Dalam masa revisi hanya penulis
+  yang tersedia (keputusan user 14 Des 2026), sehingga referensi dibuat dapat diaudit tanpa penulis.
+- **Keputusan:** (a) setiap baris template dijangkarkan ke deskriptor IPGRI *Capsicum* 1995 dan UPOV TG/76/9
+  (`data_evaluasi/verifikasi_gold/jangkar_deskriptor_template.csv`); (b) dua LLM dari keluarga selain Gemini menilai
+  semua butir P01/B01 dan 70 baris baru secara buta dengan pedoman tertulis (`skrip/revisi_panel_llm.py`); butir yang
+  disanggah KEDUA model diadjudikasi terhadap jangkar dan alasannya dicatat per butir; (c) sensitivitas B01 terhadap
+  aturan fase pertumbuhan; (d) referensi, jangkar, dan keluaran panel dirilis.
+- **Model panel:** `cc/claude-haiku-5-5` dan `gh/gpt-4o` (gpt-4o-2024-11-20) lewat 9Router, atas instruksi user, karena
+  keduanya di Gater terus `CAPACITY`/`RATE_LIMIT` pada 14 Des. 111 jawaban percobaan dengan gpt-6-luna/deepseek
+  dibatalkan dan tidak dipakai. Nama gateway tidak disebut di paper (D30). Jawaban kosong diulang sampai 5 putaran;
+  sisanya dihitung tidak menjawab.
+- **Hasil:** lihat `SKOR METRIKS EVALUASI.md` 6.15. Semua 17 butir sengketa bertahan; baris baru dinilai lebih longgar
+  oleh model (64 dan 68 dari 70 lolos, penulis 56).
+- **Batas:** panel LLM bukan pengganti pakar; validasi oleh pemulia BRIN tetap pekerjaan lanjut (paper, Limitations).

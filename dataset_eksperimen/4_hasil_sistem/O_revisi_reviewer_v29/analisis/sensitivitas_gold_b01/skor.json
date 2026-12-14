@@ -1,0 +1,248 @@
+{
+  "hasil": [
+    {
+      "run": "2026-12-13",
+      "rep": 2,
+      "tau": 0.6,
+      "ketat": {
+        "tau": 0.6,
+        "n": 67,
+        "target": 34,
+        "ditulis": 43,
+        "benar": 32,
+        "salah": 11,
+        "precision": 0.7441860465116279,
+        "recall": 0.9411764705882353,
+        "f1": 0.8311688311688312,
+        "coverage": 0.6417910447761194,
+        "coverage_norm": 0.9411764705882353,
+        "coverage_maks": 0.5074626865671642,
+        "risk": 0.2558139534883721,
+        "review": 24
+      },
+      "longgar": {
+        "tau": 0.6,
+        "n": 67,
+        "target": 39,
+        "ditulis": 43,
+        "benar": 37,
+        "salah": 6,
+        "precision": 0.8604651162790697,
+        "recall": 0.9487179487179487,
+        "f1": 0.9024390243902439,
+        "coverage": 0.6417910447761194,
+        "coverage_norm": 0.9487179487179487,
+        "coverage_maks": 0.582089552238806,
+        "risk": 0.13953488372093026,
+        "review": 24
+      }
+    },
+    {
+      "run": "2026-12-13",
+      "rep": 2,
+      "tau": 0.85,
+      "ketat": {
+        "tau": 0.85,
+        "n": 67,
+        "target": 34,
+        "ditulis": 37,
+        "benar": 31,
+        "salah": 6,
+        "precision": 0.8378378378378378,
+        "recall": 0.9117647058823529,
+        "f1": 0.8732394366197184,
+        "coverage": 0.5522388059701493,
+        "coverage_norm": 0.9117647058823529,
+        "coverage_maks": 0.5074626865671642,
+        "risk": 0.16216216216216217,
+        "review": 30
+      },
+      "longgar": {
+        "tau": 0.85,
+        "n": 67,
+        "target": 39,
+        "ditulis": 37,
+        "benar": 36,
+        "salah": 1,
+        "precision": 0.972972972972973,
+        "recall": 0.9230769230769231,
+        "f1": 0.9473684210526315,
+        "coverage": 0.5522388059701493,
+        "coverage_norm": 0.9230769230769231,
+        "coverage_maks": 0.582089552238806,
+        "risk": 0.027027027027026973,
+        "review": 30
+      }
+    },
+    {
+      "run": "2026-12-13",
+      "rep": 3,
+      "tau": 0.6,
+      "ketat": {
+        "tau": 0.6,
+        "n": 67,
+        "target": 34,
+        "ditulis": 45,
+        "benar": 31,
+        "salah": 14,
+        "precision": 0.6888888888888889,
+        "recall": 0.9117647058823529,
+        "f1": 0.7848101265822784,
+        "coverage": 0.6716417910447762,
+        "coverage_norm": 0.9117647058823529,
+        "coverage_maks": 0.5074626865671642,
+        "risk": 0.3111111111111111,
+        "review": 22
+      },
+      "longgar": {
+        "tau": 0.6,
+        "n": 67,
+        "target": 39,
+        "ditulis": 45,
+        "benar": 36,
+        "salah": 9,
+        "precision": 0.8,
+        "recall": 0.9230769230769231,
+        "f1": 0.8571428571428571,
+        "coverage": 0.6716417910447762,
+        "coverage_norm": 0.9230769230769231,
+        "coverage_maks": 0.582089552238806,
+        "risk": 0.19999999999999996,
+        "review": 22
+      }
+    },
+    {
+      "run": "2026-12-13",
+      "rep": 3,
+      "tau": 0.85,
+      "ketat": {
+        "tau": 0.85,
+        "n": 67,
+        "target": 34,
+        "ditulis": 35,
+        "benar": 29,
+        "salah": 6,
+        "precision": 0.8285714285714286,
+        "recall": 0.8529411764705882,
+        "f1": 0.8405797101449276,
+        "coverage": 0.5223880597014925,
+        "coverage_norm": 0.8529411764705882,
+        "coverage_maks": 0.5074626865671642,
+        "risk": 0.17142857142857137,
+        "review": 32
+      },
+      "longgar": {
+        "tau": 0.85,
+        "n": 67,
+        "target": 39,
+        "ditulis": 35,
+        "benar": 34,
+        "salah": 1,
+        "precision": 0.9714285714285714,
+        "recall": 0.8717948717948718,
+        "f1": 0.9189189189189189,
+        "coverage": 0.5223880597014925,
+        "coverage_norm": 0.8717948717948718,
+        "coverage_maks": 0.582089552238806,
+        "risk": 0.02857142857142858,
+        "review": 32
+      }
+    },
+    {
+      "run": "2026-12-14",
+      "rep": 1,
+      "tau": 0.6,
+      "ketat": {
+        "tau": 0.6,
+        "n": 67,
+        "target": 34,
+        "ditulis": 43,
+        "benar": 32,
+        "salah": 11,
+        "precision": 0.7441860465116279,
+        "recall": 0.9411764705882353,
+        "f1": 0.8311688311688312,
+        "coverage": 0.6417910447761194,
+        "coverage_norm": 0.9411764705882353,
+        "coverage_maks": 0.5074626865671642,
+        "risk": 0.2558139534883721,
+        "review": 24
+      },
+      "longgar": {
+        "tau": 0.6,
+        "n": 67,
+        "target": 39,
+        "ditulis": 43,
+        "benar": 37,
+        "salah": 6,
+        "precision": 0.8604651162790697,
+        "recall": 0.9487179487179487,
+        "f1": 0.9024390243902439,
+        "coverage": 0.6417910447761194,
+        "coverage_norm": 0.9487179487179487,
+        "coverage_maks": 0.582089552238806,
+        "risk": 0.13953488372093026,
+        "review": 24
+      }
+    },
+    {
+      "run": "2026-12-14",
+      "rep": 1,
+      "tau": 0.85,
+      "ketat": {
+        "tau": 0.85,
+        "n": 67,
+        "target": 34,
+        "ditulis": 35,
+        "benar": 29,
+        "salah": 6,
+        "precision": 0.8285714285714286,
+        "recall": 0.8529411764705882,
+        "f1": 0.8405797101449276,
+        "coverage": 0.5223880597014925,
+        "coverage_norm": 0.8529411764705882,
+        "coverage_maks": 0.5074626865671642,
+        "risk": 0.17142857142857137,
+        "review": 32
+      },
+      "longgar": {
+        "tau": 0.85,
+        "n": 67,
+        "target": 39,
+        "ditulis": 35,
+        "benar": 34,
+        "salah": 1,
+        "precision": 0.9714285714285714,
+        "recall": 0.8717948717948718,
+        "f1": 0.9189189189189189,
+        "coverage": 0.5223880597014925,
+        "coverage_norm": 0.8717948717948718,
+        "coverage_maks": 0.582089552238806,
+        "risk": 0.02857142857142858,
+        "review": 32
+      }
+    }
+  ],
+  "diubah": [
+    [
+      "panjang daun (cm) - fase vegetatif",
+      "panjang_daun"
+    ],
+    [
+      "lebar daun (cm) - fase vegetatif",
+      "lebar_daun"
+    ],
+    [
+      "luas daun (cm) - fase vegetatif",
+      "luas_daun"
+    ],
+    [
+      "panjang tangkai daun (cm) - fase vegetatif",
+      "panjang_tangkai_daun"
+    ],
+    [
+      "Tinggi Tanaman (cm) - fase vegetatif",
+      "tinggi_tanaman"
+    ]
+  ]
+}

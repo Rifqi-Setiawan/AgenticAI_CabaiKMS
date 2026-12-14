@@ -166,8 +166,28 @@ def call_ninerouter_text(
         "success": True,
         "failure_kind": None,
         "structured_output_valid": True,
+        **_usage_record(result),
     })
     return result
+
+
+def _usage_record(result: object) -> dict:
+    """Token usage of the final completion, when the gateway reports it (revisi v29, R1.8: cost per workbook).
+
+    Instructor keeps the raw completion on the parsed model as `_raw_response`; contract-repair retries are not
+    included, so this is a lower bound for calls that needed a repair.
+    """
+    raw = getattr(result, "_raw_response", None)
+    usage = getattr(raw, "usage", None)
+    if usage is None:
+        return {}
+    out = {k: getattr(usage, k, None) for k in ("prompt_tokens", "completion_tokens", "total_tokens")}
+    details = getattr(usage, "completion_tokens_details", None)
+    reasoning = getattr(details, "reasoning_tokens", None) if details is not None else None
+    if reasoning is not None:
+        out["reasoning_tokens"] = reasoning
+    out = {k: v for k, v in out.items() if isinstance(v, int)}
+    return {"usage": out} if out else {}
 
 
 def call_with_fallback(

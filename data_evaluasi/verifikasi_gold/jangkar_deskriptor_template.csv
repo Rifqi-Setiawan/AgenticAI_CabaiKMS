@@ -1,0 +1,61 @@
+canonical_key,ipgri_1995,upov_tg76_9,kecocokan,catatan
+habitus,7.1.2.7 Plant growth habit,2 Plant: habit,persis,Contoh template berisi bentuk hidup (perdu/terna); IPGRI/UPOV berisi sikap tumbuh. Lihat PADANAN_ISTILAH_B01.md.
+tinggi_tanaman,7.1.2.6 Plant height [cm],3 Plant: height,persis,
+umur,7.1.2.1 Life cycle,,persis,Contoh semusim/bertahunan = annual/perennial.
+adaptasi_ekologi,,,tidak_ada,Rekomendasi lingkungan tanam dari deskripsi varietas; bukan karakter morfologi.
+batang,7.1.2.5 Stem pubescence,9 Stem: hairiness of nodes,persis,Contoh berbulu/gundul.
+tekstur_daun,,18 Leaf blade: blistering,dekat,Contoh kasap/halus; UPOV mengukur derajat kerutan helai daun.
+warna_daun,7.1.2.14 Leaf colour,13 Leaf blade: intensity of green color,persis,
+panjang_daun,7.1.2.18 Mature leaf length [cm],10 Leaf blade: length,persis,
+lebar_daun,7.1.2.19 Mature leaf width [cm],11 Leaf blade: width,persis,
+luas_daun,,,tidak_ada,Hanya di deskripsi varietas Indonesia.
+panjang_tangkai_daun,,,tidak_ada,Hanya di deskripsi varietas Indonesia.
+warna_pangkal_tangkai_daun_bag_atas,,,tidak_ada,
+warna_pangkal_tangkai_daun_bag_bawah,,,tidak_ada,
+bentuk_ujung_daun,,,tidak_ada,IPGRI 7.1.2.15 hanya bentuk helai keseluruhan.
+bentuk_pangkal_daun,,,tidak_ada,IPGRI 7.1.2.15 hanya bentuk helai keseluruhan.
+bentuk_daun,7.1.2.15 Leaf shape,,persis,TG/76/9 tidak punya karakter bentuk helai (hanya rasio panjang/lebar no. 12).
+tepi_daun,7.1.2.16 Lamina margin,,persis,
+kedudukan_daun,,,tidak_ada,Tata letak daun (bersilang); IPGRI/UPOV tidak punya karakter ini.
+warna_mahkota,7.2.1.4 Corolla colour,22 Flower: color,persis,
+panjang_mahkota,7.2.1.7 Corolla length [cm],,persis,
+lebar_mahkota_bunga,,,tidak_ada,
+jumlah_mahkota_bunga,,,tidak_ada,
+bentuk_bunga,7.2.1.6 Corolla shape,,persis,
+warna_tangkai_putik,,,tidak_ada,
+panjang_putik,,,tidak_ada,IPGRI 7.2.1.12 Stigma exsertion mengukur posisi relatif; bukan panjang.
+warna_kepala_sari,7.2.1.8 Anther colour,23 Flower: anthocyanin coloration of anther,persis,
+warna_tangkai_sari,7.2.1.10 Filament colour,24 Flower: anthocyanin coloration of filament,persis,
+panjang_benangsari,7.2.1.11 Filament length [mm],,dekat,Benang sari = kepala sari + tangkai sari; IPGRI memisahkan panjang antera (7.2.1.9) dan filamen.
+warna_gagang_bunga,,,tidak_ada,
+panjang_gagang_bunga,,,tidak_ada,IPGRI 7.2.2.11 adalah panjang tangkai buah.
+jumlah_gagang_bunga_ruas,7.2.1.2 Number of flowers per axil,,persis,
+posisi_bunga,7.2.1.3 Flower position,21 Flower: attitude of pedicel,persis,
+bentuk_kelopak_bunga,,,tidak_ada,IPGRI 7.2.1.15 Calyx margin adalah karakter tepi; bukan bentuk.
+panjang_kelopak_bunga,,,tidak_ada,
+warna_kelopak_bunga,7.2.1.14 Calyx pigmentation,,dekat,IPGRI menilai ada/tidaknya pigmen; template berisi kode warna RHS.
+kedudukan_kelopak_bunga,,,tidak_ada,
+panjang_buah_muda,7.2.2.8 Fruit length [cm],30 Fruit: length,dekat,Standar mengukur buah masak.
+keliling_buah_muda,,,tidak_ada,Standar memakai lebar/diameter (IPGRI 7.2.2.9; UPOV 31); bukan keliling.
+panjang_tangkai_buah_muda,7.2.2.11 Fruit pedicel length [cm],50 Stalk: length,dekat,Standar mengukur buah masak.
+panjang_kelopak_buah_muda,,,tidak_ada,
+keliling_kelopak_buah_muda,,,tidak_ada,
+bentuk_kelopak_buah_muda,,,tidak_ada,
+bentuk_buah,7.2.2.7 Fruit shape,33 Fruit: shape in longitudinal section,persis,
+warna_buah_muda,7.2.2.3 Fruit colour at intermediate stage,26 Immature fruit: color,persis,
+warna_buah_masak,7.2.2.6 Fruit colour at mature stage,41 Fruit: color,persis,
+posisi_buah_muda,,29 Fruit: attitude,dekat,UPOV tidak membedakan tahap kematangan.
+posisi_buah_masak,,29 Fruit: attitude,persis,
+panjang_tangkai_buah_masak,7.2.2.11 Fruit pedicel length [cm],50 Stalk: length,persis,
+panjang_buah_masak,7.2.2.8 Fruit length [cm],30 Fruit: length,persis,
+keliling_buah_masak,,,tidak_ada,Standar memakai lebar/diameter (IPGRI 7.2.2.9; UPOV 31); bukan keliling.
+panjang_kelopak_buah_masak,,,tidak_ada,
+keliling_kelopak_buah_masak,,,tidak_ada,
+bentuk_ujung_buah,7.2.2.15 Fruit shape at blossom end,39 Fruit: shape of apex,persis,
+warna_biji,7.3.1 Seed colour,,persis,
+jumlah_biji_buah_masak,7.3.6 Number of seeds per fruit,,persis,
+lokasi,,,tidak_ada,Data paspor/lokasi; bukan karakter.
+gambar_daun,,,tidak_ada,Baris foto.
+gambar_batang,,,tidak_ada,Baris foto.
+gambar_buah,,,tidak_ada,Baris foto.
+gambar_bunga,,,tidak_ada,Baris foto.

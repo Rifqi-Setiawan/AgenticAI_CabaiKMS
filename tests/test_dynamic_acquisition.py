@@ -101,6 +101,7 @@ def test_pipeline_stage_adds_rows_to_excel_without_touching_template_rows(monkey
     from src.ui import pipeline_runner as pr
 
     monkeypatch.setenv("KMS_DYNAMIC_SCHEMA", "true")
+    monkeypatch.setenv("KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL", "0")  # pre-D31 behaviour; D31 default: tests/test_write_gate.py
     store = _FakeStore()
     monkeypatch.setattr(pr, "_make_acquire_call", lambda: store)
 
@@ -153,6 +154,7 @@ def test_acquired_attributes_are_not_left_pending_in_the_review_queue(monkeypatc
     from src.ui import pipeline_runner as pr
 
     monkeypatch.setenv("KMS_DYNAMIC_SCHEMA", "true")
+    monkeypatch.setenv("KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL", "0")  # pre-D31 behaviour; D31 default: tests/test_write_gate.py
     monkeypatch.setattr(pr, "_make_acquire_call", lambda: _FakeStore())
     monkeypatch.setattr(pr, "safe_rerank", _null_rerank)
     monkeypatch.setattr(acquisition, "plan", lambda cands, llm_call=None, catalog=(): AcquisitionPlan(
@@ -252,6 +254,7 @@ def test_duplicate_of_existing_row_writes_into_that_row_instead_of_dropping_the_
     from src.ui import pipeline_runner as pr
 
     monkeypatch.setenv("KMS_DYNAMIC_SCHEMA", "true")
+    monkeypatch.setenv("KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL", "0")  # pre-D31 behaviour; D31 default: tests/test_write_gate.py
     store = _FakeStore()
     monkeypatch.setattr(pr, "_make_acquire_call", lambda: store)
     base = CanonicalSchema.from_template()

@@ -9,7 +9,7 @@ Kondisi per **10 Desember 2026**, sama dengan angka di draf paper terbaru **v28 
 - pembanding sistem lain (Valentine, Magneto; D27) dan evaluasi **skema dinamis** satu lintasan (17 Nov 2026).
 
 Semua run memakai Gemini 3.8 Flash (teks: penalaran medium, visi: high) lewat gateway OpenAI-compatible. Gateway hanya jalur
-akses ke model yang sama; 9Router dan Gater diperlakukan setara (D30). Data BRIN (B01, D29, 13 Des 2026) ada di bagian 6.14.
+akses ke model yang sama; 9Router dan Gater diperlakukan setara (D30). Data BRIN (B01, D29, 13 Des 2026) ada di bagian 6.14; hasil revisi reviewer v29 di 6.15.
 Kalau cuma punya waktu 1 menit, baca **Bagian 0**. Cara menjalankan dan menghitung ulang: `docs/PANDUAN_EKSPERIMEN_LENGKAP.md`.
 
 ---
@@ -571,6 +571,40 @@ P01 dijalankan ulang pada hari yang sama.
 
 Berkas: `hasil_eksperimen/brin_2026-12-13/LAPORAN.md` (skrip `skrip/skor_brin.py`); run
 `hasil_eksperimen/hasil_harness/2026-12-13_B01/` dan `2026-12-13_P01/`.
+
+### 6.15 Revisi reviewer v29 (14 Des 2026): held-out, ambang, cek satuan
+
+Definisi v29 (berbeda dari 6.14): P/R/F1/Recall NULL dihitung **hanya dari tulisan otomatis** (AUTO_ACCEPT pada ambang τ),
+butir ambigu dikeluarkan (B01: 67 butir, 34 bertarget). Karena itu F1 B01 di sini (0,831/0,785) berbeda dari S4 di 6.14
+(0,810/0,790), yang menilai semua keputusan pemetaan. Skrip: `skrip/revisi_ambang_heldout.py`.
+
+| Workbook | Run sah | τ | P | R | F1 (± SB) | Recall NULL | Ditulis / salah per run |
+|---|---|---|---|---|---|---|---|
+| B01 | 3 (13 Des rep2, rep3; 14 Des rep1) | 0,6 | 0,726 | 0,931 | 0,816 ± 0,027 | 0,646 | 43,7 / 12,0 |
+| B01 | 3 | 0,85 | 0,832 | 0,873 | 0,851 ± 0,019 | 0,818 | 35,7 / 6,0 |
+| P01 | 3 (7 Nov, 13 Des, 14 Des) | 0,6 | 0,891 | 0,897 | 0,890 ± 0,032 | 0,963 | 59,0 / 7,0 (0, 13, 8) |
+| P01 | 3 | 0,85 | 0,992 | 0,764 | 0,862 ± 0,056 | 0,998 | 44,7 / 0,3 |
+
+- **Pembanding B01** (`revisi_reviewer_2026-12-14/banding_ulang/`): COMA skema+nilai 0,617/0,853/0,716, Similarity
+  Flooding 0,947/0,529/0,679 (lebih presisi daripada sistem, recall separuh), Cupid 0,762/0,471/0,582, S1 0,917/0,324/0,478,
+  S2 0,448/0,882/0,594. MagnetoLLM-BGE (ambang dev 0,85), B01 3 run: u1 0,667/0,882/0,759, u2 0,646/0,912/0,756,
+  u3 0,653/0,941/0,771; rata-rata P 0,655 R 0,912 F1 0,762 ± 0,008, Recall NULL 0,566, 16,3 salah tulis per run
+  (sistem: F1 0,816). P01 3 run: u1 (16 Nov) 0,860/0,845/0,852, u2 0,794/0,862/0,826, u3 0,769/0,862/0,813;
+  rata-rata P 0,808 R 0,856 F1 0,831 ± 0,020, Recall NULL 0,927 (sistem: 0,890 ± 0,032); pada τ 0,9 masih 3,7 salah
+  dari 48,7 tulisan per run (`skrip/revisi_magneto_ulang.py`, laporan `banding_ulang/LAPORAN_MAGNETO_ULANG.md`).
+- **Panel LLM buta** (R1.6; Claude Haiku 5.5 dan GPT-4o, bukan Gemini; `revisi_reviewer_2026-12-14/panel_llm/`, skor
+  `skrip/revisi_panel_skor.py`). Pemetaan, kappa penulis~Claude / penulis~GPT-4o: P01 0,842 / 0,772 (n 218), B01
+  0,744 / 0,652 (n 67); Claude~GPT-4o 0,775 dan 0,838. 17 butir disanggah kedua model; setelah adjudikasi terhadap
+  jangkar IPGRI/UPOV semua referensi bertahan (12 deskriptor, 1 konvensi, 4 analogi; 10 butir fase B01 yang sudah
+  dicakup gold longgar). Baris baru C1-C4: model meloloskan 64 dan 68 dari 70 (penulis 56), sepakat 58 dan 56.
+- **Gold longgar** (fase vegetatif boleh ke baris umum): F1 B01 τ 0,6 rata-rata 0,887 (ketat 0,816). Skrip
+  `skrip/revisi_sensitivitas_gold_b01.py`.
+- **Cek satuan (D31) diputar ulang:** R02, N07, N08, N09, P01 (3 run) tidak ada yang ditandai; B01 12/14/13 per run (10-12
+  UNIT_DIFFERENT: nilai mm ke baris cm; 2 UNIT_LABEL_CONFLICT). Skrip `skrip/revisi_replay_cek_satuan.py`.
+- **Biaya:** satu run B01 = 56 panggilan, 233 ribu token (prompt 203 ribu, keluaran 31 ribu), 663 dtk; satu run P01 =
+  217 panggilan, 857 ribu token (771 ribu, 86 ribu), 2490 dtk. SB di tabel = SB sampel (n-1).
+
+Rekap lengkap per langkah: `docs/paper/PROGRESS_REVISI_V29.md`.
 
 ---
 

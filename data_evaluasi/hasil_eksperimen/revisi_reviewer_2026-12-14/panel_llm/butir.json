@@ -1,0 +1,4523 @@
+[
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "e5fcd90c865dc61bd8b84f4c683e6658d9d79d89822cc132a6e520793be0411a",
+  "label": "Varietas Cabai",
+  "konteks": "",
+  "nilai": [
+   "DH 3",
+   "Gemoy IPB",
+   "Guritno IPB",
+   "Magda IPB",
+   "Margi 2 IPB",
+   "Tabia Sala 1 IPB"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d1e720683ce52b5f92e2a0f104f57b94e1f1d86dc4ca71c4f8077c01a1a70f9e",
+  "label": "Nama Umum",
+  "konteks": "",
+  "nilai": [
+   "Cabai besar",
+   "Cabai Besar",
+   "Cabai Habanero",
+   "Cabai habanero",
+   "Cabai merah",
+   "Cabai rawit"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "42aa60e8c8693e1799f5135cb13a65d2d3277ec102ba70571b18c3da8ab543a2",
+  "label": "Spesies",
+  "konteks": "",
+  "nilai": [
+   "Capsicum annuum L.",
+   "Capsicum chinense Jacq.",
+   "Capsicum annuum",
+   "Capsicum annum L.",
+   "Capsicum annuum L",
+   "Capsicum frutescens"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "0b5c8dd7e3b54d0b04a1535702eb07033e3c23867832af16dfd45f434cdc61b5",
+  "label": "Golongan Varietas",
+  "konteks": "",
+  "nilai": [
+   "Menyerbuk sendiri",
+   "Hibrida",
+   "Bersari bebas",
+   "Hasil mutasi bersari bebas"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "5686f936e722d46059a47a226fc913d20c494efbf8174b48c05ba89ae550733a",
+  "label": "Pewarnaan antosianin pada hipokotil",
+  "konteks": "",
+  "nilai": [
+   "Ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7ebde9fba095b53cfd97e8b15badf2a23bdfe1a5c109f07083250fcd108ad460",
+  "label": "Orientasi tanaman",
+  "konteks": "",
+  "nilai": [
+   "Tegak"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9338cbd42b81c1340da90601d2e141ae90864bb37d57a8f315c08c4d930e2afc",
+  "label": "Panjang batang (cm)",
+  "konteks": "",
+  "nilai": [
+   "22-29",
+   "44,5 – 48",
+   "35 - 42"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c8b1be6fa9411c9380ddde77fd774a5cf1bb2076e7429d51f60c28017dc84d35",
+  "label": "Diameter batang (cm)",
+  "konteks": "",
+  "nilai": [
+   "1,1-1,3",
+   "1,71 – 1,72",
+   "1,41 - 1,46",
+   "10,8 – 12,4",
+   "1,13 – 1,42",
+   "1,21 - 1,26"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "af2ffae97883680a5729652900a2edd0f88d14a505e20e47c1dbca345d5e5af8",
+  "label": "Pemendekan ruas",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ae8c622717f7b561ec397a48e890402034cff054231f8521d683cd173996f28f",
+  "label": "Jumlah ruas antara bunga pertama dan ruas yang memendek",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b9bb8070f64a8cf5cf7de2d99c7ba55e99f96effeda2b7a9defd8aec4489bcd1",
+  "label": "Panjang ruas (cm)",
+  "konteks": "",
+  "nilai": [
+   "5,0-9,0"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a07ac96daefd9a55110125d6aebc714b85cb097d93d8e7fa03b0e22fb247c0c3",
+  "label": "Pewarnaan antosianin pada buku",
+  "konteks": "",
+  "nilai": [
+   "Ada",
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "fab6ea91805d26ff15286943bdb76d833184a3bb051b491b992188c4b4b0daf1",
+  "label": "Intensitas pewarnaan antosianin pada buku",
+  "konteks": "",
+  "nilai": [
+   "Kuat",
+   "Tidak ada",
+   "Sedang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "6e6eb6b30b4c6ca60d64d2a280fda2128ac968cfcebfb2b1dae74b48449a893d",
+  "label": "Bulu pada buku",
+  "konteks": "",
+  "nilai": [
+   "Sedang",
+   "Tidak ada",
+   "Lemah"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "07dce4ae8a5c46d4b2ea264e29e9be11e437dfc39098fba3a497be3f8aa57378",
+  "label": "Tinggi tanaman (cm)",
+  "konteks": "",
+  "nilai": [
+   "92-97",
+   "117,50–143,33",
+   "112,10–140,50",
+   "85,00-87,25",
+   "155,00 - 179,00",
+   "156,00 – 209,00"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f655e687706ff6357b9c7d579a61448d37e37bd35a84745691dd8d2477e9eda1",
+  "label": "Panjang daun (cm)",
+  "konteks": "",
+  "nilai": [
+   "7,8-11,1",
+   "11,70–15,90",
+   "11,50–15,20",
+   "8,40-9,06",
+   "12,88 – 12,93",
+   "10,50 - 17,70"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "6402ab8d4b9d0e282d746e67a5b41ca0c1e66b46251297eee1a68c53f2c53a86",
+  "label": "Lebar daun (cm)",
+  "konteks": "",
+  "nilai": [
+   "3,0-3,6",
+   "5,20–9,30",
+   "6,00–7,45",
+   "4,25-4,89",
+   "6,10-6,50",
+   "6,10 - 9,40"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "dd5e2a949601432796953fa8c5f663851e482976af26b2ddc408c21943b6282a",
+  "label": "Intensitas warna hijau daun",
+  "konteks": "",
+  "nilai": [
+   "Hijau (Green Group NN 137 B)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7389420ea0b2f047bd505ec11974909aeca0a0f46e0d086271edaf6cd1c7436a",
+  "label": "Pewarnaan antosianin pada daun",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "5ad01610a011646b7f172625b9c8fcc896a1816be48df258f3a04e6a2de382b9",
+  "label": "Bentuk daun",
+  "konteks": "",
+  "nilai": [
+   "Lanset",
+   "Ovate",
+   "Bulat telur (Ovate)",
+   "Bulat telur",
+   "Lanceolate",
+   "Lanset (lanciolate)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1df6d27d5f6326346848e03d4eec37daf18d9f0ecef48806dc2927d055c8a4cf",
+  "label": "Bentuk pangkal daun",
+  "konteks": "",
+  "nilai": [
+   "Runcing",
+   "Meruncing",
+   "Tumpul (obtusus)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "647c5c425060c5f38248f9f6e572ad0b844614170bc3a26fd250802557815182",
+  "label": "Undulasi tepi daun",
+  "konteks": "",
+  "nilai": [
+   "Sedang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f85374f71fd1aa927bc30ba74ed0eddf48f21368e912f8723c3fbf504c672c57",
+  "label": "Lepuhan daun",
+  "konteks": "",
+  "nilai": [
+   "Lemah",
+   "Kuat",
+   "Tidak ada/Sangat lemah",
+   "Sedang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d316d6b3448fa3064d538b6091dc02a686c60c8cce06faeb800306dc979c157d",
+  "label": "Profil potongan melintang daun",
+  "konteks": "",
+  "nilai": [
+   "Lemah",
+   "Flate",
+   "Rata",
+   "Cekung",
+   "Rata mendekati cekung"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "62e8b20818eeda267868c9df70ec161749393b30c9e5c3d195724d9ca7d79065",
+  "label": "Kilapan daun",
+  "konteks": "",
+  "nilai": [
+   "Sedang",
+   "Tidak ada",
+   "Lemah",
+   "Mengkilap"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d9b164827ba102bfc0d827dba0aa9bcec672f09e14bbf69efeedb3e87d8c20bd",
+  "label": "Orientasi pedunkel bunga",
+  "konteks": "",
+  "nilai": [
+   "Menggantung"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a6f704325913094d91641643e377220cd9e983ec521dc35b2909a08846ef10f0",
+  "label": "Pemunculan stigma bunga",
+  "konteks": "",
+  "nilai": [
+   "Di atas"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "059b7f4a555475b300569480a4d3ed09406eabad9c5cce3f4e5915d00734f774",
+  "label": "Pewarnaan antosianin pada antera",
+  "konteks": "",
+  "nilai": [
+   "Ada",
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "198a71cd23a21b0cf994fdff51319e5e1153fff9aad499e001838916002eb6bc",
+  "label": "Warna antera sebelum pecah",
+  "konteks": "",
+  "nilai": [
+   "Ungu (Purple Grup 79 D)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c4b580eb2e34fc988d27e98f90cf93bca6ab853f6181176976fa8e88eb55d469",
+  "label": "Warna antera setelah pecah",
+  "konteks": "",
+  "nilai": [
+   "Hijau keabu-abuan (Greyed-Green Group N 189 A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b86437efa6c3aecc785bfe9f34c0ef1e6d3dd0d87d9f32c624f1b0e9f952311c",
+  "label": "Pewarnaan antosianin pada filamen",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "4657d377e7a4970bde1965564cdf0a483d89f5fd1cb11afc92b1a625d2f81e10",
+  "label": "Warna mahkota",
+  "konteks": "",
+  "nilai": [
+   "Putih (White Group 155 C)",
+   "Putih kekuningan (RHS2015 155 A)",
+   "Strong Yellow Green (RHS2015 143)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1a5eeb389bfd0660cc3e60a6e824d90c7a53df0fb697fd07edbc1a27b648ceca",
+  "label": "Warna sekunder pada mahkota",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada",
+   "Hijau kuning muda (RHS Yellow-Green Group 145 B)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "46d763db952ca1e404303ea5614b05657828ed4c24f0669a23b2388a60bf5611",
+  "label": "Warna buah muda",
+  "konteks": "",
+  "nilai": [
+   "Hijau (Green Group NN 137 A)",
+   "Hijau kekuningan (RHS 144A)",
+   "Hijau kekuningan (RHS 144B)",
+   "Hijau kekuningan (RHS 145A)",
+   "Hijau kekuningan RHS 145A",
+   "Hijau RHS 143A"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "6ceda3c20c9fbfcab4d921e77ba34b55c322836a56eb2b706d8f477e182a0513",
+  "label": "Pewarnaan antosianin pada buah",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "2bfd26842692dee40b39ce96aa6f81306f9fba83c556a1ae55a69f0860a7bb74",
+  "label": "Posisi buah muda",
+  "konteks": "",
+  "nilai": [
+   "Menggantung"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "22d77f745c809ee469913680ef7a7a12cd0ea6b4b9843702cc4d2762caaafe9f",
+  "label": "Posisi buah matang",
+  "konteks": "",
+  "nilai": [
+   "Menggantung"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9465bc0ac2a896cfa57196913f2f67ca7611515872df0cde189d09d1859ffb3d",
+  "label": "Panjang buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "8,0-11,0",
+   "6,64–10,66",
+   "9,43–12,42",
+   "3,40-3,80",
+   "4,17-4,46",
+   "3,73 - 5,32"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "061758e3a4773c8368234324c1084a40f6594078dbf0f66a9dbc6701b95da5e5",
+  "label": "Lebar buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "1,1-1,8",
+   "6,5 – 8,2",
+   "5,2 – 7,8"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "6387f000e3cf46580f45134a87dd1c05b8902781f4835ada0176e1876997cd6b",
+  "label": "Rasio panjang/diameter",
+  "konteks": "",
+  "nilai": [
+   "6,1-7,3"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a2523ab8676957e328d99a881eb16e48ffc41b0a2cbe9b6bf6ecaa5de428b6e1",
+  "label": "Bentuk potongan membujur",
+  "konteks": "",
+  "nilai": [
+   "Hornshaped",
+   "Segitiga sempit",
+   "Bulat"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ca841c91762e5ae4ffd5c4ef2be2b7adf51e019b5b5561243c78cdf238bbd9a3",
+  "label": "Puntiran",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "15b6abcbf041215fb056bbc75cf9ff397e7fe60af63c93d5e78b4ecb1e253c99",
+  "label": "Bentuk potongan melintang",
+  "konteks": "",
+  "nilai": [
+   "Angular",
+   "Bulat",
+   "Elip"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9f34107d1042917dbc0ac1c55fe03f2f6f3328307c349484d2c4783ab8d82961",
+  "label": "Sinuasi pada pericarp bagian basal",
+  "konteks": "",
+  "nilai": [
+   "Lemah"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "593a3dd13f2e64837df6d2c06ce90c1d29665efc8fa9c81331ee2e3bef4fbcc6",
+  "label": "Sinuasi pada pericarp selain bagian basal",
+  "konteks": "",
+  "nilai": [
+   "Lemah"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "926cd8d82ddf796437ea8b04440ea2926f04610cdc8085770f6fbe2d183819d9",
+  "label": "Tekstur permukaan",
+  "konteks": "",
+  "nilai": [
+   "Halus/sangat lemah"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ca264ef9d0758278cb7d373f478e792d94c1c639910ddff2d9e5bcf0788d98e4",
+  "label": "Warna buah intermediate",
+  "konteks": "",
+  "nilai": [
+   "Merah (Red Group 44 B)",
+   "Kuning jingga (RHS 23B)",
+   "Oranye RHS 25C",
+   "Kuning jingga RHS 23C",
+   "Kuning (RHS 7A)",
+   "Kuning (RHS N25D)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "951028280210b4877abab5ad48473f861c5bacf8e9f7fd2d195e083b87dcc027",
+  "label": "Warna buah matang",
+  "konteks": "",
+  "nilai": [
+   "Merah (Red Group 45 A)",
+   "Merah sedang (RHS Red Group N45B)",
+   "Merah sedang (RHS N45 A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c9f9a31c72f65389ac4cd0d8f61296d697d1925ea49ac5f8bb0c503b9d0dd46c",
+  "label": "Kilapan buah",
+  "konteks": "",
+  "nilai": [
+   "Sedang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "16631a91947a3c3a2f23fbfe8109e8660a2fb0e6f2df7dc1acffd1a04c77c1a0",
+  "label": "Rongga tangkai buah",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3f63e2089eaaa9dbdcf3e7f04027aa71f171827e6fc459f669d8dc9ac44269d3",
+  "label": "Kedalaman rongga tangkai buah",
+  "konteks": "",
+  "nilai": [
+   "Dangkal",
+   "Sangat dangkal"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "4f0574762529d9c24acc5ae1c68e281b1d8f50692e4019f63740ae94ed3dec8b",
+  "label": "Bentuk ujung buah",
+  "konteks": "",
+  "nilai": [
+   "Membulat",
+   "Moderately Acute",
+   "Very depressed",
+   "Runcing",
+   "Moderately acute",
+   "Cekung dan runcing"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "04d2d975060d54e9578d542e0aceca71e2d02e61d5c6a5b9dc954b1e6d167412",
+  "label": "Kedalaman alur dalam lokul",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada/sangat dangkal",
+   "Dangkal",
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "959f0b2e8b10f50a90f3977a04af061e567fe554335521eb555741d5b7de64bf",
+  "label": "Jumlah lokul",
+  "konteks": "",
+  "nilai": [
+   "Dominan 2",
+   "Dua",
+   "2",
+   "2-3",
+   "2 – 3 lokul"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "dbedad5d8a83ea91c5293bd7aa7b4c2c7331e7b6516631b14c5c10fe0db78df7",
+  "label": "Ketebalan daging buah",
+  "konteks": "",
+  "nilai": [
+   "1,0-1,2"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "10752641404cc0a9320454257cd0b99a7166b247d9738df0f0aeba744ad9c111",
+  "label": "Panjang tangkai buah",
+  "konteks": "",
+  "nilai": [
+   "3,0-5,0",
+   "Sedang (1,93 – 2,76 cm)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "467175a1017002266a7916906340bdf80f7d62bf4901613e70e89605dfd935fe",
+  "label": "Ketebalan tangkai",
+  "konteks": "",
+  "nilai": [
+   "3,3-5,3"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "56a1923057298f81c932affdd8611d681ae59a8b5010bfa24fbe97f9b347e6f1",
+  "label": "Kelopak",
+  "konteks": "",
+  "nilai": [
+   "Menutup"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "4d40de11f283aaea6686f9f42a712c0b13d2539cda8275e676f5175e4c250eea",
+  "label": "Capsaisin dalam plasenta",
+  "konteks": "",
+  "nilai": [
+   "Ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "43e69468968448641c50ae9bd3ea7bf69b2f6fef49e185cef079b5c638bab32b",
+  "label": "Intensitas capsaisin pada plasenta",
+  "konteks": "",
+  "nilai": [
+   "Sedang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a11ea3d94dfdfad2d1a364427f4a84f54444056bfa621da4eee3dfe7a0dcaf4b",
+  "label": "Keunggulan",
+  "konteks": "",
+  "nilai": [
+   "Buah memiliki ujung tumpul sehingga tidak mudah patah saat pengiriman dan batang mengandung antosianin"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "0757a23b0a2caecf3f6de2c40391198fc653b839791d66f4aac6daa912722736",
+  "label": "Habitus tanaman",
+  "konteks": "",
+  "nilai": [
+   "Tegak",
+   "Kompak",
+   "Semi tegak"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "dab70b0a0677d6c9d5205eb1fab788037046c5d77e8233b8ba6031f291636bfc",
+  "label": "Tinggi dikotomus (cm)",
+  "konteks": "",
+  "nilai": [
+   "26,00–40,00",
+   "30–37",
+   "20,16-24,63",
+   "38,75 - 49,00",
+   "45,00 – 68,00",
+   "31,00 – 71,00"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "5da8c7bd952e190515c976d320064a23f99e6ac9f82307212a310c399f3eb356",
+  "label": "Diameter batang (mm)",
+  "konteks": "",
+  "nilai": [
+   "10,20–15,10",
+   "9,00–13,60",
+   "8,03-10,13",
+   "9,43 - 10,53",
+   "8,90 – 13,10",
+   "6,90 - 11,90"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7653f396e021a4d4a24081ccabec59e2394bcc1bca7e1abaf25ac678b2c0a579",
+  "label": "Warna batang",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan (RHS 144A)",
+   "Hijau kuning kuat (RHS 143A)",
+   "Hijau (RHS 143A)",
+   "Hijau RHS (137A)",
+   "Hijau Kekuningan (RHS 144A)",
+   "Hijau kekuningan (RHS 146A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "5b2e294e5d510f533563386991be71c56a7d5eb3e034a24ef9552f2753825faa",
+  "label": "Bentuk penampang batang",
+  "konteks": "",
+  "nilai": [
+   "Silindris",
+   "Bersudut",
+   "Bulat",
+   "Membulat",
+   "Segi lima"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "4ecbd0eb1f2c05df92914a9f5e60ba2c07b047e8f5f9e21747acee6063a94af6",
+  "label": "Gelombang tepi daun",
+  "konteks": "",
+  "nilai": [
+   "Lemah",
+   "Tidak ada",
+   "Bergelombang (sedang)",
+   "Sedang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ea833683a4e3bbd410957077964536f47f7db2e9491c5b807a56269b81d41de0",
+  "label": "Warna daun",
+  "konteks": "",
+  "nilai": [
+   "Hijau (RHS NN137A)",
+   "Hijau tua (RHS NN137A)",
+   "Hijau (RHS 135A)",
+   "Hijau (RHS 139A)",
+   "Hijau (RHS 137 A)",
+   "Hijau (RHS GG NN137A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "402e545fb07d62dad9ce1920fd75a5d9a7a0b849f19dce3df24946b27fcbcdd1",
+  "label": "Posisi bunga",
+  "konteks": "",
+  "nilai": [
+   "Menggantung",
+   "Tegak",
+   "Semi menggantung"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7101581a8ae3604976d0d54220c1c955643c46ef8d425dab24c610b6ddadd8b2",
+  "label": "Bentuk bunga",
+  "konteks": "",
+  "nilai": [
+   "Bintang",
+   "Melingkar",
+   "Seperti bintang",
+   "Seperti Bintang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "8a8116a8f466c27fb9a2b0db3378ec5def115eb6c5cfd5bf79b9b388021bf699",
+  "label": "Warna mahkota bunga",
+  "konteks": "",
+  "nilai": [
+   "Putih (RHS 157C)",
+   "Putih (RHS 157A)",
+   "Hijau kekuningan (RHS 145C)",
+   "Hijau kekuningan RHS 145C",
+   "Putih (RHS 155C)",
+   "Putih (RHS WG NN155D)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9fbb2fdd2446800509fcb9d1882416b46d920a0d5e5c88a3c069deb117f9f730",
+  "label": "Warna kelopak bunga",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan (RHS 143A)",
+   "Hijau kekuningan (RHS 141A)",
+   "Hijau kekuningan (RHS 144A)",
+   "Hijau kekuningan (RHS N144C)",
+   "Hijau kekuningan RHS N144C",
+   "Hijau (RHS 137A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "8a9cf7da89666a3f46e6080385e78df74de60723fc422f7b49d2ecb8fbb0626e",
+  "label": "Warna kepala putik",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan (RHS 150B)",
+   "Kuning muda kehijauan (RHS 4C)",
+   "Kuning (RHS 2B)",
+   "Kuning RHS 9D",
+   "Kuning RHS 7C",
+   "Kuning kehijauan (RHS 1A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c12dc49fa9cf8df7063780b1e238f71505a50ceb7d302cbe232b4b4b42af78ec",
+  "label": "Warna kotak sari",
+  "konteks": "",
+  "nilai": [
+   "Abu-abu (RHS N187B)",
+   "Abu-abu (RHS 202B)",
+   "Abu tua (RHS N186A)",
+   "Ungu keabuan (RHS N187B)",
+   "Ungu kebiruan RHS N92A",
+   "Ungu keabuan RHS N187A"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c864f70ba4bb573606bc0f50ee35954971765feaa5a3102c19675a82d54c7e5b",
+  "label": "Warna tangkai sari",
+  "konteks": "",
+  "nilai": [
+   "Putih (RHS 155A)",
+   "Abu sangat pucat (RHS 91C)",
+   "Ungu terang (RHS 85A)",
+   "Ungu terang RHS 85B",
+   "Ungu kebiruan RHS 91C",
+   "Ungu kebiruan (RHS 91C)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a101e81b9abac4c1c6f9ec2372ecab85f3bdec764073cff0730e31ae0f9544ae",
+  "label": "Warna tangkai sari (2)",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan (RHS 144A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c4b68e2511b5e71a76952bed494235d7174fea5630dc9cb05d9a145d1243a148",
+  "label": "Umur berbunga (HST)",
+  "konteks": "",
+  "nilai": [
+   "38–45",
+   "29–35",
+   "56–64",
+   "47 – 79",
+   "38 - 47",
+   "47 - 53"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "db7cad12c87feeaf8968408391302c29bd4efe8eed26e64d25406609a460eeb0",
+  "label": "Umur panen (HST)",
+  "konteks": "",
+  "nilai": [
+   "72–97",
+   "90–99",
+   "70–100",
+   "129-135",
+   "94 - 110",
+   "108 - 120"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f799ae0031992e2945e07bef9f711d7e01b313b7112fce911d43bf2e8004552b",
+  "label": "Bentuk buah",
+  "konteks": "",
+  "nilai": [
+   "Moderately Triangular",
+   "Narrowly Triangular",
+   "Square",
+   "Segitiga",
+   "Moderately triangular",
+   "Segitiga sempit (narrowly triangular)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a438e0f5788897e0bf6ecb1054af6f85bdef7673a969688deab1fb7dbe94eb40",
+  "label": "Bentuk pangkal buah",
+  "konteks": "",
+  "nilai": [
+   "Shallow",
+   "truncate",
+   "Jantung",
+   "Medium",
+   "Terpotong rata",
+   "Membulat"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "779462f57e1ff1648a826438620561657cdfd9267b6cd8c33a2986661bdd3a63",
+  "label": "Penampang melintang buah",
+  "konteks": "",
+  "nilai": [
+   "Slightly Corrugated",
+   "Bergelombang",
+   "Corrugated",
+   "Slightly corrugated",
+   "Bergelombang sedang",
+   "Sedikit bergelombang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1b9506abf4b4da7ba3c8e981b140ef6e75dfaeb5dab32cb0d020cb4bd0fd1e77",
+  "label": "Warna buah intermediet",
+  "konteks": "",
+  "nilai": [
+   "Kuning (RHS 23A)",
+   "Oranye kekuningan (RHS 22A)",
+   "Kuning kehijauan (RHS 10B)",
+   "Coklat (RHS 200B)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "5585145a0a457545fbb073e3b1fa7b4b3d60db935342d4fd424eacef9ef7a410",
+  "label": "Warna buah tua",
+  "konteks": "",
+  "nilai": [
+   "Oranye (RHS 25A)",
+   "Oranye (RHS N25A)",
+   "Oranye kekuningan (RHS 22C)",
+   "Oranye (RHS 24A)",
+   "Oranye kemerahan RHS 34A",
+   "Oranye kemerahan RHS N34A"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "e133f1a5875674c92ed821a98c2876d24f3656cddcdf868018afb2beed01672b",
+  "label": "Diameter buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "2,82–4,00",
+   "2,69–3,10",
+   "2,38-3,11",
+   "3,45-3,81",
+   "2,88 - 4,25",
+   "2,74 - 3,93"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "54c6712faf03b0f245691e1378514ae6645ff7339d0619ca16a3b5a8ebc95215",
+  "label": "Tebal daging buah (mm)",
+  "konteks": "",
+  "nilai": [
+   "2,50–4,60",
+   "2,50–3,89",
+   "0,2-0,22",
+   "1,93-2,12",
+   "1,20 - 2,90",
+   "2,20 – 3,00"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7d85766bfb32e48a7ae1d4d90c08003bc9b36494b681012c1412ec9de299e7c3",
+  "label": "Jumlah buah per tanaman (buah)",
+  "konteks": "",
+  "nilai": [
+   "12,00–20,00",
+   "9–17",
+   "53 - 65",
+   "234-240",
+   "79 - 85",
+   "72 – 87"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f947ea491b67b7affdff810246b5fb589053b1d65ccf0ba4ded7c7134e2b0838",
+  "label": "Bobot per buah (g)",
+  "konteks": "",
+  "nilai": [
+   "25,40–35,30",
+   "26,40–28,50",
+   "4,7 – 5,4",
+   "11,50 – 12,60",
+   "7,00 - 12,10",
+   "4,8 – 5,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c48bcda0a4b5cfbac5694496032d2a2fa10c44976e3b05e0e46c794c77fc1036",
+  "label": "Bobot buah per tanaman (g)",
+  "konteks": "",
+  "nilai": [
+   "283,00–613,27",
+   "197,10–437,90",
+   "553 – 620",
+   "911,10 – 931,30",
+   "706,40",
+   "472,20"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1324b5521e120b43aa0afe061c8a61092a529c77d625b6871c99dac92351965e",
+  "label": "Potensi hasil (ton/ha)",
+  "konteks": "",
+  "nilai": [
+   "4,81–10,31",
+   "3,34–7,42",
+   "12,00.",
+   "8,02"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3865903a82fe541b3fa3eab4357ff34776c0ea5b8cc25728601badb12e916327",
+  "label": "Rasa buah",
+  "konteks": "",
+  "nilai": [
+   "Tidak Pedas",
+   "Pedas",
+   "Sangat pedas"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1373f5178151fa6c6dfe68fd0e29d6ee7d0186d55dd823f82cd6a1f99b518c26",
+  "label": "Warna biji",
+  "konteks": "",
+  "nilai": [
+   "Kuning (RHS 19B)",
+   "Kuning terang (RHS 11B)",
+   "Kuning (RHS 11C)",
+   "Oranye kekuningan RHS 18D",
+   "Kuning RHS 11C",
+   "Kuning (RHS 10C)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "398d7385fc41d94573fae77754467acdbc9fa3ee261018b19882d4a24b114e12",
+  "label": "Bentuk biji",
+  "konteks": "",
+  "nilai": [
+   "Pipih",
+   "Bulat pipih"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "fad84f87e8a4635834f5340afe266a5432d44dfe040445f9d0f4908bc8d83dbf",
+  "label": "Bobot biji 1000 butir (g)",
+  "konteks": "",
+  "nilai": [
+   "6,54–7,00",
+   "5,90–6,10",
+   "4,24-4,50",
+   "4,66 - 4,82",
+   "4,50 – 4,69",
+   "3,82 -3,95"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d549057e263feda2b398ad05ee5ab533e4a64f775d7bf86e81b1040f78000e2c",
+  "label": "Daya simpan buah pada suhu ruang (HSP)",
+  "konteks": "",
+  "nilai": [
+   "9–12",
+   "11–15",
+   "12 – 13",
+   "11,50 – 12,00",
+   "10,50 – 11,00",
+   "15,59 – 16,00"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "0ce2c5a24e51f0c807ba4e7ef0838bf9a39c4a2f2d3bd610611719459eee1635",
+  "label": "Populasi tanaman per hektar",
+  "konteks": "",
+  "nilai": [
+   "17.000",
+   "20.000",
+   "22.222 tanaman"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7c8687d34a743514f91ad6676f4b53e5d26b7b338b1b7b391fc5142cd44a7e44",
+  "label": "Bobot per buah besar",
+  "konteks": "",
+  "nilai": [
+   "25,40–35,30",
+   "26,40–28,50"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7b08162b8269e52e467a718264d5c30f9c42a709b44f77fc0292f0dfe2725347",
+  "label": "Daging buah tebal",
+  "konteks": "",
+  "nilai": [
+   "2,50–4,60",
+   "2,50–3,89"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f8f704769068c1094ad91a31cc40aa254ac29b34ae68b7096f129f8107cded16",
+  "label": "Diameter buah lebar",
+  "konteks": "",
+  "nilai": [
+   "2,82–4,00.",
+   "2,69–3,10."
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "8fa371f59c92c860cae54bb92dc8a8816a42ef0046d34c081c653ba561f5a039",
+  "label": "Warna tangkai bunga",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan (RHS 144B)",
+   "Hijau kekuningan (RHS N144C)",
+   "Hijau kekuningan RHS N144C",
+   "Hijau kekuningan (RHS N144A)",
+   "Strong Yellow Green RHS 143A bergaris Dark Purplish Red RHS N79A",
+   "Hijau kekuningan (RHS 144A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c1f4c05d7cfc5ae4a0dedb48774adebfb95f08adfdb43cf567eee8f8c8eee5ad",
+  "label": "Potensi hasil (Ton Ha-1)",
+  "konteks": "",
+  "nilai": [
+   "13,32 – 14,21",
+   "15,70 – 18,50",
+   "16,6 – 18,8",
+   "16,4 – 18,3",
+   "9,75-10,1"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "4d19ba98576be1fc81fa545315133cbdd2fefd5a820a288398c81f3436364861",
+  "label": "Kadar kepedasan (SHU)",
+  "konteks": "",
+  "nilai": [
+   "321.700 – 493.400",
+   "321.700-493.400",
+   "1.026.000 – 1.093.000",
+   "557.000 – 558.300",
+   "151.700 - 204.700",
+   "212.600 – 232.300"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b7bbf7c6dd72f9513c8fdf588de3cac09e06a0371b78a81a4b852a4ef74d7c28",
+  "label": "Wilayah adaptasi",
+  "konteks": "",
+  "nilai": [
+   "Dataran tinggi",
+   "Sesuai untuk dataran rendah pada musim penghujan",
+   "Beradaptasi dengan baik di dataran menengah di Kabupaten Jember pada musim penghujan",
+   "Beradaptasi dengan baik di dataran rendah Kabupaten Kediri, pada musim penghujan",
+   "Dataran rendah",
+   "Sesuai untuk dataran rendah pada musim hujan di daerah bantul"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "48e9e6c1401e1d763eec82b8d1e69ebaaa72aa1e24c2a1ba56af424d962958df",
+  "label": "Penciri utama",
+  "konteks": "",
+  "nilai": [
+   "Warna buah tua Oranye kekuningan (RHS 22C), Bentuk buah square, Penampang melintang buah yang bergelombang",
+   "Warna buah tua oranye (RHS 24A), bentuk buah segitiga, penampang melintang buah yang bergelombang",
+   "Warna buah tua kuning (RHS 14A), Bentuk buah segitiga, Penampang melintang buah yang bergelombang sedang",
+   "Warna buah tua oranye (RHS N25A), Bentuk buah segitiga, Penampang melintang buah yang sedikit bergelombang",
+   "Profil potongan melintang daun yaitu Flate, Bunga: Pewarnaan antosianin pada Filamen Ada, dan Warna buah tua Merah (RHS 45A)",
+   "Intensitas pewarnaan antosianin pada buku kuat, kilapan buah muda kuat dan bentuk pangkal buah berpundak rata"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "921b9c3cd4cc56a8e17215571728fa18de1870d7bb56540fffc79b04fda11bd4",
+  "label": "Keunggulan varietas",
+  "konteks": "",
+  "nilai": [
+   "Kepedasan 321.700 – 493.400 SHU, Bobot buah per tanaman 553 –620 gram, Potensi hasil 13,32 – 14,21 ton/ha",
+   "Kepedasan 321.700 – 493.400 SHU, bobot buah per tanaman 911,10 – 931,30 g, potensi hasil 15,70 – 18,50 ton/ha",
+   "Kepedasan 151.700 - 204.700 SHU, Bobot buah per tanaman 683 –720 g, Potensi hasil 16,6 – 18,8 ton/ha",
+   "Kepedasan 212.600 – 232.300 SHU, Bobot buah per tanaman 573,2 – 603,3 g, Potensi hasil 16,4 – 18,3 ton/ha",
+   "Produksi per satuan luas tinggi (23,54-24,78 ton/ha Sangat tahan terhadap penyakit Layu Bakteri, penyakit Busuk Batang dan Buah (Phytoptora), Virus Gemini (Begomovirus)",
+   "Potensi produksi tinggi (8,69-10,21 ton/ha)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ba90dd90ac9af177610589ec9725281d061130ecec20d5997715476e55600b4d",
+  "label": "Jumlah buah per tanaman(buah)",
+  "konteks": "",
+  "nilai": [
+   "85 – 95",
+   "32 - 102",
+   "23 -65",
+   "127 – 135",
+   "118 – 127"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3f6fb946cab97b3ffa3a6b342a30165f082dfd3e9ed0b55f9a67d66925bc2ace",
+  "label": "Bentuk buah (2)",
+  "konteks": "",
+  "nilai": [
+   "Seperti gasing"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7bfca9a15adabaa6e787a1caf82597cbcacfa3b9016164933fa6208e40730e49",
+  "label": "Tebal daging buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "1,42 - 1,71",
+   "1,94 - 2,04"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "0d8cfa6fdc96ef515994be1aa1a3179ecf463758af01ae78c5140665caecf9eb",
+  "label": "Bentuk ujung daun",
+  "konteks": "",
+  "nilai": [
+   "Meruncing"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "859617839d3f7e953844d974a22fcd2098f2bd7bbb92cff2f55aec89e49f3e34",
+  "label": "Asal",
+  "konteks": "",
+  "nilai": [
+   "PT East West Seed Indonesia",
+   "Dalam negeri (PT. Global Agro Mandiri Indonesia)",
+   "CV. Halbanero",
+   "Dalam negeri",
+   "CV Tunas Java Mandiri",
+   "Pemuliaan Dalam negeri"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "547771c42589877d9a1033e1ae01991f04d445a19266641447ead26cd4acc66e",
+  "label": "Silsilah",
+  "konteks": "",
+  "nilai": [
+   "Betina 47344 x Jantan 212007-B",
+   "CK 431-6-12-7-2-1-1-0",
+   "CB 401 X CB 402",
+   "Hasil Persilangan CB 02.08.02.05.07.07.07.01 x CB 05.04.03.06.04.04.04.01",
+   "Kopay x Laris",
+   "Laris x Laris"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "80cc522aaef1242bfd5ef999f538d1fa6dc6cf167d2f59fc6e0f59bf710d1039",
+  "label": "Ukuran daun (cm)",
+  "konteks": "",
+  "nilai": [
+   "Panjang 9,23-9,28 ; Lebar 3,41-3,42",
+   "Panjang ; 7,5 - 8,5 , lebar; 2,8 - 3,2",
+   "Panjang 8,23 – 9,55 ; Lebar 3,13 – 4,07",
+   "Panjang ; 11,6 - 12,8 , lebar; 5,8 - 6,2"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "2c6c1a6787a1b6e3eee56728619cb9b58189837af0f88963aefd536e20732fc8",
+  "label": "Bunga: Pewarnaan antosianin pada Filamen",
+  "konteks": "",
+  "nilai": [
+   "Ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "e64449dd360496f97e8e9902af676c883b986704411f015e7026cb9fccd58805",
+  "label": "Warna benang sari",
+  "konteks": "",
+  "nilai": [
+   "Ungu-Biru (RHS N79B)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b40894ce6aabc2e6fb3a00ad0550acc90a93d104bcea1bd199b0df4d366a2a09",
+  "label": "Jumlah mahkota bunga",
+  "konteks": "",
+  "nilai": [
+   "5 –6"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "e75530ddbc25a5a933aa632ec8f4599289b614e479b300be328df49d22a392da",
+  "label": "Umur mulai berbunga (hst)",
+  "konteks": "",
+  "nilai": [
+   "29-30",
+   "30 - 34",
+   "34-36",
+   "36-38",
+   "30 – 34",
+   "47 - 51"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3a15085ffb8b99733f982cb95161b519dc0c6e9ff02a3b16218c77384fc14e1a",
+  "label": "Umur mulai panen (hst)",
+  "konteks": "",
+  "nilai": [
+   "85 – 86",
+   "75 - 80",
+   "73-77",
+   "77-84",
+   "110 – 115",
+   "92 - 97"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "521485c27eb56d764360ba2fb64ea5797e3e6729cbdb945e7a1a453f1d1d4267",
+  "label": "Ukuran buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "Panjang 14,67-15,09 ; Diameter 1,01-1,12",
+   "Panjang; 16,2 - 17,7 , diameter; 1,38 - 1,49",
+   "Panjang 14,89 – 17,92 ; Diameter 0,86 – 1,04",
+   "Panjang; 5,1 - 5,6 , diameter; 1,28 - 1,38"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c64ba06a092adf8b2acbd6bdf551c5ef84495a3978fe1acba5f2ab2dcc62ff51",
+  "label": "Berat 1000 biji (g)",
+  "konteks": "",
+  "nilai": [
+   "5,82-5,84"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "043dd547c34933e0398a63da9c11fec0df09b119fc4daf81fd3dfc660d2a2c5a",
+  "label": "Berat per buah (g)",
+  "konteks": "",
+  "nilai": [
+   "5,23-5,71",
+   "5,2 – 7,2",
+   "2,7 – 3,8",
+   "0,67 – 3,13",
+   "1 – 2,4"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "74d5705c95ca1a215843c330c1e3559d74009c7ec0121b3b93d69a4fe9b9c065",
+  "label": "Berat buah per tanaman (kg)",
+  "konteks": "",
+  "nilai": [
+   "1,25-1,33",
+   "1,12 - 1,30"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f67c9ad7c1e3b017dfc6e9057297bddfb52dae0f76b692c4d2d118dbb9684bfd",
+  "label": "Ketahanan terhadap penyakit",
+  "konteks": "",
+  "nilai": [
+   "Sangat tahan terhadap penyakit Layu Bakteri, penyakit Busuk Batang dan Buah (Phytoptora), Virus Gemini (Begomovirus)",
+   "-"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "828af79e5b143e7091ec49f626d69c3424bec095087d394f837d6095bcc6bf70",
+  "label": "Daya simpan buah pada suhu 27-30 oC (hsp)",
+  "konteks": "",
+  "nilai": [
+   "7?8"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d2c8e61fb76442acb164727865ba18f9cab6404d46b128e832945173f40a14cf",
+  "label": "Hasil buah per petak (kg)",
+  "konteks": "",
+  "nilai": [
+   "22,42-23,60"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a73c4657af27d17eafcbbfa71d3e95aaeb6da18a4b5a9b66f3c00e302efba52b",
+  "label": "Hasil buah per hektar (ton/ha)",
+  "konteks": "",
+  "nilai": [
+   "23,54-24,78",
+   "18,75 – 21,26"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "53425a560e6fb8037c8288150f0126e63ebe078802dc263622fa697fdbe6eccd",
+  "label": "Populasi per hektar (tanaman)",
+  "konteks": "",
+  "nilai": [
+   "23.809",
+   "50000",
+   "28.000"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d186a0bada3fbc3b3a537ed6fec1e8e166c2f0ead30f975d2774d660799eb88c",
+  "label": "Kebutuhan benih per hektar (g)",
+  "konteks": "",
+  "nilai": [
+   "181,88-182,5",
+   "154",
+   "146"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d49b09c8329e876df7c8b66b8aa410d1e045fa43e2e627048924dbd0a931bace",
+  "label": "Tinggi tanaman",
+  "konteks": "",
+  "nilai": [
+   "46,87-57,83 cm",
+   "85,68-101,44 cm",
+   "54,29 – 60,39 cm",
+   "92,17 – 118,24 cm",
+   "127,28 – 142,75 cm"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1863b35f98eedc1423684123dbc09017b01a4ed855e530b200d8845e412d4270",
+  "label": "Diameter batang",
+  "konteks": "",
+  "nilai": [
+   "0,76-0,83 cm",
+   "1,22-1,34 cm",
+   "1,42 – 1,69 cm",
+   "1,08 – 1,37 cm",
+   "1,16 – 1,45 cm"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b1dfe9543b90a72bbaa04a0b48c18483397c12496acc0bec5931cede13821a6f",
+  "label": "Ukuran daun",
+  "konteks": "",
+  "nilai": [
+   "Panjang: 7,38-9,65 cm; Lebar: 2,67-3,02 cm",
+   "Panjang: 10,02-11,54 cm; Lebar: 3,97-4,97 cm",
+   "- Panjang 7,82 - 8,30cm; - Lebar 2,69 - 3,00 cm",
+   "Panjang 6,56 – 9,42 cm; Lebar 3,28 – 4,23 cm",
+   "Panjang 7,96 – 11,54 cm; Lebar 4,12 – 5,86 cm"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "6f95e022cd71936e5f49b9753d61e062baa2a07124776cd1dd28dd5431bf9b64",
+  "label": "Warna benangsari",
+  "konteks": "",
+  "nilai": [
+   "Putih (RHS WG NN155A)",
+   "Moderate Olive Green (RHS 147A)",
+   "Dark Yellowish Green (RHS 189A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c6b7bd8b2ccdcb2f5403bf985a006385c7fec21df8aa0e2cbf1a2da4dfa3e041",
+  "label": "Umur mulai berbunga",
+  "konteks": "",
+  "nilai": [
+   "27,45-31,45 hari setelah tanam",
+   "28,36-30,09 hari setelah tanam",
+   "29 - 31 hari setelah tanam",
+   "30,00 – 35,00 HST",
+   "30 – 35 HST"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "fd05640888ed44beb1f49d89bd2a9b378f1164a22e8f33db01305607966e888d",
+  "label": "Umur mulai panen",
+  "konteks": "",
+  "nilai": [
+   "82,91-86,91 hari setelah tanam",
+   "82,73-85,73 hari setelah tanam",
+   "100,00 – 105,00 HST",
+   "90 – 95 HST"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1a456fdced7cf3f3941f1cbd84947a10217605777e5ce09bb548922905f5282a",
+  "label": "Ukuran buah",
+  "konteks": "",
+  "nilai": [
+   "Panjang: 15,25-16,26 cm; Diameter: 0,91-0,99 cm",
+   "Panjang: 12,66-14,69 cm; Diameter: 1,41-1,61 cm",
+   "Panjang 17,27 – 17,57cm dan Diameter 0,74 – 0,79cm",
+   "Panjang 3,91 – 4,58 cm; Diameter 1,31 – 1,52 cm",
+   "Panjang 4,87 – 5,86 cm; Diameter 1,36 – 1,62 cm"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "578467ecebf788318cce43f44f0d7324a631255440f8d3c5a283f3025e549015",
+  "label": "Tebal kulit buah",
+  "konteks": "",
+  "nilai": [
+   "0,91-0,98 mm",
+   "1,90-2,12 mm",
+   "0,13 – 0,19 cm",
+   "1,28 – 1,54 mm"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ec55e02789ec695081a65e01c9d252e64381e4e6d3b7ddcdb0e1e8f25161f1b6",
+  "label": "Berat 1.000 biji",
+  "konteks": "",
+  "nilai": [
+   "3,72-3,75 gram",
+   "4,97-5,01 gram",
+   "4,50 – 4,90 gram",
+   "4,32 – 4,71 gram"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "65f9a51073c7cf4c1bc9a712e44c4d95b86d062345a1d471e9d47c7304528060",
+  "label": "Berat per buah",
+  "konteks": "",
+  "nilai": [
+   "5,63-6,97 gram",
+   "16,49-18,40 gram",
+   "7,43 – 8,15 gram",
+   "2,49 – 3,57 gram",
+   "3,65 – 4,29 gram"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "aa436dedf1b6e35457679c5c1516c93dd6c0c92570c3456f25c69528482e250d",
+  "label": "Jumlah buah per tanaman",
+  "konteks": "",
+  "nilai": [
+   "126,09-136,27 buah",
+   "71,45-80,18 buah",
+   "179,50 – 184,90 buah",
+   "85 – 92",
+   "57,32 - 81,39",
+   "276,00 – 305,00 buah/tanaman"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "231396533841b28e5aae34b05c55b8e5797db1b7216e42e9d49beb1ba4a3a68f",
+  "label": "Berat buah per tanaman",
+  "konteks": "",
+  "nilai": [
+   "0,67-0,87 kg",
+   "1,15-1,27 kg",
+   "722,57 – 949,28 gram/tanaman",
+   "897,05 – 992,46 gram"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d5a1f7bac96e1ea44a84e21145fdbd650af12ddfbb7fd94ee18ccdd6b83ccce2",
+  "label": "Daya simpan buah pada suhu 25-31°C",
+  "konteks": "",
+  "nilai": [
+   "5-7 hari setelah panen"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "808f0d41297239178e78937373640ea71b8d74db16517ce32b6ed328ebf46e31",
+  "label": "Hasil buah per hektar",
+  "konteks": "",
+  "nilai": [
+   "8,69-10,21 ton/ha",
+   "15,31-16,27 ton/ha",
+   "18,81 – 22,25 ton",
+   "9,83 – 12,69 ton/ha",
+   "11,37 – 12,78 ton/ha"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7c600795caf66ec9eceafe21d2314ab6a93e0721535c2b50d34cca3863484f9a",
+  "label": "Populasi per hektar",
+  "konteks": "",
+  "nilai": [
+   "23.000-24.000 tanaman",
+   "22.333 tanaman/Ha",
+   "22.333 tanaman/ha"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "8747dcf780f2fd05597207ac0eab8c76f870294d32d637ebbcf4fe1c574cf8ea",
+  "label": "Kebutuhan benih per hektar",
+  "konteks": "",
+  "nilai": [
+   "95,15-100,04 gram",
+   "126,96-133,52 gram",
+   "96,39 - 100,55 gram",
+   "118,23 – 128,74 gram",
+   "113,50 – 123,75 gr/ha"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c110e76136a102c35e1214467ad5b4b0a31ddbd3b2705e42f62d7dd8a82669b2",
+  "label": "Warna kelopak",
+  "konteks": "",
+  "nilai": [
+   "Hijau (RHS2015 144 A)",
+   "Light Yellow Green (RHS2015 145 C)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "243488ccd7dc0a241e02a336901ee6620f4785bf0800ed758b6c4cf1db3dd096",
+  "label": "Warna serbuk Sari",
+  "konteks": "",
+  "nilai": [
+   "Greenish White (RHS2015 155 C)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7b616bfc830299e66c117f00a5a1ef4a6f6cd96ecd966e64838bd71481106d49",
+  "label": "Sinuasi perikarp pada bagian basal",
+  "konteks": "",
+  "nilai": [
+   "Medium"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "27d5cc3150520acac4865480eda18c60c0c7ab08b388cbd42c3e8110f56ca1be",
+  "label": "Tebal kulit buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "0,15 - 0,17",
+   "0,08 – 0,12",
+   "0,14 - 0,17"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d9f97c7e7a366494e0aae85fabe077c6df229503c04f9964619e8360a6f8e9bd",
+  "label": "Berat 1.000 biji (gr)",
+  "konteks": "",
+  "nilai": [
+   "5,38 - 5,63",
+   "4,45 - 4,63"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "5af97abffcdae2ebbf86fe330377637cbb467ec7c26c5e370d9535111cf14b3d",
+  "label": "Berat per buah (gr)",
+  "konteks": "",
+  "nilai": [
+   "13,8 - 16,4",
+   "3,4 - 3,8"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d593bd786eee88774abba3c3b62ef157ab9ffae66b48ed5c08dd057cd1dcf64b",
+  "label": "Ketahanan terhadap hama",
+  "konteks": "",
+  "nilai": [
+   "-"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "479b75471e73117b86a400a6007bdf183132dae434f9d3e70c4700b46796ba62",
+  "label": "Daya simpan buah 25 - 27°C (HSP)",
+  "konteks": "",
+  "nilai": [
+   "1 - 6.",
+   "1 - 9."
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "81df923096a48250534f415855aa936f02087ddab52aa6f8031b5b82248974b4",
+  "label": "Hasil buah per hektar (ton)",
+  "konteks": "",
+  "nilai": [
+   "23,7 - 25,6",
+   "22,2 - 25,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7ae699cfaa0608f914eb5d17c8c0b4e1db101836415b31ccec33df160db9380e",
+  "label": "Kebutuhan benih per hektar (gr)",
+  "konteks": "",
+  "nilai": [
+   "316,5 - 331,2",
+   "261,8 - 272,4"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7281bb32bd959e381277d7c88769c707e51cd869c28672b90f01667a28c95729",
+  "label": "Keunggulan varietas (ton/ ha)",
+  "konteks": "",
+  "nilai": [
+   "Potensi Produktivitas Tinggi (23,7 - 25,6 ton)",
+   "Potensi Produktivitas Tinggi (22,2 - 25,5)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "78578f2c197be2669904386ae359f80ce72a1d6a565d539c08fe878072f56b84",
+  "label": "Bentuk ujung helaian mahkota bunga",
+  "konteks": "",
+  "nilai": [
+   "Melancip"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "699ee48fd75ac9bacc1ffaca5ab2fe16878478500d2dc87390d0967a9196c039",
+  "label": "Tebal kulit buah (mm)",
+  "konteks": "",
+  "nilai": [
+   "0,7 – 1,2",
+   "0,7 – 0,9"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a1b49a714f152800b6bcddc99ea03687e3cb51e798b138a01fa7283d136443af",
+  "label": "Berat 1.000 biji (g)",
+  "konteks": "",
+  "nilai": [
+   "5,8 – 6,3",
+   "4,0 – 4,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "84751e384117f891bf5ceef040b120d34dbd9e6919faa84861c2e4c3c80ad71c",
+  "label": "Berat buah per tanaman (g)",
+  "konteks": "",
+  "nilai": [
+   "416 – 504",
+   "230 – 253"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3c2d7b47875243788c60968ae0ea6d48323f4a6bb8abcfff64b0eb5b8d0ceb1b",
+  "label": "Hasil buah per hektar (Ton Ha-1)",
+  "konteks": "",
+  "nilai": [
+   "11,6 – 14,1",
+   "6,4 – 7,1"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b104c540fec31666aec61c792159ce7e8f623131d1a9dcc73b25130b623f8929",
+  "label": "Warna anther",
+  "konteks": "",
+  "nilai": [
+   "Dark Purplish Red RHS N79A"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "749d8d08ec94312c41d08ac29366e2105f3d347b8210487ff367089b023b0831",
+  "label": "Umur panen",
+  "konteks": "",
+  "nilai": [
+   "73 -75 hari setelah tanam"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1659694bbe377c4a5ea672bcc48b595f7b11ae3cd0bb92641ae5ea0d34416490",
+  "label": "Tekstur permukaan buah",
+  "konteks": "",
+  "nilai": [
+   "Sedikit berkerut",
+   "Berkerut/keriput",
+   "Sangat berkerut",
+   "Halus",
+   "Sangat sedikit berkerut",
+   "Berlekuk halus"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "fad5ffca3156f165d086c24f234d821782f7f4b378c09bff4a0acfa0ff4e3bb4",
+  "label": "Bentuk potongan buah membujur",
+  "konteks": "",
+  "nilai": [
+   "Narrowly triangular"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9f85508fc5350bdec4f7a96b1b58e6a6e9060927e90fedb88c32a5faad6f6312",
+  "label": "Berat buah pertanaman",
+  "konteks": "",
+  "nilai": [
+   "1,34 – 1,48 kg"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d69b29764dd036f72466b629bc86bd4e3ee012acdfde169d7e5b1a5eca787ca3",
+  "label": "Daya simpan buah pada suhu (25 – 30 °C)",
+  "konteks": "",
+  "nilai": [
+   "8,00-8,30 hari setelah panen"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ae2a14bd3ec56b152e848b15fa3ee69cb78b106d1bfa11ee76701c6523b07437",
+  "label": "Lebar tajuk (cm)",
+  "konteks": "",
+  "nilai": [
+   "48,99 - 74,22"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b164b7c023adca9980412bc7b8e745f780c53f38591a51426a07aded58a70865",
+  "label": "Tipe tumbuh tanaman",
+  "konteks": "",
+  "nilai": [
+   "Tegak"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "8510a5da69001060ead2b054c532d19d294a2d2c8ae65911e8526cb038a41439",
+  "label": "Antosianin pada buku",
+  "konteks": "",
+  "nilai": [
+   "Ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "03628d768268c5af5df3dbdbd9b221e1a58c6eb5648eb98325dcc00a1da72050",
+  "label": "Intensitas antosianin buku",
+  "konteks": "",
+  "nilai": [
+   "Pekat"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "104cbb69db0ac38ceee38008eee48ed3d8b942747df6ddca650ed9d53f39cd82",
+  "label": "Bentuk batang",
+  "konteks": "",
+  "nilai": [
+   "Silindris"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "8e3fdb2f650d3031ae77a99805a26532f6df89bd589b20c0ee6fe43b2afa95ce",
+  "label": "Pemendekan ruas-internode",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d29d85da1e3502d9983e2c4822305626f99e7aff063d87460018cca193a8de96",
+  "label": "Posisi tangkai bunga",
+  "konteks": "",
+  "nilai": [
+   "Semi merunduk"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "42bb9d56dcbee55445a30a7e772c6e77f5751552db5cd391a161ad20017d463a",
+  "label": "Bentuk mahkota bunga",
+  "konteks": "",
+  "nilai": [
+   "Rotate/Melingkar"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3a02a3681743163694b454d527d049fe7a6718886928ed393d0053dfe643a48c",
+  "label": "Warna filamen",
+  "konteks": "",
+  "nilai": [
+   "Putih (RHS N155C)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ce5bf4a31db0ef692aa2d933b8b4078c0f9aef0c9262e5a7bf99c60125ede049",
+  "label": "Posisi stigma terhadap anther",
+  "konteks": "",
+  "nilai": [
+   "Exserted"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "4697fe87785e98f0889db719c5314899ee89ce9e078e76ec598fd1befa922409",
+  "label": "Panjang tangkai buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "3,13 - 4,79",
+   "Sedang 4,83 – 6,12",
+   "1,8 – 2,4",
+   "2,3 – 2,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "826800bfa845382d7f9a407b2e8e0b3c5b059380954c0554f861e4f412992eb8",
+  "label": "Tebal buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "0,10 – 1,35"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7617044efe6ede59e724c26a6287ad15a9da9a181bc25b5631ead75d0d5b1d7d",
+  "label": "Pangkal buah",
+  "konteks": "",
+  "nilai": [
+   "Runcing"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b20c0aac235043c7c00289c3527890499a67de1bb8ed425ea54d94db53eff81a",
+  "label": "Ujung buah",
+  "konteks": "",
+  "nilai": [
+   "Tumpul"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9debf23b3963bc78422402208e7db080e7ca198a769330181cfc4a767cbbf4a1",
+  "label": "Lekuk keriting buah",
+  "konteks": "",
+  "nilai": [
+   "Sedikit"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "faae8fc3317ff3d67a6434ad225894484cac3f95da6282fb44990bb221bf3ddc",
+  "label": "Produktivitas (Ton/Ha)",
+  "konteks": "",
+  "nilai": [
+   "9,34 – 11,33"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9d8c5bdbaa7c26d6902165fbeabe1c1d773724e16d24f2fd41d7ab76c1b3823c",
+  "label": "Antosian pada percabangan/buku",
+  "konteks": "",
+  "nilai": [
+   "Ada, kuat"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d102b7f25c6e8ad4df24655034d3c3f90ab2de39858d5848b9effb0b82fa3c24",
+  "label": "Undulasi (gelombang) tepi daun",
+  "konteks": "",
+  "nilai": [
+   "Lemah",
+   "Kuat"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7b03928ddab03aab47b968d24e94a78cd4f888dae9835e5fbface793af35ecf1",
+  "label": "Orientasi bunga",
+  "konteks": "",
+  "nilai": [
+   "Menggantung",
+   "Tegak"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "e0b18eb32a6524bd096c71c799c3be5ecb8435b72c12bce015ee6025d039f3ce",
+  "label": "Warna bunga: Kelopak Bunga",
+  "konteks": "",
+  "nilai": [
+   "Hijau tua (RHS Green Group 137 B)",
+   "Hijau RHS Green Group 143 B"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "49043fda3a4c9758ba222da50f447028adec87fce8e7e3d3f982a715c9630e78",
+  "label": "Warna bunga: Mahkota Bunga",
+  "konteks": "",
+  "nilai": [
+   "Putih (RHS White Group 155 A)",
+   "Kuning terang kehijauan RHS Yellow Green Group 145 D"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9200144118e49e7dfe7f90620a840a128d0fefdb7daf0072519e06ee874beb4a",
+  "label": "Warna bunga: Kepala Putik",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan (RHS Yellow Green Group N144 B)",
+   "Hijau kekuningan RHS Yellow Green Group 145 B"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "cec0be8e97a87821c7bfb00349c9aa1e1244315f523dd4ce55c72262cf4cb41b",
+  "label": "Warna bunga: Benang Sari",
+  "konteks": "",
+  "nilai": [
+   "Hijau tua keabuan (RHS Greyed-Green Group N189A)",
+   "Hijau keabuan RHS Greyed Green Group 191 B"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d474dca730f01b11c13d7390e7f4b18d29a2b5eacba38ebee38c0f7a56999288",
+  "label": "Posisi putik",
+  "konteks": "",
+  "nilai": [
+   "Di atas anter"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b2604d8e0d6abcc04087eac7d65483b293342791abf57c4a36b816cf50a94e0d",
+  "label": "Bentuk potongan membujur buah",
+  "konteks": "",
+  "nilai": [
+   "Lincar (linear)",
+   "Moderately triangular",
+   "Narrowly triangular"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3aa1515f540fe3c4d999ecf8c26332ead78dc728f843762bb08acb80b2de7920",
+  "label": "Bentuk potongan melintang buah",
+  "konteks": "",
+  "nilai": [
+   "Bulat",
+   "Elip bersegi tidak beraturan",
+   "Segi lima"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "8ea7ecb07f7bd8cd85b7e4f76f0b618f19f1ed60cac77607c24c12816beeabad",
+  "label": "Posisi buah",
+  "konteks": "",
+  "nilai": [
+   "Menggantung",
+   "Tegak"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f341a1a463e02e95abef3c2dbd9454307a0d6129c47f5db684c6d0aaa3fb3733",
+  "label": "Kelopak buah (calyx)",
+  "konteks": "",
+  "nilai": [
+   "Tertutup"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "3d5569646cd539aa2aff9f82e3de026cacebb58340e82fa113a57e1504e31bbe",
+  "label": "Berat 1,000 biji (gram)",
+  "konteks": "",
+  "nilai": [
+   "6,50 – 7,10"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "799c48407f5a8396d8a212d42a009c2083b91178d8192ff348c142b5d8b7092d",
+  "label": "Berat per buah (gram)",
+  "konteks": "",
+  "nilai": [
+   "4,83 – 6,74"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "da6c3760db487c369d52214cb9152407e014e60f00091c6df05dce69a677c8d1",
+  "label": "Berat buah per tanaman (gram)",
+  "konteks": "",
+  "nilai": [
+   "942,73 – 1.102,29"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c920006ebd660658c1405d91f971568f316b1485158113521b2fdb80598b5751",
+  "label": "Daya simpan buah pada suhu 25 - 27°C (HSP)",
+  "konteks": "",
+  "nilai": [
+   "6–8"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "1ceae6f1eca6d880fa3349d49f0a77bf7e2fe3f119b184dac5bdf3ef099cba62",
+  "label": "Populasi per hektar (tanaman/Ha)",
+  "konteks": "",
+  "nilai": [
+   "22.333"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "bd040082d466bc7f0de020baba5a17acabc726be934f16a9232adc2732ba4f78",
+  "label": "Kebutuhan benih per hektar (gram/Ha)",
+  "konteks": "",
+  "nilai": [
+   "170,78 – 186,55"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b323964eab2cc51949015b19239926930832fb0dbd04002dfb9420c15fd0c52a",
+  "label": "Orientasi",
+  "konteks": "",
+  "nilai": [
+   "Semi tegak",
+   "Tegak"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "03bcf1e99c26a4e7e193e46303c748c255be9504776da75023a061d1109504a5",
+  "label": "Lebar kanopi (cm)",
+  "konteks": "",
+  "nilai": [
+   "47 – 61",
+   "30 - 40"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f95fcb6356b4dc96771156dd7b5c92a9271ada74ed83ef280fa6fc05c30a7353",
+  "label": "Panjang helai daun (cm)",
+  "konteks": "",
+  "nilai": [
+   "14,9 – 24",
+   "6,9 – 12,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9791d2b73d36ae6b93097a761d7c7655d8989249509e86a1cb011e99deec8191",
+  "label": "Lebar helai daun (cm)",
+  "konteks": "",
+  "nilai": [
+   "7,6 – 13,5",
+   "0,9 – 5,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f3c8b75e625e332bb773bc54479e3688ca7840950b8c8d28d36f63d5483baaeb",
+  "label": "Panjang tangkai daun (cm)",
+  "konteks": "",
+  "nilai": [
+   "3 – 4,6",
+   "1,5 – 9,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "999439f3d8a9479480236654a4fdf0e788b1d5fce8223139c40e16b2737fe720",
+  "label": "Intensitas warna hijau",
+  "konteks": "",
+  "nilai": [
+   "Sedang",
+   "Gelap"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "c677cb0e191aef4ea082a0dccbd5f14d77984a2c21fdab05f5bd1771d4d8be5a",
+  "label": "Pewarnaan antosianin daun",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "dbb2e77ceab884a3fed16fc6a5d316c2183a75fc0833132f863ffd78c84a6a20",
+  "label": "Undulasi pada tepi daun",
+  "konteks": "",
+  "nilai": [
+   "Sangat lemah"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b8cf6aa92ae9c429588727f1a21cb00e4044fc52d7be920eb2236c544b2992a0",
+  "label": "Warna daun atas",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan gelap (RHS Green group 139 A)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "9692d3604db1b12fca350105985f05ef4db684ba4ab94043d304c4fbc79c31fb",
+  "label": "Warna daun bawah",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan sedang (RHS Green Group 137 C)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "61fabe7c43381bd679096279f7d30ade0fc182c8da970ccbaeda7c59b077a06d",
+  "label": "Warna tangkai daun",
+  "konteks": "",
+  "nilai": [
+   "Hijau kekuningan kuat (RHS Yellow-Green Group N144 D)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f7451f061bc33ea48f245f837eecce971abea8f0997c870c12fb1fd01b50f0f5",
+  "label": "Orientasi pedunkel",
+  "konteks": "",
+  "nilai": [
+   "Tegak",
+   "Menggantung"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "35b25963a0bbc7f1b23777d3a1a795f72813fe8cd2a7dd8e4f0c53e84155b70a",
+  "label": "Pemunculan stigma",
+  "konteks": "",
+  "nilai": [
+   "Di atas"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "bca1fa5dad56d79e182559a744a172857be6e54c221d2d1ef968ef38c56319b8",
+  "label": "Warna buah antara",
+  "konteks": "",
+  "nilai": [
+   "Oranye kemerahan cerah (RHS Orange-Red Group 34 B)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d96d005378fbe544b0a8b5b59954ccb001bb4f718cbe18885fba5ea0907c2b68",
+  "label": "Pewarnaan antosianin",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "2a2ec9d3d4bb82633903bb88d5a881f3028f12369e29c8608f2a98c262472cad",
+  "label": "Sinuasi pada perikap bagian basal",
+  "konteks": "",
+  "nilai": [
+   "Sangat kuat",
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "0ac50fe683e7284539c62b553a7288388ff69d1bab09e51d1a80489aaa6e325c",
+  "label": "Intensitas warna buah matang",
+  "konteks": "",
+  "nilai": [
+   "Terang",
+   "Sedang"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "4421e41a34a99bdb15a88e1facb8c70638088b075b4de1b7a2daee55e0b0c5fb",
+  "label": "Ketebalan daging (mm)",
+  "konteks": "",
+  "nilai": [
+   "2,18 – 3,08",
+   "0,4 – 0,6"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "01c7b748261afdb71f977a8012699372ae7cd1ea53431e3678fae2b9d09af43e",
+  "label": "Ketebalan tangkai buah (cm)",
+  "konteks": "",
+  "nilai": [
+   "0,2 – 0,3"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7dd5d0ac1a12752fb4275d45045bdec5f0e5459e4a4ccaa876f16ce1135eedf1",
+  "label": "Kelopak buah",
+  "konteks": "",
+  "nilai": [
+   "Tertutup"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "ca67ad981354e8d40cfca96b433e298d05b33cfa6b26ad7cd660caf5d9bef58c",
+  "label": "Jumlah buah/tanaman",
+  "konteks": "",
+  "nilai": [
+   "214 – 495",
+   "108 - 288"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "2faf70908006d3443cd9f7ff8335dbd16f64eba768ab3f2111c85a35d2fad1ec",
+  "label": "Berat buah / tanaman (kg)",
+  "konteks": "",
+  "nilai": [
+   "0,67 – 1,55",
+   "0,108 – 0,6912"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "dbcef505e3d1634e6df424bce646c19f99caed529d8df154c064716542e3ad75",
+  "label": "Hasil buah/ha (ton)",
+  "konteks": "",
+  "nilai": [
+   "16 – 37,2",
+   "3,8 – 24,9"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "d91d1c2f39527c7ebec63b44cb25139a2f9fe059117d9bdf83b4aad7e1da1a4a",
+  "label": "Daya simpan buah pada suhu 27-30°C (hari)",
+  "konteks": "",
+  "nilai": [
+   "3 – 5",
+   "7 – 10"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "eefe163347fdfaa3d2a8b164c35946e4f6b72fda8bd0ea074040972ea76885ae",
+  "label": "Populasi tanaman/Ha",
+  "konteks": "",
+  "nilai": [
+   "24000"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "086d26838203d43b96d8afc3aba2a2b968f92b8f38fe5e8ce8abc1311d3d1f0f",
+  "label": "Antosian pada percabangan/buku 1",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "35020521239cbee380e320f1f930ddd4d08496d32c526167eedd2bd85368a816",
+  "label": "Antosianin tangkai bunga",
+  "konteks": "",
+  "nilai": [
+   "Tidak ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f4e6c027cd9b471f800b1b376b062dd42d35f8b99e12b17e7c56722deeb66531",
+  "label": "Garis melintang pada buah muda",
+  "konteks": "",
+  "nilai": [
+   "Ada"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f89baedf9e8a708262d28db0af4bbb994f973789c60a0ae2a8f87de9c9f75b9f",
+  "label": "Sinuasi (kerutan) pangkal buah",
+  "konteks": "",
+  "nilai": [
+   "Lemah"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "7ba8b770e3ab1712a340d1975769a2e1a0e2dca8b8430febbebe45719fed586e",
+  "label": "Jumlah lokul/rongga buah",
+  "konteks": "",
+  "nilai": [
+   "Dua"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "b771444f7054724d6e3a4dc9d2dfba9206d8bc921193d3c29bdba1aac460e958",
+  "label": "Daya simpan buah (suhu 25 - 27°C)",
+  "konteks": "",
+  "nilai": [
+   "7,00 – 9,00 HSP"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "a63722d855d5f15e6b2d8f4c971cd58a2295f0629694a28a74157b174ab81c3c",
+  "label": "Berat buah per tanaman (gr)",
+  "konteks": "",
+  "nilai": [
+   "762,5 - 904,5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "f3d30e2ecde59d2f462781047b623b98e9b702b0f76b260e24e708ab724a7050",
+  "label": "Ketebalan tangkai buah (mm)",
+  "konteks": "",
+  "nilai": [
+   "0,8 – 1,3"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "60f660a2b7bc1af7025a789aa348a9ec8c9e5b5484793e5c4f63997c1d159cac",
+  "label": "Populasi/Ha",
+  "konteks": "",
+  "nilai": [
+   "36.000"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "cc3b1353eb6918177f6a336be6cc763ad350911169855a6240e319b0053907d5",
+  "label": "Warna bunga: Tangkai sari",
+  "konteks": "",
+  "nilai": [
+   "Ungu RHS violet Group N87 A"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "P01",
+  "id": "6bb8e8c2bc53064e5d9ed2f4da412e980a69880119fec11a87383b54f4169a78",
+  "label": "Daya simpan buah pada suhu 25 - 27°C",
+  "konteks": "",
+  "nilai": [
+   "8 – 9 HSP"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "80abc7c7e5b18788125af9db40b759ea0d32e118ef0a230dc340aa461af690dd",
+  "label": "Spesies",
+  "konteks": "",
+  "nilai": [
+   "Capsicum frutescens",
+   "Capsicum annuum",
+   "Capsicum annum"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "b07823385124af81df3ff8f67cc8dca685643e0c7554c4d6ee21b1e47561ce57",
+  "label": "Tinggi Tanaman (cm) - fase vegetatif",
+  "konteks": "",
+  "nilai": [
+   "22.8",
+   "23.33",
+   "32.67",
+   "23.67",
+   "15.67",
+   "18.63"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "dbb15b5beeb1af1212013e8f825b46a7aca2d6723f988904e53dc7e27539f413",
+  "label": "Diameter batang (mm) - fase vegetatif",
+  "konteks": "",
+  "nilai": [
+   "4.29",
+   "3.91",
+   "6.32",
+   "3.84",
+   "2.61",
+   "2.72"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "7771360437fc237e0542599038865dab3fd4fbd4c506f4bad8182ec5637c2f20",
+  "label": "Tinggi Batang (cm) - fase vegetatif",
+  "konteks": "",
+  "nilai": [
+   "21.73",
+   "22.5",
+   "31.33",
+   "19",
+   "13.5",
+   "13.83"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "2d211779d02d51763a870338475f3278584b09b13b7c14216e1206ce91b33781",
+  "label": "panjang daun (cm) - fase vegetatif",
+  "konteks": "",
+  "nilai": [
+   "7.65",
+   "6.59",
+   "12.79",
+   "4.05",
+   "3.75",
+   "4.01"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "a12e39d7128af98d09455a3414d89c583c357bcfe02163dcae1d8e7df1af2d6c",
+  "label": "lebar daun (cm) - fase vegetatif",
+  "konteks": "",
+  "nilai": [
+   "3.51",
+   "3.25",
+   "7.19",
+   "2.06",
+   "1.94",
+   "1.55"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "bdd7029cd1778ebed7d8c078400ccd50434361f397fa7c906b6e04707fb0be2c",
+  "label": "luas daun (cm) - fase vegetatif",
+  "konteks": "",
+  "nilai": [
+   "14.56",
+   "11.61",
+   "50.27",
+   "4.55",
+   "4.65",
+   "3.9"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "7db18dbd2238a0741a0fa18a37735e17ff41ee72a454a6660733389c5773cd0a",
+  "label": "panjang tangkai daun (cm) - fase vegetatif",
+  "konteks": "",
+  "nilai": [
+   "2.57",
+   "2.29",
+   "3.85",
+   "1.61",
+   "1.34",
+   "1.69"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "f3bc3fcd7ba66ea97c292a18b7ae22abbe05a489aebe2fa4aca76c07aed477cb",
+  "label": "Tinggi Tanaman (cm) - fase generatif",
+  "konteks": "",
+  "nilai": [
+   "36.33",
+   "40.23",
+   "59.67",
+   "25",
+   "32.67",
+   "26.5"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "6198cbd9231e0498987b65672823cbca7b0f7fb2429f9ca63d0e817dc6f7abde",
+  "label": "Diameter batang (mm) - fase generatif",
+  "konteks": "",
+  "nilai": [
+   "5.29",
+   "5.04",
+   "7.99",
+   "4.08",
+   "5.51",
+   "4.25"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "99e67ae8e92c44f417ae23feea0942ba9d842c9fb6da494598fdc45b7d83542f",
+  "label": "Tinggi Batang (cm) - fase generatif",
+  "konteks": "",
+  "nilai": [
+   "28.37",
+   "25.67",
+   "47.33",
+   "19.5",
+   "25",
+   "18.67"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "56a1346f9a718fb721c3ff900e6cd27c647bfccfda7867e36e929076f40ae10c",
+  "label": "panjang daun (cm) - fase generatif",
+  "konteks": "",
+  "nilai": [
+   "8.43",
+   "7.07",
+   "13.44",
+   "4.19",
+   "5.8",
+   "3.85"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "9d06091e366dbb388a2d52df5af0bff7b5e57dcb2e1df98365cb43b1419f2b49",
+  "label": "lebar daun (cm) - fase generatif",
+  "konteks": "",
+  "nilai": [
+   "3.72",
+   "3.45",
+   "8.01",
+   "2.2",
+   "2.64",
+   "1.6"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "9174fc8ab2dee9a8dc867bff51d0be7fc463231eefaf3bad23367dfb8bd5445f",
+  "label": "luas daun (cm) - fase generatif",
+  "konteks": "",
+  "nilai": [
+   "17.02",
+   "13.23",
+   "58.98",
+   "5.03",
+   "9.84",
+   "3.97"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "1923f6de386930670aef11b832bdc9262bf114888cd0db4673c97dac046a4e2e",
+  "label": "panjang tangkai daun (cm) - fase generatif",
+  "konteks": "",
+  "nilai": [
+   "3.49",
+   "3.51",
+   "4.62",
+   "1.46",
+   "2.45",
+   "1.88"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "f72f8c89457a2e071761a89fba347683fea9705ac3c3ade3523ad4590a0feef6",
+  "label": "panjang mahkota (mm)",
+  "konteks": "",
+  "nilai": [
+   "6.92",
+   "7.21",
+   "6.57",
+   "6.64",
+   "8.06",
+   "8.39"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "5f465caf8fa6a1fa431d4268e6bb0128c4fd52bf8db1bb881a8af78bca906451",
+  "label": "lebar mahkota bunga (mm)",
+  "konteks": "",
+  "nilai": [
+   "3.88",
+   "3.58",
+   "3.59",
+   "3.6",
+   "4.19",
+   "4.46"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "1d7c7539c1ee443f821c682efb03727bfe1ca9121d0b39759f5bee8ad72dcadc",
+  "label": "jumlah mahkota bunga",
+  "konteks": "",
+  "nilai": [
+   "5.11",
+   "5.44",
+   "5",
+   "5.33",
+   "5.67",
+   "6.33"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "b4414321a76ce63b5ba10ff2934363712394d527a95738611efd72338a4e7e67",
+  "label": "Jumlah benang sari",
+  "konteks": "",
+  "nilai": [
+   "5.11",
+   "5.44",
+   "5",
+   "5.33",
+   "5.67",
+   "6.33"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "13ff1abd9bd0ad24404ca6392d8532a9ea835079e997718a6ed09f7d69409a7e",
+  "label": "panjang putik (mm)",
+  "konteks": "",
+  "nilai": [
+   "7.66",
+   "7.17",
+   "6.39",
+   "6.61",
+   "6.66",
+   "6.44"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "dfbae4ac2edb2db1d1a6a2d76bca59b550a2e07be6b0f55ca0870fc899576fd8",
+  "label": "panjang benangsari (mm)",
+  "konteks": "",
+  "nilai": [
+   "5.23",
+   "5.04",
+   "4.38",
+   "4.41",
+   "5.47",
+   "5.33"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "7a658f1fabcf2aef01afaa385c94f98b9c89be725487778f7a280fb4268650fa",
+  "label": "Panjang tangkai bunga (mm)",
+  "konteks": "",
+  "nilai": [
+   "15.69",
+   "15.64",
+   "17.07",
+   "17.23",
+   "18.51",
+   "14.73"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "2311877e74c675e49014074c1ff6298710237ffe3ee4aa6c139be77555b59dae",
+  "label": "jumlah bunga/ketiak",
+  "konteks": "",
+  "nilai": [
+   "1",
+   "2"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "9b04b742ac093199b6745fdaa2d09deb1f8460247beabd19a32e6e21db549ba8",
+  "label": "panjang kelopak bunga (mm)",
+  "konteks": "",
+  "nilai": [
+   "3.29",
+   "3.49",
+   "3.07",
+   "3.11",
+   "3.34",
+   "3.38"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "763379236f88f7bc427b02c9ba7b5e1a3cbd75bf88b458c5c386438d590140e5",
+  "label": "Panjang kelopak buah (mm) (1)",
+  "konteks": "",
+  "nilai": [
+   "6.17",
+   "6.38",
+   "5.05"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "0717d1e901837ba2c20736e864e5d3325fe4f244177fc9eea2f6b6fc602c6a29",
+  "label": "Panjang Buah muda (mm)",
+  "konteks": "",
+  "nilai": [
+   "39.22",
+   "29.66",
+   "29.39"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "98031db7c494813292b8ec00ee7dd43a0ac478d91c59769ed1bbb02b6051e0d6",
+  "label": "Diameter buah muda (mm)",
+  "konteks": "",
+  "nilai": [
+   "8.95",
+   "7.74",
+   "11.87"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "d05d5413639a9476219056b9b0fbbfca8f06d23244c2880974d5d8305bad9ff9",
+  "label": "Panjang tangkai buah muda (mm)",
+  "konteks": "",
+  "nilai": [
+   "31.42",
+   "24.28",
+   "26.64"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "a7d6bb04444d98b385ec977b5cddeece2abc86518890db6fd57980ef8b200338",
+  "label": "Diameter kelopak buah muda (mm)",
+  "konteks": "",
+  "nilai": [
+   "6.74",
+   "6.37",
+   "6.75"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "1d93f5a3fbd139870973c4a310a7aa8cfcc13ec5765e2678213b4c5ed89ea6e3",
+  "label": "Panjang kelopak buah (mm) (2)",
+  "konteks": "",
+  "nilai": [
+   "6.29",
+   "6.25",
+   "5.38"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "19e8c0687f21e7e5ea53e50c3a42cb5965d0f72ec3037b41db4783e5b075e865",
+  "label": "Panjang Buah masak (mm)",
+  "konteks": "",
+  "nilai": [
+   "40.05",
+   "30.67",
+   "29.95"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "facad37d2f82f172ab1ff43fa16705ecc16133506cccc331ddce439a0337b7d5",
+  "label": "Diameter buah masak (mm)",
+  "konteks": "",
+  "nilai": [
+   "8.09",
+   "7.83",
+   "12.48"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "3369f7f1d54fd909ab0ff8e5dd0bc6c7a9e812a76df432b8376adc63ebb7a5a1",
+  "label": "Panjang tangkai buah masak (mm)",
+  "konteks": "",
+  "nilai": [
+   "36.28",
+   "26.72",
+   "27.4"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "ecb8baaf67bb5f2cba8c5b6e6c49bf451f3bac183d6aeeba812eb92c5066edf8",
+  "label": "Diameter kelopak buah masak (mm)",
+  "konteks": "",
+  "nilai": [
+   "6.73",
+   "6.13",
+   "7.23"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "7f2772bf9ecf0c2c3fee2ce58550864329e74ae5df975875a108fc1017e02169",
+  "label": "Ketebalan dinding buah",
+  "konteks": "",
+  "nilai": [
+   "0.72",
+   "0.69",
+   "1.73"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "e3953d898c7023dfa3e798e87758e94b21a4e706f7874057a7d15df97a434a22",
+  "label": "Jumlah biji per buah",
+  "konteks": "",
+  "nilai": [
+   "68.89",
+   "54.78",
+   "34.78"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "589889e3eb3d78874ac3674b25f116e55ef029a6719a47f33c7a44e56b7a86f7",
+  "label": "Berat per buah (g)",
+  "konteks": "",
+  "nilai": [
+   "1.37",
+   "0.91",
+   "1.81"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "1fc8fc924bea22774a86db452a412bc1dc0145cdb6331b20554c921c8b4190fa",
+  "label": "Jumlah buah per tanaman",
+  "konteks": "",
+  "nilai": [
+   "16",
+   "20.33",
+   "4.67"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "f70a64aa517877593fb27d8c4c9f4d3d042afe861b30947e78384ccf4129d0d8",
+  "label": "Warna hipokotil",
+  "konteks": "",
+  "nilai": [
+   "Ungu (Purple)",
+   "Hijau (Green)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "d321fea25ad9c9e92a2aad90afbb41f4e85af88e5e27c5c55909d13dba212e80",
+  "label": "Bulu halus hipokotil",
+  "konteks": "",
+  "nilai": [
+   "Jarang (Sparse)",
+   "Tidak ada (Glabrous)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "87a03b46afddc20a1c7cf0b4026c6a178703af8b28966a7246d163a8503be5ae",
+  "label": "Warna daun kotiledon",
+  "konteks": "",
+  "nilai": [
+   "Hijau"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "722b7eab40d544e33398f193ebcd19f2c41727955b8dc6ee0e40ee5ace7fb3f5",
+  "label": "Bentuk daun kotiledon",
+  "konteks": "",
+  "nilai": [
+   "Lanset (Lanceolate)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "d33c94f3c2cbcf255dc4d061dd363ccb38f4edf0f7cd37e1a93eff70b8eee2d7",
+  "label": "Warna batang muda",
+  "konteks": "",
+  "nilai": [
+   "Hijau dengan Garis Ungu (Green with purple stripes)",
+   "Hijau (Green)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "c78111aa9893d61e3ffce5e36f52bac6a2185d2698ace4f5675af848a56ddb00",
+  "label": "Bulu halus batang",
+  "konteks": "",
+  "nilai": [
+   "Jarang (Sparse)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "ae2f5a75c36cf1984e5dbb03a01df69bff6d55bfa0e01353fd3bb1de1ee2cda5",
+  "label": "Bentuk batang",
+  "konteks": "",
+  "nilai": [
+   "Bersegi (Angled)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "9d0b8441b9c1832a4fcbe13d34d5e4e635f6ec3f3fa37223bcc95b871018f200",
+  "label": "Warna batang utama",
+  "konteks": "",
+  "nilai": [
+   "Berkayu abu-abu (Gray/Woody)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "9c1b0078382fee1fc2abc8d7b6e89cb13e350a9e41519dc2c0502d54214344e5",
+  "label": "Warna buku batang",
+  "konteks": "",
+  "nilai": [
+   "Ungu tua (Dark purple",
+   "Hijau (Green)",
+   "Ungu muda (Purple)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "975c0793b36ff992853ef7d228c4bb1e23deeef46e00cefb928d6a6c5ec97af6",
+  "label": "Perawakan tanaman",
+  "konteks": "",
+  "nilai": [
+   "Erect ( tegak)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "6ab76aa48a234819aa734acd81909c7420dd3917b2f92dbca081bbc723a877c0",
+  "label": "Antosianin Buku Batang Dewasa",
+  "konteks": "",
+  "nilai": [
+   "Ada (Presence)",
+   "Tidak ada (Absence)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "2fb4eba92ebbaa4088480cf3dc7dfb0adecad9531e110612fd99ba1df47b3a92",
+  "label": "Bulu halus daun",
+  "konteks": "",
+  "nilai": [
+   "Jarang (Sparse)",
+   "Tidak ada (Glabrous)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "d0684c1759a408e180aebe4147a73705b8877dfc45710b02cea54be0582c4cf4",
+  "label": "Warna daun",
+  "konteks": "",
+  "nilai": [
+   "Hijau (Green)",
+   "Hijau muda (Light green)",
+   "Hijau tua (Dark green)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "994763909bedd34e5c99b17221b1886b2b65748cd3c35dfa55b1db3ee5297401",
+  "label": "Bentuk ujung daun",
+  "konteks": "",
+  "nilai": [
+   "Runcing (Acuminate/Acute)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "0a67c5faac76224949ab272c9f2a3443b7fafff01b24028b08d751023f827551",
+  "label": "Bentuk pangkal daun",
+  "konteks": "",
+  "nilai": [
+   "Runcing / Menajam (Attenuate / Acute)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "c6e750288a5187802f8e62ac028b2f0a1130c7de6a7cb6db954ac6b566469faf",
+  "label": "Bentuk daun",
+  "konteks": "",
+  "nilai": [
+   "Oval / Oval Telur (Ovate)",
+   "Lanset (Lanceolate)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "5609a0da9f0b87944fa9ae271b859537e0d93c74ebecfdada806a4ee5ff7ac08",
+  "label": "Tepi daun",
+  "konteks": "",
+  "nilai": [
+   "Rata (Entire)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "f4ef7a6e740c159af76e2297fbde21a10904cf145acdef560d013db3f64a20a3",
+  "label": "Kedudukan daun",
+  "konteks": "",
+  "nilai": [
+   "Mendatar (Horizontal)",
+   "Tegak (Erect)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "0f8835ad1489c92fed7accd3ddbb7bd651eee8fe1d6ac21ec50262f79c6ae58e",
+  "label": "Posisi bunga",
+  "konteks": "",
+  "nilai": [
+   "Tegak (Erect)",
+   "Merunduk (Pendant)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "ba3efe0143d3be92d08e2a56731ca5d7d00c39925a50f6ed60eb87097d008266",
+  "label": "Warna mahkota bunga",
+  "konteks": "",
+  "nilai": [
+   "Putih (White)",
+   "Hijau Kekuningan (Yellow-green)",
+   "Putih Susu / Krem (Off-white / Cream)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "e347ad36b47619e665be8c8837c07a30105bacf01c67c5d7128adea1c6c946bd",
+  "label": "Warna bercak mahkota",
+  "konteks": "",
+  "nilai": [
+   "Tidak Ada (Absent)",
+   "Hijau (Green)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "1071662c7385048df4ad9129e682784ed66061a4df04000485abf468451a42f8",
+  "label": "Bentuk mahkota bunga",
+  "konteks": "",
+  "nilai": [
+   "Rotat/Bintang (Rotate)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "24d4b9d2b8cbd3f42beac5b2a2007a3aa4b0b747324475e0b8ad85e4ba97502e",
+  "label": "Warna Kepala putik",
+  "konteks": "",
+  "nilai": [
+   "Kuning (Yellow)",
+   "Putih / Krem (White / Cream)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "bdc119ac632528eeb287aacc55601eb74e9be682c5b7c0eaede67ab54faf5f3b",
+  "label": "Warna tangkai putik",
+  "konteks": "",
+  "nilai": [
+   "Putih / Krem (White / Cream)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "b7d5e3c6af70b103fe019c4f1434393737823cf497ca5cf6ba0f2f28ce3e5d07",
+  "label": "Warna kepala sari",
+  "konteks": "",
+  "nilai": [
+   "Ungu / Kebiruan (Purple / Bluish)",
+   "Hijau (Green)",
+   "Kuning (Yellow)",
+   "Biru / Pucat (Blue / Pale)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "4572a5a643536c3abf3d4bf98ff357c082f26150bc6d3779798befb269d06909",
+  "label": "Warna tangkai sari",
+  "konteks": "",
+  "nilai": [
+   "Putih (White)",
+   "Ungu (Purple)",
+   "Lainnya (Other)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "305275f6f032da0ee7c7fcb4bb651383ebdc3e772c1a0f3e2b28536ca0d7a595",
+  "label": "Warna gagang bunga",
+  "konteks": "",
+  "nilai": [
+   "Hijau (Green)",
+   "Hijau Keungguan / Ungu (Purplish green / Purple)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "6a52f3c6309b2242d57b813ab71fb8576b838bbda5f4a97905accf125f9b6f16",
+  "label": "Tepi Kelopak Bunga",
+  "konteks": "",
+  "nilai": [
+   "Dentat / Bergigi (Dentate)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "f6312d99f98e101ea148baf993c7e09b8c7e38046affffc4f693bca1eee761b1",
+  "label": "Penyempitan Melingkar Kelopak",
+  "konteks": "",
+  "nilai": [
+   "Tidak Ada / Absen (Absent)",
+   "Ada (Present)"
+  ]
+ },
+ {
+  "tugas": "pemetaan",
+  "dataset": "B01",
+  "id": "49c306f330c89223d1c5e654654d35ed813eb10c4303639f5386fcc1737591eb",
+  "label": "Gigi Kelopak Bunga",
+  "konteks": "",
+  "nilai": [
+   "Ada (Present)",
+   "Tidak Ada / Absen (Absent)"
+  ]
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "diameter_buah",
+  "label": "diameter buah",
+  "domain": "buah",
+  "sumber": [
+   "Fruit diameter",
+   "Diameter buah",
+   "Ukuran buah Diameter",
+   "Lebar buah (cm)",
+   "Diameter buah lebar",
+   "Diameter buah (cm)"
+  ],
+  "contoh": "14,00-14,93 mm | 8,6-14,7 cm"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "diameter_batang",
+  "label": "diameter batang",
+  "domain": "vegetatif",
+  "sumber": [
+   "Stem diameter",
+   "Diameter batang",
+   "Diameter batang (cm)",
+   "Diameter batang (mm)"
+  ],
+  "contoh": "13,54-14,82 cm | 1,30-1,70 cm"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "tebal_daging_buah",
+  "label": "tebal daging buah",
+  "domain": "buah",
+  "sumber": [
+   "Pericarp thickness",
+   "Tebal kulit buah",
+   "Tebal daging buah",
+   "Tebal kulit buah (cm)",
+   "Tebal buah (cm)",
+   "Tebal kulit buah (mm)",
+   "Tebal daging buah (cm)",
+   "Ketebalan daging (mm)",
+   "Ketebalan daging buah",
+   "Tebal daging buah (mm)"
+  ],
+  "contoh": "2,91-3,37 mm | 1,0-1,2 mm"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bobot_buah_masak",
+  "label": "bobot buah masak",
+  "domain": "buah",
+  "sumber": [
+   "Mature fruit weight",
+   "Berat per buah",
+   "Bobot per buah",
+   "Bobot per buah (g)",
+   "Berat per buah (g)",
+   "Berat per buah (gr)",
+   "Berat per buah (gram)"
+  ],
+  "contoh": "12,58-12,85 gram | 5,87-7,80 gram"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "profil_penampang_melintang_daun",
+  "label": "profil penampang melintang daun",
+  "domain": "daun",
+  "sumber": [
+   "Profil potongan melintang daun",
+   "Profil potongan melintang"
+  ],
+  "contoh": "Strongly Concave"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "warna_batang",
+  "label": "warna batang",
+  "domain": "vegetatif",
+  "sumber": [
+   "Warna batang"
+  ],
+  "contoh": "Hijau keunguan (RHS N 92 C) | Abu-abu (CBG199D)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bentuk_penampang_batang",
+  "label": "bentuk penampang batang",
+  "domain": "vegetatif",
+  "sumber": [
+   "Bentuk penampang batang",
+   "Bentuk batang"
+  ],
+  "contoh": "Bulat | Bulat"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "panjang_dikotomus",
+  "label": "panjang dikotomus",
+  "domain": "vegetatif",
+  "sumber": [
+   "Panjang dikotomus",
+   "Tinggi dikotomus",
+   "Tinggi dikotomus (cm)"
+  ],
+  "contoh": "Pendek (26,90 - 32,40 cm)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "panjang_ruas_batang",
+  "label": "panjang ruas batang",
+  "domain": "vegetatif",
+  "sumber": [
+   "Panjang ruas batang",
+   "Panjang ruas (cm)"
+  ],
+  "contoh": "Pendek (1,40 - 2,00 cm)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "warna_kepala_putik",
+  "label": "warna kepala putik",
+  "domain": "bunga",
+  "sumber": [
+   "Warna kepala putik",
+   "kepala putik",
+   "Kepala Putik",
+   "Warna bunga: Kepala Putik"
+  ],
+  "contoh": "Biru keunguan (RHS 93 A) | Hijau (SYG 142A)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "warna_benang_sari",
+  "label": "warna benang sari",
+  "domain": "bunga",
+  "sumber": [
+   "Warna benang sari",
+   "benang sari",
+   "Warna benangsari",
+   "Benang sari",
+   "Warna bunga: Benang Sari"
+  ],
+  "contoh": "Ungu (RHS 96 A) | Ungu (VPB 95A)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "orientasi_pedunkulus",
+  "label": "orientasi pedunkulus",
+  "domain": "bunga",
+  "sumber": [
+   "Orientasi pedunkulus",
+   "Orientasi pedunkel bunga",
+   "Posisi tangkai bunga",
+   "Orientasi pedunkel"
+  ],
+  "contoh": "Drooping"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "umur_mulai_berbunga",
+  "label": "umur mulai berbunga",
+  "domain": "vegetatif",
+  "sumber": [
+   "Umur mulai berbunga",
+   "Umur berbunga",
+   "Umur mulai berbunga (hari)",
+   "Umur berbunga (HST)",
+   "Umur mulai berbunga (hst)"
+  ],
+  "contoh": "46-51 hari setelah tanam | 31-37 hst"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "umur_mulai_panen",
+  "label": "umur mulai panen",
+  "domain": "vegetatif",
+  "sumber": [
+   "Umur mulai panen",
+   "Umur panen",
+   "Umur mulai panen (hari)",
+   "Umur panen (HST)",
+   "Umur mulai panen (hst)"
+  ],
+  "contoh": "91-96 hari setelah tanam | 91-117 hst"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "rasa_buah",
+  "label": "rasa buah",
+  "domain": "buah",
+  "sumber": [
+   "Rasa buah"
+  ],
+  "contoh": "Pedas | Pedas"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bentuk_biji",
+  "label": "bentuk biji",
+  "domain": "biji",
+  "sumber": [
+   "Bentuk biji"
+  ],
+  "contoh": "Bulat gepeng | Bulat Pipih"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bobot_1000_biji",
+  "label": "bobot 1000 biji",
+  "domain": "biji",
+  "sumber": [
+   "Berat 1.000 biji",
+   "Berat 1000 biji",
+   "Berat 1000 biji (g)",
+   "Berat 1,000 biji (gram)",
+   "Bobot biji 1000 butir (g)",
+   "Berat 1.000 biji (gr)",
+   "Berat 1.000 biji (g)"
+  ],
+  "contoh": "7,12-7,39 cm | 5,60-5,92 gram"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "jumlah_buah_per_tanaman",
+  "label": "jumlah buah per tanaman",
+  "domain": "buah",
+  "sumber": [
+   "Jumlah buah per tanaman",
+   "Jumlah buah per tanaman (buah)",
+   "Jumlah buah per tanaman(buah)",
+   "Jumlah buah/tanaman"
+  ],
+  "contoh": "84-92 buah | 95-126 buah"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bobot_buah_per_tanaman",
+  "label": "bobot buah per tanaman",
+  "domain": "buah",
+  "sumber": [
+   "Berat buah per tanaman",
+   "Bobot buah pertanaman",
+   "Bobot buah per tanaman (g)",
+   "Berat buah per tanaman (kg)",
+   "Berat buah per tanaman (g)",
+   "Berat buah pertanaman",
+   "Berat buah per tanaman (gram)",
+   "Berat buah / tanaman (kg)",
+   "Berat buah per tanaman (gr)"
+  ],
+  "contoh": "1,076-1,130 kg | 540-1.038 kg"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "daya_simpan_buah",
+  "label": "daya simpan buah",
+  "domain": "buah",
+  "sumber": [
+   "Daya simpan buah",
+   "Umur daya simpan",
+   "Daya simpan buah pada suhu 24-27°C",
+   "Daya simpan buah pada suhu 25-31°C",
+   "Daya simpan buah pada suhu 25 - 27 oC",
+   "Daya simpan buah pada suhu 27-31 oC",
+   "Daya simpan buah pada suhu 24-27 oC",
+   "Daya simpan buah pada suhu (25-30 oC)",
+   "Daya simpan buah pada suhu kamar (24-27 oC)",
+   "Daya simpan buah pada suhu (25-27 oC)",
+   "Daya simpan buah pada suhu 27-30°C (hari)",
+   "Daya simpan buah pada suhu ruang (HSP)",
+   "Daya simpan buah pada suhu 27-30 oC (hsp)",
+   "Daya simpan buah 25 - 27°C (HSP)",
+   "Daya simpan buah pada suhu (25 – 30 °C)",
+   "Daya simpan buah pada suhu 25 - 27°C (HSP)",
+   "Daya simpan buah (suhu 25 - 27°C)",
+   "Daya simpan buah pada suhu 25 - 27°C"
+  ],
+  "contoh": "14-15 hari setelah panen | 8-14 hsp"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "ketahanan_terhadap_hama",
+  "label": "ketahanan terhadap hama",
+  "domain": "vegetatif",
+  "sumber": [
+   "Ketahanan terhadap hama"
+  ],
+  "contoh": "Agak toleran terhadap hama penghisap daun (trips) | Agak toleran terhadap hama pengisap daun (Trips)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "ketahanan_terhadap_penyakit",
+  "label": "ketahanan terhadap penyakit",
+  "domain": "vegetatif",
+  "sumber": [
+   "Ketahanan terhadap penyakit"
+  ],
+  "contoh": "Tahan terhadap virus belang (ChiVMV) | Tahan terhadap virus kuning (PepYLCV)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "hasil_buah_per_hektar",
+  "label": "hasil buah per hektar",
+  "domain": "buah",
+  "sumber": [
+   "Hasil buah per hektar",
+   "Produktivitas (Potensi hasil)",
+   "Hasil buah per hektar (ton)",
+   "Potensi hasil (ton/ha)",
+   "Potensi hasil (Ton Ha-1)",
+   "Keunggulan varietas (ton/ ha)",
+   "Produktivitas (Ton/Ha)",
+   "Hasil buah/ha (ton)",
+   "Hasil buah per hektar (ton/ha)",
+   "Hasil buah per hektar (Ton Ha-1)"
+  ],
+  "contoh": "21-23 ton | 9,45-18,16 ton"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "populasi_per_hektar",
+  "label": "populasi per hektar",
+  "domain": "vegetatif",
+  "sumber": [
+   "Populasi per hektar",
+   "Populasi Tanaman per hektar",
+   "Populasi Tanaman per ha",
+   "Populasi per hektar (tanaman)",
+   "Populasi tanaman per hektar",
+   "Populasi tanaman/Ha",
+   "Populasi per hektar (tanaman/Ha)",
+   "Populasi/Ha"
+  ],
+  "contoh": "23.000 tanaman | 25.000 tanaman"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kebutuhan_benih_per_hektar",
+  "label": "kebutuhan benih per hektar",
+  "domain": "biji",
+  "sumber": [
+   "Kebutuhan benih per hektar",
+   "Kebutuhan benih per hektar (g)",
+   "Kebutuhan benih per ha",
+   "Kebutuhan benih per hektar (gr)",
+   "Kebutuhan benih per hektar (gram/Ha)"
+  ],
+  "contoh": "200 gram | 250 gram"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "intensitas_pewarnaan_antosianin_buku",
+  "label": "intensitas pewarnaan antosianin buku",
+  "domain": "vegetatif",
+  "sumber": [
+   "Intensitas pewarnaan antosianin pada buku",
+   "Pewarnaan antosianin pada buku",
+   "Antosianin pada buku",
+   "Antosian pada percabangan/buku",
+   "Intensitas antosianin buku"
+  ],
+  "contoh": "Sedang"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "ukuran_daun",
+  "label": "ukuran daun",
+  "domain": "daun",
+  "sumber": [
+   "",
+   "Ukuran daun",
+   "Ukuran daun (cm)",
+   "Leaf size as recorded"
+  ],
+  "contoh": "P : 9,73-6,03 cm"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "ukuran_buah",
+  "label": "ukuran buah",
+  "domain": "buah",
+  "sumber": [
+   "",
+   "Ukuran buah",
+   "Ukuran buah (cm)"
+  ],
+  "contoh": "P : 11,75-14,73 cm"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "lebar_tajuk",
+  "label": "lebar tajuk",
+  "domain": "vegetatif",
+  "sumber": [
+   "Lebar tajuk",
+   "Lebar kanopi (cm)",
+   "Lebar tajuk (cm)",
+   "Crown diameter"
+  ],
+  "contoh": "67.30-75.70 cm"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "pemendekan_ruas_batang",
+  "label": "pemendekan ruas batang",
+  "domain": "vegetatif",
+  "sumber": [
+   "Pemendekan ruas-internode"
+  ],
+  "contoh": "Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "posisi_kepala_putik_terhadap_kepala_sari",
+  "label": "posisi kepala putik terhadap kepala sari",
+  "domain": "bunga",
+  "sumber": [
+   "Posisi stigma terhadap anther",
+   "Pemunculan stigma bunga",
+   "Posisi putik",
+   "Pemunculan stigma"
+  ],
+  "contoh": "Exserted"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "warna_buah_intermediat",
+  "label": "warna buah intermediat",
+  "domain": "buah",
+  "sumber": [
+   "Warna buah intermediate",
+   "Warna buah intermediet",
+   "Warna buah antara",
+   "Intermediate fruit colour"
+  ],
+  "contoh": "Hijau kecoklatan (RHS 200C)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bobot_segar_daging_buah",
+  "label": "bobot segar daging buah",
+  "domain": "buah",
+  "sumber": [
+   "Fresh mass of seedless fruit tissue"
+  ],
+  "contoh": "0.953 | 0.5153"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kerapatan_percabangan",
+  "label": "kerapatan percabangan",
+  "domain": "vegetatif",
+  "sumber": [
+   "Branching density"
+  ],
+  "contoh": "5 | 5"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bobot_kering_daging_buah",
+  "label": "bobot kering daging buah",
+  "domain": "buah",
+  "sumber": [
+   "Dry mass of seedless fruit tissue"
+  ],
+  "contoh": "0.1496 | 0.0844"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "panjang_batang",
+  "label": "panjang batang",
+  "domain": "vegetatif",
+  "sumber": [
+   "Stem length",
+   "Panjang batang (cm)"
+  ],
+  "contoh": "107 | 85"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "diameter_mahkota_bunga",
+  "label": "diameter mahkota bunga",
+  "domain": "bunga",
+  "sumber": [
+   "Corolla diameter"
+  ],
+  "contoh": "1.081 | 1.167"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "pewarnaan_antosianin_hipokotil",
+  "label": "pewarnaan antosianin hipokotil",
+  "domain": "vegetatif",
+  "sumber": [
+   "Pewarnaan antosianin pada hipokotil"
+  ],
+  "contoh": "Ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "jumlah_ruas_antara_bunga_pertama_dan_ruas_memendek",
+  "label": "jumlah ruas antara bunga pertama dan ruas memendek",
+  "domain": "vegetatif",
+  "sumber": [
+   "Jumlah ruas antara bunga pertama dan ruas yang memendek"
+  ],
+  "contoh": "Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bulu_pada_buku_batang",
+  "label": "bulu pada buku batang",
+  "domain": "vegetatif",
+  "sumber": [
+   "Bulu pada buku"
+  ],
+  "contoh": "Sedang | Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "pewarnaan_antosianin_daun",
+  "label": "pewarnaan antosianin daun",
+  "domain": "daun",
+  "sumber": [
+   "Pewarnaan antosianin pada daun"
+  ],
+  "contoh": "Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "undulasi_tepi_daun",
+  "label": "undulasi tepi daun",
+  "domain": "daun",
+  "sumber": [
+   "Undulasi tepi daun",
+   "Gelombang tepi daun"
+  ],
+  "contoh": "Sedang"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "lepuhan_daun",
+  "label": "lepuhan daun",
+  "domain": "daun",
+  "sumber": [
+   "Lepuhan daun"
+  ],
+  "contoh": "Lemah | Lemah"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kilapan_daun",
+  "label": "kilapan daun",
+  "domain": "daun",
+  "sumber": [
+   "Kilapan daun"
+  ],
+  "contoh": "Sedang | Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "pewarnaan_antosianin_antera",
+  "label": "pewarnaan antosianin antera",
+  "domain": "bunga",
+  "sumber": [
+   "Pewarnaan antosianin pada antera"
+  ],
+  "contoh": "Ada | Ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "warna_antera_setelah_pecah",
+  "label": "warna antera setelah pecah",
+  "domain": "bunga",
+  "sumber": [
+   "Warna antera setelah pecah"
+  ],
+  "contoh": "Hijau keabu-abuan (Greyed-Green Group N 189 A)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "pewarnaan_antosianin_filamen",
+  "label": "pewarnaan antosianin filamen",
+  "domain": "bunga",
+  "sumber": [
+   "Pewarnaan antosianin pada filamen",
+   "Bunga: Pewarnaan antosianin pada Filamen"
+  ],
+  "contoh": "Tidak ada | Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "warna_sekunder_mahkota_bunga",
+  "label": "warna sekunder mahkota bunga",
+  "domain": "bunga",
+  "sumber": [
+   "Warna sekunder pada mahkota"
+  ],
+  "contoh": "Tidak ada | Hijau kuning muda (RHS Yellow-Green Group 145 B)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "pewarnaan_antosianin_buah",
+  "label": "pewarnaan antosianin buah",
+  "domain": "buah",
+  "sumber": [
+   "Pewarnaan antosianin pada buah"
+  ],
+  "contoh": "Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "rasio_panjang_per_diameter_buah",
+  "label": "rasio panjang per diameter buah",
+  "domain": "buah",
+  "sumber": [
+   "Rasio panjang/diameter"
+  ],
+  "contoh": "6,1-7,3"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "puntiran_buah",
+  "label": "puntiran buah",
+  "domain": "buah",
+  "sumber": [
+   "Puntiran"
+  ],
+  "contoh": "Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bentuk_penampang_melintang_buah",
+  "label": "bentuk penampang melintang buah",
+  "domain": "buah",
+  "sumber": [
+   "Bentuk potongan melintang",
+   "Penampang melintang buah"
+  ],
+  "contoh": "Angular | Bulat"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "sinuasi_perikarp_bagian_basal",
+  "label": "sinuasi perikarp bagian basal",
+  "domain": "buah",
+  "sumber": [
+   "Sinuasi pada pericarp bagian basal",
+   "Sinuasi perikarp pada bagian basal",
+   "Sinuasi pada perikap bagian basal",
+   "Sinuasi (kerutan) pangkal buah"
+  ],
+  "contoh": "Lemah"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "sinuasi_perikarp_selain_bagian_basal",
+  "label": "sinuasi perikarp selain bagian basal",
+  "domain": "buah",
+  "sumber": [
+   "Sinuasi pada pericarp selain bagian basal"
+  ],
+  "contoh": "Lemah"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kilapan_buah",
+  "label": "kilapan buah",
+  "domain": "buah",
+  "sumber": [
+   "Kilapan buah"
+  ],
+  "contoh": "Sedang | Sedang"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "rongga_tangkai_buah",
+  "label": "rongga tangkai buah",
+  "domain": "buah",
+  "sumber": [
+   "Rongga tangkai buah"
+  ],
+  "contoh": "Tidak ada | Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kedalaman_rongga_tangkai_buah",
+  "label": "kedalaman rongga tangkai buah",
+  "domain": "buah",
+  "sumber": [
+   "Kedalaman rongga tangkai buah"
+  ],
+  "contoh": "Dangkal | Dangkal"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kedalaman_alur_dalam_lokul",
+  "label": "kedalaman alur dalam lokul",
+  "domain": "buah",
+  "sumber": [
+   "Kedalaman alur dalam lokul"
+  ],
+  "contoh": "Tidak ada/sangat dangkal | Dangkal"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "jumlah_lokul",
+  "label": "jumlah lokul",
+  "domain": "buah",
+  "sumber": [
+   "Jumlah lokul",
+   "Jumlah lokul/rongga buah"
+  ],
+  "contoh": "Dominan 2 | Dua"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "diameter_tangkai_buah",
+  "label": "diameter tangkai buah",
+  "domain": "buah",
+  "sumber": [
+   "Ketebalan tangkai",
+   "Ketebalan tangkai buah (cm)",
+   "Ketebalan tangkai buah (mm)"
+  ],
+  "contoh": "3,3-5,3"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kandungan_kapsaisin_plasenta",
+  "label": "kandungan kapsaisin plasenta",
+  "domain": "buah",
+  "sumber": [
+   "Capsaisin dalam plasenta"
+  ],
+  "contoh": "Ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "intensitas_kapsaisin_plasenta",
+  "label": "intensitas kapsaisin plasenta",
+  "domain": "buah",
+  "sumber": [
+   "Intensitas capsaisin pada plasenta"
+  ],
+  "contoh": "Sedang"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bentuk_pangkal_buah",
+  "label": "bentuk pangkal buah",
+  "domain": "buah",
+  "sumber": [
+   "Bentuk pangkal buah",
+   "Pangkal buah"
+  ],
+  "contoh": "Shallow | Shallow"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "tingkat_kepedasan",
+  "label": "tingkat kepedasan",
+  "domain": "buah",
+  "sumber": [
+   "Kadar kepedasan (SHU)"
+  ],
+  "contoh": "321.700 – 493.400 | 321.700-493.400"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "hasil_buah_per_petak",
+  "label": "hasil buah per petak",
+  "domain": "buah",
+  "sumber": [
+   "Hasil buah per petak (kg)"
+  ],
+  "contoh": "22,42-23,60"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "warna_serbuk_sari",
+  "label": "warna serbuk sari",
+  "domain": "bunga",
+  "sumber": [
+   "Warna serbuk Sari"
+  ],
+  "contoh": "Greenish White (RHS2015 155 C) | Greenish White (RHS2015 155 C)"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "bentuk_ujung_mahkota_bunga",
+  "label": "bentuk ujung mahkota bunga",
+  "domain": "bunga",
+  "sumber": [
+   "Bentuk ujung helaian mahkota bunga"
+  ],
+  "contoh": "Melancip | Melancip"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "tekstur_permukaan_buah",
+  "label": "tekstur permukaan buah",
+  "domain": "buah",
+  "sumber": [
+   "Tekstur permukaan buah"
+  ],
+  "contoh": "Sedikit berkerut | Berkerut/keriput"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "intensitas_warna_buah_masak",
+  "label": "intensitas warna buah masak",
+  "domain": "buah",
+  "sumber": [
+   "Intensitas warna buah matang"
+  ],
+  "contoh": "Terang | Sedang"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "kedudukan_kelopak_buah",
+  "label": "kedudukan kelopak buah",
+  "domain": "buah",
+  "sumber": [
+   "Kelopak buah"
+  ],
+  "contoh": "Tertutup | Tertutup"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "pewarnaan_antosianin_tangkai_bunga",
+  "label": "pewarnaan antosianin tangkai bunga",
+  "domain": "bunga",
+  "sumber": [
+   "Antosianin tangkai bunga"
+  ],
+  "contoh": "Tidak ada | Tidak ada"
+ },
+ {
+  "tugas": "baris_baru",
+  "dataset": "ekstensi_2026-11-17",
+  "id": "garis_melintang_buah_muda",
+  "label": "garis melintang buah muda",
+  "domain": "buah",
+  "sumber": [
+   "Garis melintang pada buah muda"
+  ],
+  "contoh": "Ada"
+ }
+]

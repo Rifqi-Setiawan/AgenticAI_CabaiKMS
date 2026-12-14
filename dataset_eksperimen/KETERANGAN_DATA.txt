@@ -40,6 +40,7 @@ STRUKTUR FOLDER
    L_visi_dua_tahap_D24/          semua set foto J_ dan K_ diulang dengan model visi buta nama berkas (D24) + ablasi fusi
    M_ekstensi_skema_c0c866a/      skema kanonik dinamis, satu lintasan R02 -> N07 -> N08 -> N09 -> P01 (17 Nov 2026)
    N_brin_045f153/                run atribut data BRIN B01 (2 rep sah) + berkas BRIN mentah + run ulang P01 (13 Des 2026)
+   O_revisi_reviewer_v29/         run ke-3 B01 dan P01, MagnetoLLM 3x, panel LLM buta, analisis revisi reviewer (14 Des 2026)
 KETERANGAN_DATA.txt       berkas ini
 DESKRIPSI_PEMBUATAN_DAN_TUJUAN_DATA.txt  cara pembuatan, tujuan uji, dan output yang diharapkan per input
 SHA256SUMS.txt            checksum semua berkas
@@ -388,6 +389,20 @@ N_brin_045f153/ (13 Des 2026, kode 045f153 + perubahan_kode.txt, KMS_DYNAMIC_SCH
   skor/: LAPORAN.md dan skor.json dari data_evaluasi/skrip/skor_brin.py.
   Ringkas: B01 F1 S4 0,810 / 0,790 (rata-rata 0,800), S1 0,478, S2 0,594, isi sel F1 0,748 / 0,695; berkas mentah ditolak
   parser di semua rep; P01 ulang F1 S4 0,850 (run 7 Nov 0,926).
+
+O_revisi_reviewer_v29/ (14 Des 2026, revisi paper v29 atas review konferensi; konfigurasi sama dengan N_, KMS_UNIT_CHECK=0,
+  KMS_ACQUIRED_ROWS_REQUIRE_APPROVAL=0 agar sebanding; model Gemini 3.8 Flash penalaran medium)
+  run_sistem/B01_run_14Des, P01_run_14Des: ulangan ketiga yang sah untuk B01 dan P01 (format sama dengan N_).
+  analisis/: salinan data_evaluasi/hasil_eksperimen/revisi_reviewer_2026-12-14/ (skrip pembuat di data_evaluasi/skrip/
+  revisi_*.py): ambang_heldout (sweep tau P01/B01), approve_before_use (kontrafaktual), cek_satuan (replay offline),
+  kebijakan_foto, sensitivitas_gold_b01, jangkar_deskriptor (IPGRI/UPOV), waktu_biaya, banding_ulang (baseline klasik
+  B01 dan MagnetoLLM-BGE 3x per workbook; magneto_llm/ berisi per_butir dan ringkasan per ulangan, P01 u1 = run 16 Nov),
+  panel_llm (panel anotator LLM buta Claude Haiku 5.5 dan GPT-4o: butir.json, prompt, jawaban.jsonl, skor, adjudikasi;
+  jawaban_gater_gpt6luna_deepseek_dibatalkan.jsonl = percobaan model lain yang dibatalkan, tidak dipakai).
+  Ringkas (3 run, tau 0,6): P01 F1 0,890 +- 0,032, B01 0,816 +- 0,027; tau 0,85: 0,862 dan 0,851 dengan salah tulis
+  7,0 -> 0,3 (P01) dan 12,0 -> 6,0 (B01). MagnetoLLM-BGE F1 0,831 (P01) dan 0,762 (B01). Cek satuan menandai 12-14
+  mapping per run B01, 0 di P01. Panel: kappa terhadap referensi 0,77-0,84 (P01), 0,65-0,74 (B01); 17 butir sengketa
+  bertahan setelah adjudikasi. Rincian: docs/SKOR METRIKS EVALUASI.md bagian 6.15.
 
 Yang masuk ke basis data KMS (PostgreSQL): penulisan dokumen pengetahuan saat ini hanya untuk tata letak
 "Resume Data" (R01). Workbook lain berhenti di spreadsheet kanonik (hasil_kanonik.xlsx).
